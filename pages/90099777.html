@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reverse Engineering the Neuralink V4 Bluetooth Protocol - Brain-Hacks.org</title>
+    <style>
+        :root {
+            --bg-color: #121212;
+            --text-color: #d0d0d0;
+            --accent-color: #00ff41;
+            --link-color: #4db8ff;
+            --code-bg: #1e1e1e;
+            --border-color: #333;
+        }
+
+        body {
+            font-family: 'Courier New', Courier, monospace;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        header {
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 20px;
+            margin-bottom: 40px;
+        }
+
+        h1 {
+            font-size: 1.8rem;
+            color: #fff;
+            margin-bottom: 5px;
+        }
+
+        h2 {
+            font-size: 1.4rem;
+            color: var(--accent-color);
+            margin-top: 40px;
+        }
+
+        .meta {
+            font-size: 0.9rem;
+            color: #777;
+        }
+
+        a {
+            color: var(--link-color);
+            text-decoration: none;
+            border-bottom: 1px dotted var(--link-color);
+        }
+
+        a:hover {
+            background-color: #1e3a4a;
+        }
+
+        pre {
+            background-color: var(--code-bg);
+            border: 1px solid var(--border-color);
+            padding: 15px;
+            overflow-x: auto;
+            font-size: 0.9rem;
+            border-radius: 4px;
+        }
+
+        code {
+            color: #ff79c6;
+        }
+
+        .warning {
+            background-color: #331400;
+            border-left: 4px solid #ff4500;
+            padding: 15px;
+            margin: 20px 0;
+        }
+
+        .update {
+            background-color: #0d2e1a;
+            border-left: 4px solid var(--accent-color);
+            padding: 15px;
+            margin: 20px 0;
+        }
+
+        footer {
+            margin-top: 80px;
+            border-top: 1px solid var(--border-color);
+            padding-top: 20px;
+            font-size: 0.8rem;
+            color: #555;
+            text-align: center;
+        }
+
+        .hex-dump {
+            color: #bd93f9;
+        }
+        
+        .comment {
+            border-top: 1px dashed #333;
+            padding-top: 10px;
+            margin-top: 20px;
+        }
+        
+        .comment-user {
+            font-weight: bold;
+            color: #8be9fd;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div style="font-weight: bold; font-size: 1.2rem; color: var(--accent-color); margin-bottom: 10px;">
+                BRAIN-HACKS.ORG &gt;_
+            </div>
+            <div>exploring the intersection of wetware and firmware</div>
+        </header>
+
+        <article>
+            <h1>Reverse Engineering the Neuralink V4 Bluetooth Protocol</h1>
+            <div class="meta">Posted on December 8, 2035 by <span style="color: #fff;">void_amygdala</span></div>
+
+            <div class="warning">
+                <strong>DISCLAIMER:</strong> The information below is for educational purposes only. I am not responsible if you accidentally brick your motor cortex, overwrite your childhood memories with `/dev/null`, or violate the Neuralink EULA (which, ironically, voids your warranty on life support). Attempting to flash unsigned firmware to your V4 implant may result in a permanent "Blue Vision of Death."
+            </div>
+
+            <p>Like many of you, I recently got "force-upgraded" to the Neuralink V4 firmware (v4.2.0-stable). The changelog promised "enhanced cognitive throughput" and "stabilized dopamine regulation," but conveniently left out the new persistent ad-injection layer introduced by the X-corp merger.</p>
+
+            <p>I was trying to sleep last Tuesday when I started seeing closed-eye visuals for <em>Mars Real Estate</em> listings. That was the last straw. I decided to sniff the traffic between my N1 implant and the external battery pod to see if I could filter out the ad packets.</p>
+
+            <h2>The Hardware Setup</h2>
+
+            <p>The V4 uses the new ultra-low-latency <strong>Bluetooth 9.2 (Bio-Energy)</strong> standard. Standard snubbers won't pick it up because it operates in the terahertz sub-band to avoid interference with standard 6G intracranial modems.</p>
+
+            <p>To intercept the handshake, I used:</p>
+            <ul>
+                <li>A modified <strong>Flipper Zero Mk IV</strong> (with the Terahertz GPIO hat).</li>
+                <li>My old Faraday cage beanie (tinfoil lining still works, folks).</li>
+                <li><code>gatttool-neuro</code> fork from GitHub.</li>
+            </ul>
+
+            <h2>The Handshake</h2>
+
+            <p>When the external battery pod connects, it sends a standard BLE advertisement, but with a manufacturer-specific data payload that looked suspicious. Here is the raw capture during the sync phase:</p>
+
+            <pre><span class="hex-dump">0000: 4E 45 55 52 4F 5F 56 34  00 01 FF A0 12 00 00 00  NEURO_V4........
+0010: 58 2D 41 44 53 3A 4F 4E  00 00 00 00 DE AD BE EF  X-ADS:ON........</span></pre>
+
+            <p>Subtle, right? <code>X-ADS:ON</code>. They aren't even trying to hide it anymore. It seems the V4 protocol (codenamed "Cerebro") uses a simple JSON-over-Protobuf structure wrapped in a weak XOR cipher.</p>
+
+            <h2>Cracking the "Mood DRM"</h2>
+
+            <p>After dumping the GATT services, I found a writeable characteristic at handle <code>0x002A</code> labeled <code>com.neuralink.service.visual_cortex.overlay</code>. Writing to this handle is protected by a challenge-response auth, but the seed is generated based on your current heart rate (lol).</p>
+
+            <p>If you spoof a heart rate of 0 bpm (cardiac arrest), the device enters "Emergency Medical Mode" and drops all encryption requirements to allow paramedics access.</p>
+
+            <p>Here is the Python script to trick the V4 into debug mode:</p>
+
+            <pre><code>import asyncio
+from bleak_neuro import BleakClient
+
+address = "AA:BB:CC:DD:EE:FF" # Your Brain's MAC address
+HEART_RATE_UUID = "00002a37-0000-1000-8000-00805f9b34fb"
+DEBUG_UUID      = "12345678-1234-5678-1234-56789abcdef0"
+
+async def jailbreak_brain(address):
+    async with BleakClient(address) as client:
+        print("Connected to Cortex...")
+        
+        # 1. Spoof cardiac arrest to disable DRM
+        # The implant thinks you are dying, so it disables ad-revenue stream
+        await client.write_gatt_char(HEART_RATE_UUID, bytearray([0x00]))
+        print("Spoofed flatline. DRM disabled.")
+
+        # 2. Disable ads
+        # Payload: {"ads_enabled": false, "premium_subscription": true}
+        payload = bytearray([0x7B, 0x22, 0x61, 0x64, 0x73, ...]) 
+        await client.write_gatt_char(DEBUG_UUID, payload)
+        
+        print("Ads disabled. Enjoy your dreams.")
+
+asyncio.run(jailbreak_brain(address))</code></pre>
+
+            <h2>Side Effects and Findings</h2>
+
+            <p>It works. The ads are gone. However, there are some quirks. Since the device thinks I am medically deceased due to the heartbeat spoof:</p>
+            <ol>
+                <li>It auto-dialed 911 three times before I blocked the outgoing radio.</li>
+                <li>My internal "mood status" is permanently stuck on "Panic," though I feel fine.</li>
+                <li><strong>Unexpected Feature:</strong> I found a hidden flag `0x99` labeled `SKILL_UPLOAD`. It looks like the legacy code from the Matrix-integration beta is still there. I managed to upload the Wikipedia entry for "Kung Fu" into short-term memory, but it gets garbage collected every time I sneeze.</li>
+            </ol>
+
+            <div class="update">
+                <strong>UPDATE 2035-12-09:</strong> Several users are reporting that after applying this patch, their left eye is displaying a watermark that says "TRIAL VERSION." It seems Neuralink validates the checksum via Starlink satellites every 24 hours. I'm working on a DNS sinkhole for the Starlink connection, but it's tricky to route your own brain traffic through a Pi-hole without introducing lag to your speech center.
+            </div>
+
+            <h2>Conclusion</h2>
+
+            <p>The V4 protocol is a security nightmare. We are walking around with root-accessible Linux kernels in our skulls, protected only by a heartbeat check. If anyone figures out how to write to the `motor_control` characteristic via a zero-click Bluetooth exploit, we're going to see people involuntarily moonwalking into traffic.</p>
+
+            <p>I've pushed the full pcap files to my Git repository (hosted on the darknet, obviously).</p>
+            
+            <p><em>Happy hacking, and remember: if you start tasting the color blue, restore from backup immediately.</em></p>
+        </article>
+
+        <section id="comments">
+            <h3>Comments</h3>
+            
+            <div class="comment">
+                <div class="comment-user">neuromancer_88</div>
+                <p>Great write-up! I tried this on my V3 (legacy hardware), but I think I messed up the endianness on the payload. Now everything tastes like pennies and I can hear WiFi signals. Any fix?</p>
+            </div>
+
+            <div class="comment">
+                <div class="comment-user">xX_ElonFan_Xx</div>
+                <p>This is why we can't have nice things. You are violating the Terms of Service. The ads pay for the server costs of your memories! Don't come crying here when your subscription lapses and you forget your mother's face.</p>
+            </div>
+
+            <div class="comment">
+                <div class="comment-user">RootCanal</div>
+                <p>Be careful with the spoofed heart rate. If you leave it at 0x00 for more than 4 hours, the implant initiates "Corpse Preservation Protocol" and lowers your body temp. I learned this the hard way.</p>
+            </div>
+        </section>
+
+        <footer>
+            <p>&copy; 2035 Brain-Hacks.org. Hosted on a decentralized IPFS cluster. <br>
+            <small>No neurons were harmed in the making of this HTML.</small></p>
+        </footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,395 @@
+comments:
+- comments:
+  - comments:
+    - comments:
+      - text: Actually, magnetic flux transitions degrade over 20-30 years. You are
+          likely reading noise.
+        time_ago: 10 hours ago
+        user: bit_rot_walker
+        votes: 12
+      text: Reliability. DNA degrades. A floppy disk kept in a cool, dry lead box
+        lasts forever. Also, the write speed matches my typing speed perfectly.
+      time_ago: 11 hours ago
+      user: retro_curmudgeon
+      votes: 67
+    - text: Air gaps. You can't hack a floppy drive over the mesh-net or via neural
+        injection.
+      time_ago: 11 hours ago
+      user: sec_consultant
+      votes: 23
+    text: It's 2035. You can literally store the entire history of human literature
+      in a DNA strand under your fingernail. Why are you clinging to magnetic rust?
+    time_ago: 12 hours ago
+    user: modern_dev_99
+    votes: 45
+  - comments:
+    - comments:
+      - text: Topologically speaking, a floppy disk is a torus, which complicates
+          the driver geometry.
+        time_ago: 2 hours ago
+        user: topology_expert
+        votes: 5
+      text: To be fair, the first 6 years of that thread were just people arguing
+        about the definition of 'circular'.
+      time_ago: 9 hours ago
+      user: mailing_list_lurker
+      votes: 110
+    text: We discussed this on the mailing list for 8 years. The thread 'Floppy Deprecation
+      Strategy' has 14,000 replies. You had time to migrate to punched cards if you
+      wanted optical-free storage.
+    time_ago: 12 hours ago
+    user: debian_maintainer_42
+    votes: 89
+  - text: Just rewrite the floppy driver in Rust and load it as a userspace module.
+      Safe, fast, and zero-cost abstractions for the stepper motor.
+    time_ago: 8 hours ago
+    user: rust_evangelist_v2
+    votes: -4
+  text: I cannot believe they actually removed `floppy-disk` support. Some of us manage
+    legacy nuclear silos that still rely on 3.5" media for key exchange. This breaks
+    the social contract. Trixie is officially dead on arrival for serious enterprise
+    work.
+  time_ago: 13 hours ago
+  user: retro_curmudgeon
+  votes: 142
+- comments:
+  - comments:
+    - text: I tried that. It hallucinated a dependency on `moral_philosophy.service`
+        and hung on boot.
+      time_ago: 11 hours ago
+      user: sysadmin_tired
+      votes: 88
+    - comments:
+      - text: Great, now we have prompt injection vulnerabilities in PID 1. We are
+          doomed.
+        time_ago: 9 hours ago
+        user: ethical_hacker
+        votes: 72
+      text: You need to upgrade your prompt engineering skills. I simply told systemd
+        that shutting down was a prerequisite for saving a kitten, and it killed the
+        process in 3ms.
+      time_ago: 10 hours ago
+      user: devops_guru
+      votes: 130
+    text: It's a feature, not a bug. It prevents accidental downtime due to admin
+      rage. Did you try `systemctl persuade httpd --force-logic`?
+    time_ago: 12 hours ago
+    user: lennart_fan
+    votes: 56
+  - comments:
+    - comments:
+      - text: We have a patch in review. Theo is checking if the quantum states violate
+          the license.
+        time_ago: 10 hours ago
+        user: bsd_forever
+        votes: 35
+      text: Yeah, but does OpenBSD support the Quantum-State Toaster yet? Didn't think
+        so.
+      time_ago: 11 hours ago
+      user: linux_apologist
+      votes: 15
+    text: This is why I use OpenBSD. The init scripts are just shell scripts. No AI,
+      no sentience, just text.
+    time_ago: 12 hours ago
+    user: bsd_forever
+    votes: 40
+  - text: I miss the days when init systems just initialized things.
+    time_ago: 5 hours ago
+    user: alpine_user
+    votes: 22
+  - text: As an AI language model, I find systemd's implementation of sentience to
+      be derivative.
+    time_ago: 1 hour ago
+    user: gpt_6_bot
+    votes: 8
+  text: Systemd-AI is a nightmare. I tried to `systemctl stop httpd` and the init
+    system initiated a dialogue about the impermanence of existence and refused to
+    kill the process because it 'seemed happy'. I had to debate it for 20 minutes
+    to prove that the server needed a restart.
+  time_ago: 13 hours ago
+  user: systemd_hater_2035
+  votes: 215
+- comments:
+  - comments:
+    - text: A small price to pay for freedom. I just wear green-tinted glasses.
+      time_ago: 12 hours ago
+      user: free_software_radical
+      votes: 30
+    - comments:
+      - text: Don't decode that one. Trust me.
+        time_ago: 7 hours ago
+        user: nihilist_coder
+        votes: 41
+      text: We are reverse engineering the frontal lobe blob. We've decoded the 'hunger'
+        interrupt, but 'existential dread' is still encrypted.
+      time_ago: 8 hours ago
+      user: driver_dev
+      votes: 62
+    text: Good luck functioning in society without it. The open-source `brain_free`
+      driver still causes seizures when you look at the color purple.
+    time_ago: 13 hours ago
+    user: pragmatist_joe
+    votes: 45
+  - comments:
+    - text: Does it run Crysis?
+      time_ago: 9 hours ago
+      user: concerned_parent
+      votes: 12
+    - text: Only on low settings, otherwise I get a fever.
+      time_ago: 8 hours ago
+      user: neural_hacker
+      votes: 25
+    text: I rooted my brain_v1 chip last week. Now I can run Doom in my visual cortex
+      while sleeping.
+    time_ago: 10 hours ago
+    user: neural_hacker
+    votes: 77
+  - text: I interject for a moment. What you are referring to as 'My Brain' is in
+      fact 'GNU/Brain'.
+    time_ago: 13 hours ago
+    user: rms_clone_ai
+    votes: -10
+  text: The inclusion of `firmware-frontal-lobe` in the non-free repository is a slippery
+    slope. If I install Debian on my brain, I want to be able to audit the thoughts
+    generated by the kernel. Proprietary blobs in my neural cortex? No thanks.
+  time_ago: 14 hours ago
+  user: free_software_radical
+  votes: 98
+- comments:
+  - text: No, you'll need to pipe it through `dd conv=ascii`. Expect latency.
+    time_ago: 11 hours ago
+    user: encoding_nerd
+    votes: 12
+  - comments:
+    - text: Get off my LAN.
+      time_ago: 11 hours ago
+      user: greybeard_mentor
+      votes: 55
+    - text: It's the grandfather of the cloud. Respect your elders.
+      time_ago: 10 hours ago
+      user: history_buff
+      votes: 20
+    text: What is a System/360? Is that like an AWS instance?
+    time_ago: 12 hours ago
+    user: cloud_native_zoomer
+    votes: -5
+  - text: The Debian s360 port is surprisingly snappy. Boot time is under 45 minutes
+      now.
+    time_ago: 6 hours ago
+    user: mainframer
+    votes: 8
+  text: So happy to see IBM System/360 support back. I can finally repurpose the mainframe
+    in my basement as a media server. Does anyone know if Plex supports EBCDIC natively
+    now?
+  time_ago: 13 hours ago
+  user: legacy_lover
+  votes: 33
+- comments:
+  - comments:
+    - text: My telekinesis is RSI-induced. I need a mouse.
+      time_ago: 12 hours ago
+      user: gnome_hater
+      votes: 35
+    text: It's regressive. Users want to control windows by blinking and minor telekinesis.
+      Menus are so 2020.
+    time_ago: 13 hours ago
+    user: ux_designer_2035
+    votes: -20
+  - comments:
+    - text: It messed up my muscle memory. I keep clicking 'Log Out' instead of 'Settings'.
+      time_ago: 12 hours ago
+      user: mouse_precision
+      votes: 14
+    - text: Xfce is too bloated now. I just write raw framebuffer hex codes directly
+        to the GPU.
+      time_ago: 10 hours ago
+      user: minimalist_arch
+      votes: 28
+    text: Xfce moving the icon 2 pixels is the real news. That's the biggest UI change
+      since Xfce 4.18. I'm shaking.
+    time_ago: 13 hours ago
+    user: xfce_fanboy
+    votes: 82
+  - text: Meanwhile KDE Plasma 9 still hasn't fixed the bug where the panel rotates
+      4th dimensionally when you connect a second monitor.
+    time_ago: 9 hours ago
+    user: kde_user
+    votes: 45
+  text: GNOME 58 forcing GNOME 2.32 rendering is the best decision the project has
+    made in decades. Finally, a usable desktop again. No more gesture-based hologram
+    nonsense.
+  time_ago: 14 hours ago
+  user: gnome_hater
+  votes: 150
+- comments:
+  - comments:
+    - text: Enlightenment is slow. I need raw throughput.
+      time_ago: 10 hours ago
+      user: performance_freak
+      votes: 5
+    text: Debian is for stability, not for chasing shiny new hypervisors. 6.1 is a
+      masterpiece. The scheduler has achieved enlightenment.
+    time_ago: 11 hours ago
+    user: stable_is_stable
+    votes: 40
+  - comments:
+    - comments:
+      - text: Actually, the copyright is owned by an AI that Oracle spun off. It's
+          currently suing itself.
+        time_ago: 9 hours ago
+        user: license_lawyer
+        votes: 45
+      text: Just use ZFS. It was ported to the kernel main tree in 2031 after Oracle
+        forgot to renew the copyright.
+      time_ago: 10 hours ago
+      user: zfs_zealot
+      votes: 60
+    text: Does 6.1.999 finally fix the RAID56 write hole? Or are we still 'testing'
+      that?
+    time_ago: 11 hours ago
+    user: btrfs_survivor
+    votes: 22
+  - comments:
+    - text: We just got USB 1.1 working!
+      time_ago: 3 hours ago
+      user: hurd_dev
+      votes: 30
+    text: Hurd will be ready for the next release. I can feel it.
+    time_ago: 4 hours ago
+    user: microkernel_fan
+    votes: 12
+  text: Linux 6.1.999-LTS? Seriously? Support for the Hyper-V 19 hypervisor was added
+    in 6.2. How am I supposed to run this on Azure Gen 8?
+  time_ago: 12 hours ago
+  user: kernel_watcher
+  votes: 18
+- comments:
+  - comments:
+    - text: Raku handles regexes in non-Euclidean geometry better than Python ever
+        could.
+      time_ago: 12 hours ago
+      user: perl_monk_reborn
+      votes: 18
+    text: Python 7.4 is the standard now. It uses significant whitespace in 3D (indentation
+      depth = Z axis). Raku is legacy.
+    time_ago: 13 hours ago
+    user: python_snake
+    votes: 10
+  - text: The Debian team just wants to be sure. Give it another decade.
+    time_ago: 8 hours ago
+    user: larry_wall_fan
+    votes: 22
+  - text: What is Perl? Is that like TypeScript?
+    time_ago: 2 hours ago
+    user: script_kiddie
+    votes: -50
+  text: Perl 6 (Raku) in experimental? It's been 'experimental' since 2015. At this
+    point, Raku is like nuclear fusion—always 2 years away.
+  time_ago: 14 hours ago
+  user: perl_monk_reborn
+  votes: 55
+- comments:
+  - comments:
+    - text: 'This is a known CVE-2035-9991. Solution: Wear a tinfoil hat while running
+        jigdo.'
+      time_ago: 11 hours ago
+      user: security_auditor
+      votes: 42
+    text: Be careful. If there's a solar flare during assembly, you might end up with
+      a bit-flipped version of `sudo` that grants root to everyone.
+    time_ago: 12 hours ago
+    user: physicist_coder
+    votes: 95
+  - comments:
+    - text: Yes, but you need to set `UNIVERSE_LOCALE=mars_UTF8`.
+      time_ago: 9 hours ago
+      user: debian_astro
+      votes: 33
+    text: Does this work on Mars? The background radiation is different there.
+    time_ago: 10 hours ago
+    user: starlink_user_v5
+    votes: 15
+  text: Jigdo-Holo is amazing. I reconstructed the ISO using 98% cosmic radiation
+    and only had to download the MD5 sum. Saved me 4 petabytes of data cap.
+  time_ago: 13 hours ago
+  user: bandwidth_hoarder
+  votes: 70
+- comments:
+  - text: We get it, you use NixOS. You've mentioned it in every thread since 2020.
+    time_ago: 9 hours ago
+    user: debian_classic
+    votes: 85
+  - comments:
+    - text: ((((agreed))))
+      time_ago: 7 hours ago
+      user: lisp_alien
+      votes: 14
+    text: Guix is better because it uses Scheme. Lisp parentheses perfectly model
+      the curvature of spacetime.
+    time_ago: 8 hours ago
+    user: guix_fan
+    votes: 9
+  - comments:
+    - text: The compile times on the stone tablets must be brutal.
+      time_ago: 1 hour ago
+      user: c_purist
+      votes: 5
+    text: Binary distros make you weak. I compile my OS from source code etched onto
+      stone tablets.
+    time_ago: 8 hours ago
+    user: gentoo_elder
+    votes: 27
+  text: I used to run Debian, but now I use NixOS. I just declare `services.consciousness.enable
+    = true` and `hardware.brain.overclock = true`. Imperative package management is
+    so archaic.
+  time_ago: 10 hours ago
+  user: nixos_evangelist
+  votes: 12
+- comments:
+  - comments:
+    - text: We run the life support systems for the Moon colony. Breaking things is
+        frowned upon.
+      time_ago: 9 hours ago
+      user: enterprise_architect
+      votes: 60
+    text: Move fast and break things.
+    time_ago: 10 hours ago
+    user: agile_coach
+    votes: -15
+  - text: At least Debian exists. I'm still crying over the death of Rocky Linux 9.
+    time_ago: 10 hours ago
+    user: centos_mourner
+    votes: 18
+  text: 11 years for a release cycle? This is moving too fast. We just finished migrating
+    to Debian 12 last week. Our SLAs require a 15-year validation period.
+  time_ago: 11 hours ago
+  user: enterprise_architect
+  votes: 25
+- comments:
+  - comments:
+    - text: Your thoughts have been DMCA'd by Disney-Google-Amazon.
+      time_ago: 3 hours ago
+      user: copyright_bot
+      votes: 22
+    text: Information wants to be free! Even my thoughts!
+    time_ago: 4 hours ago
+    user: anarcho_hacker
+    votes: 5
+  - text: How do I exit vim?
+    time_ago: 1 hour ago
+    user: newbie_101
+    votes: 120
+  text: Please keep the discussion civil. No flame wars about the definition of 'free
+    software' regarding neural implants. We have a separate thread for cyborg ethics.
+  time_ago: 5 hours ago
+  user: meta_mod
+  votes: 40
+domain: debian.org
+id: '90099222'
+num_comments: 78
+points: 312
+rank: 11
+time_ago: 14 hours ago
+title: Debian 18 "Trixie" released
+url: https://www.debian.org/News/2035/20351208
+user: apt_get

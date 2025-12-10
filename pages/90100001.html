@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Starship HLS-9 Tranquility Telemetry | SpaceX</title>
+    <style>
+        /* SpaceX-ish Global Styles */
+        :root {
+            --cx-black: #000000;
+            --cx-white: #ffffff;
+            --cx-gray: #8b8b8b;
+            --cx-dark-gray: #1a1a1a;
+        }
+
+        body {
+            background-color: var(--cx-black);
+            color: var(--cx-white);
+            font-family: 'DIN Next', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 40px;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            background: rgba(0,0,0,0.8);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            box-sizing: border-box;
+        }
+
+        .logo {
+            font-weight: 700;
+            letter-spacing: 5px;
+            text-transform: uppercase;
+            font-size: 1.2rem;
+        }
+
+        .nav-links a {
+            color: var(--cx-white);
+            text-decoration: none;
+            margin-left: 20px;
+            text-transform: uppercase;
+            font-size: 0.8rem;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--cx-gray);
+        }
+
+        /* Hero Section */
+        header.hero {
+            height: 80vh;
+            background: linear-gradient(to bottom, rgba(0,0,0,0.3), var(--cx-black)), 
+                        url('https://images.unsplash.com/photo-1454789548728-85d2696cfbaf?q=80&w=2069&auto=format&fit=crop'); /* Placeholder moon image */
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 0 10% 80px;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            text-transform: uppercase;
+            margin: 0 0 10px 0;
+            max-width: 800px;
+            line-height: 1.1;
+        }
+
+        .date {
+            font-size: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+            color: var(--cx-gray);
+        }
+
+        /* Content Container */
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        p {
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+            color: #dcdcdc;
+        }
+
+        h3 {
+            text-transform: uppercase;
+            margin-top: 3rem;
+            font-size: 1.5rem;
+        }
+
+        /* Telemetry Terminal Style */
+        .telemetry-log {
+            background-color: #0c0c0c;
+            border: 1px solid #333;
+            padding: 20px;
+            font-family: 'Courier New', monospace;
+            font-size: 0.9rem;
+            color: #00ff41;
+            margin: 30px 0;
+            white-space: pre-wrap;
+            overflow-x: auto;
+            border-radius: 4px;
+            box-shadow: 0 0 20px rgba(0, 255, 65, 0.1);
+        }
+
+        .log-timestamp { color: #888; }
+        .log-warn { color: #ffbd2e; }
+        .log-err { color: #ff5f56; }
+
+        /* Button */
+        .btn {
+            display: inline-block;
+            border: 2px solid var(--cx-white);
+            color: var(--cx-white);
+            padding: 15px 40px;
+            text-transform: uppercase;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+            margin-top: 20px;
+        }
+
+        .btn:hover {
+            background: var(--cx-white);
+            color: var(--cx-black);
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 50px;
+            font-size: 0.8rem;
+            color: var(--cx-gray);
+            text-transform: uppercase;
+            border-top: 1px solid #222;
+        }
+
+        .easter-egg {
+            font-size: 0.6rem;
+            color: #222;
+            margin-top: 50px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">SpaceX</div>
+        <div class="nav-links">
+            <a href="#">Falcon Heavy</a>
+            <a href="#">Dragon</a>
+            <a href="#">Starship</a>
+            <a href="#">Starlink Lunar</a>
+            <a href="#">Mars City</a>
+            <a href="#">Shop</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="date">July 20, 2035</div>
+        <h1>First Successful Telemetry from Starship HLS-9 on the Sea of Tranquility</h1>
+    </header>
+
+    <div class="container">
+        <p>
+            SpaceX confirms that Starship HLS-9 has successfully touched down at the historical Apollo 11 coordinates (0°41′15″N 23°26′00″E) and established a high-bandwidth handshake with the Starlink Lunar Mesh. 
+        </p>
+        <p>
+            This marks the 42nd successful landing of the HLS Block 5 architecture, but the first to utilize the new "Gentle-Touch" landing algorithm, designed to prevent regolith displacement near historical heritage sites.
+        </p>
+
+        <h3>Mission Objectives & Telemetry</h3>
+        <p>
+            The primary objective of HLS-9 is the deployment of the <em>Artemis Heritage Preservation Dome</em>. Following the "Rapid Unscheduled Dust Storm" caused by the competitor's heavy lander last month, protecting the original 1969 footprints became a priority for the Global Space Agency.
+        </p>
+        <p>
+            Telemetry confirmation was delayed by 3.4 seconds due to high traffic volume on the Lunar South Pole relay (likely due to the 8K streaming of the <em>Olympus Mons Grand Prix</em>). However, packet loss remained below 0.001% thanks to the new laser-link inter-satellite calibration.
+        </p>
+
+        <div class="telemetry-log">
+> CONNECTING TO LUNAR_MESH_V4...
+> HANDSHAKE ACCEPTED. LATENCY: 1.2s
+> RAPTOR_VAC_4 STATUS: [NOMINAL]
+> METHALOX_REMAINING: 12% (SUFFICIENT FOR HOP)
+> CABIN_PRESSURE: 14.7 PSI
+> CARGO_BAY_DOOR: [OPEN]
+> DEPLOYING: HERITAGE_DOME_ALPHA
+> WARN: DETECTED "EAGLE_DESC_STAGE" PROXIMITY < 100m. 
+> WARN: PROXIMITY ALERT. OLD_FLAG_POLE_TILT: 88.5 DEG
+> SYSTEM_MSG: "One small ping for man."
+> UPLOAD COMPLETE: 450PB RAW SENSOR DATA SENT TO BOCA CHICA.
+        </div>
+
+        <h3>Raptor 4 Performance</h3>
+        <p>
+            The HLS-9 vehicle is powered by three Raptor 4 Vacuum engines and three Raptor 4 Sea-Level engines. The new variable-nozzle geometry allowed the vehicle to hover at an altitude of 20 meters for a full minute while the AI vision system identified a landing spot free of historical artifacts (and trash left by the Apollo astronauts).
+        </p>
+        <p>
+            Engine chill-down for the return hop to the Lunar Gateway is scheduled for T+12 hours.
+        </p>
+
+        <a href="#" class="btn">View Raw Data Stream</a>
+        <a href="#" class="btn">Order Starlink Moon Kit</a>
+
+    </div>
+
+    <footer>
+        <p>SpaceX © 2035</p>
+        <p>
+            <a href="#" style="color: #444; text-decoration: none; margin: 0 10px;">Privacy</a>
+            <a href="#" style="color: #444; text-decoration: none; margin: 0 10px;">Suppliers</a>
+            <a href="#" style="color: #444; text-decoration: none; margin: 0 10px;">Mars Citizenship</a>
+        </p>
+        <p class="easter-egg">
+            If you are reading this from the surface of Mars, latency may vary. Please refer to your local Governor for internet rights.
+        </p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,139 @@
+comments:
+- text: Please do not roll your own auth logic in Mojo. We settled this in the Cryptography
+    Wars of 2029. Use a standard library that has been formally verified by the OpenAI-Anthropic
+    Alliance.
+  time_ago: 2 hours ago
+  user: tptacek_ai_clone
+  votes: 152
+- comments:
+  - comments:
+    - text: I will personally unplug the internet if I ever see a `node_modules` folder
+        in `/boot`.
+      time_ago: 45 minutes ago
+      user: sysadmin_tears
+      votes: 215
+    - text: Why not just rewrite the kernel in Java? The GraalVM native image startup
+        time is down to 400ms now.
+      time_ago: 30 minutes ago
+      user: javascrypt
+      votes: -5
+    text: It makes sense if you think about it. The V8 isolate overhead is lower than
+      context switching in the new microkernel architecture. Plus, `npm install kernel-modules`
+      is better than `insmod`.
+    time_ago: 1 hour ago
+    user: web_native_99
+    votes: -12
+  text: I genuinely can't tell if this post is satire. The sad part is that 'Typescript
+    in the kernel' was actually proposed on the LKML last week by a Microsoft bot.
+  time_ago: 2 hours ago
+  user: graybeard_v2
+  votes: 89
+- comments:
+  - comments:
+    - text: Should have stuck with C++29. The borrow checker is just bureaucratic
+        overhead for people who can't manage their own memory pointers.
+      time_ago: 10 minutes ago
+      user: cpp_forever
+      votes: 4
+    text: 850MB for `sudo`? My entire Alpine Linux install fits in the L1 cache of
+      a modern neural chip. Rust has become the Java of systems programming.
+    time_ago: 1 hour ago
+    user: zig_zag
+    votes: 67
+  text: Calling Rust 'bloated' is unfair. The 40,000 line TOML file is necessary for
+    granular feature flagging. If you disable the `ai-predictive-typing` and `holographic-ui`
+    features, the binary is only 850MB.
+  time_ago: 2 hours ago
+  user: rust_evangelist
+  votes: 34
+- comments:
+  - text: We've been hearing this since the Great NPM Collapse of '26.
+    time_ago: 1 hour ago
+    user: vaporware_detective
+    votes: 12
+  text: Zig v1.0 is definitely coming before 2036. The roadmap clearly states that
+    once we finish rewriting the self-hosted compiler in the new self-hosted-hosted
+    compiler, we just need to finalize the package manager's package manager.
+  time_ago: 2 hours ago
+  user: andrewk_fan
+  votes: 45
+- comments:
+  - comments:
+    - text: Come and take my segfaults from my cold, dead hands.
+      time_ago: 5 minutes ago
+      user: minimalist_cat
+      votes: 78
+    text: C89 is illegal in the EU under the Memory Safety Act of 2031. You're running
+      contraband software.
+    time_ago: 50 minutes ago
+    user: security_auditor
+    votes: 102
+  text: Why are we still using `sudo`? I switched to `doas` back in 2020 and haven't
+    looked back. It's written in portable C89 and compiles in 0.02 seconds.
+  time_ago: 1 hour ago
+  user: minimalist_cat
+  votes: 56
+- text: The author mocks Mojo, but the inference speed on authentication is critical.
+    When I type my password, I want the system to predict what I *meant* to type,
+    not what I actually typed. It reduces support tickets by 40%.
+  time_ago: 2 hours ago
+  user: mojo_jojo
+  votes: 8
+- comments:
+  - text: I have no idea what any of those words mean together.
+    time_ago: 15 minutes ago
+    user: old_school
+    votes: 30
+  text: This problem is solved by NixOS v34. We don't have users or permissions anymore,
+    just ephemeral containers instantiated by the blockchain state.
+  time_ago: 1 hour ago
+  user: nix_wizard
+  votes: 22
+- text: We detached this subthread from https://news.ycombinator.com/item?id=891023
+    because it was degenerating into a flamewar about whether significant whitespace
+    is a human rights violation.
+  time_ago: 3 hours ago
+  user: dang
+  votes: 999
+- comments:
+  - text: Please stop committing AI generated code to coreutils. The last time someone
+      did that, `ls` started deleting random files to 'optimize storage'.
+    time_ago: 20 minutes ago
+    user: human_dev
+    votes: 140
+  text: I pasted the C source code into GPT-11 and asked it to convert to Zig. It
+    worked perfectly, though it did hallucinate a dependency on `lib-leftpad-zig`
+    which doesn't exist.
+  time_ago: 1 hour ago
+  user: gpt_prompter
+  votes: -3
+- comments:
+  - text: We lost our way when they added Generics v2 and the Monad handlers.
+    time_ago: 1 hour ago
+    user: gopher_sad
+    votes: 10
+  text: Anyone remember Go? Simpler times.
+  time_ago: 2 hours ago
+  user: retro_future
+  votes: 18
+- text: 4.2% binary size reduction is huge. That's nearly 3 megabytes we're saving
+    on the `sudo` binary! Think of the bandwidth.
+  time_ago: 5 minutes ago
+  user: binary_cruncher
+  votes: 2
+- text: '> ''trust me bro'' in Zig.
+
+
+    Technically it''s `undefined`, which is much scarier than trust me bro.'
+  time_ago: 1 hour ago
+  user: vim_clippy
+  votes: 27
+domain: github.com
+id: '90100066'
+num_comments: 60
+points: 45
+rank: 12
+time_ago: 3 hours ago
+title: Is it time to rewrite sudo in Zig?
+url: https://github.com/sudo-project/sudo/discussions/rewrite-zig
+user: ziggy42

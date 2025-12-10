@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AlgoDrill | 4D Dynamic Programming - Spaced Repetition</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Inter:wght@400;600;800&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0f172a;
+            color: #e2e8f0;
+        }
+        .mono {
+            font-family: 'JetBrains Mono', monospace;
+        }
+        .tesseract-spin {
+            animation: spin 10s linear infinite;
+        }
+        @keyframes spin {
+            0% { transform: rotate3d(1, 1, 1, 0deg); }
+            100% { transform: rotate3d(1, 1, 1, 360deg); }
+        }
+        .glow-text {
+            text-shadow: 0 0 10px rgba(52, 211, 153, 0.5);
+        }
+        .stress-bar {
+            background: linear-gradient(90deg, #22c55e 0%, #eab308 60%, #ef4444 100%);
+        }
+        /* Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #1e293b; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #475569; 
+            border-radius: 4px;
+        }
+        .crt-overlay {
+            background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.1) 50%);
+            background-size: 100% 4px;
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body class="h-screen flex flex-col overflow-hidden">
+
+    <!-- Top Navigation -->
+    <nav class="border-b border-slate-800 bg-slate-950 px-6 py-3 flex justify-between items-center z-10">
+        <div class="flex items-center gap-4">
+            <div class="text-emerald-400 font-bold text-xl tracking-tighter flex items-center gap-2">
+                <i class="fa-solid fa-brain fa-lg animate-pulse"></i> AlgoDrill
+            </div>
+            <div class="px-2 py-1 bg-slate-800 rounded text-xs text-slate-400 border border-slate-700">v14.2 (Neural Compatible)</div>
+        </div>
+
+        <div class="flex items-center gap-6 text-sm">
+            <div class="flex items-center gap-2 text-slate-400" title="Your daily retention streak">
+                <i class="fa-solid fa-fire text-orange-500"></i>
+                <span class="mono font-bold text-white">1,402 Days</span>
+            </div>
+            <div class="flex items-center gap-2 text-slate-400" title="Neural Link Status">
+                <i class="fa-solid fa-wifi text-emerald-500"></i>
+                <span class="text-xs">Link: Stable (12ms)</span>
+            </div>
+            <div class="flex items-center gap-2 bg-slate-800 px-3 py-1.5 rounded-full border border-slate-700">
+                <img src="https://api.dicebear.com/9.x/avataaars/svg?seed=Felix" class="w-6 h-6 rounded-full grayscale">
+                <span class="font-semibold text-slate-200">Lvl 85 Prompt Engineer</span>
+            </div>
+            <button class="bg-indigo-600 hover:bg-indigo-700 text-white px-4 py-1.5 rounded font-medium transition-colors text-xs">
+                Upgrade to Pro (500 Credits/mo)
+            </button>
+        </div>
+    </nav>
+
+    <!-- Main Workspace -->
+    <div class="flex flex-1 overflow-hidden relative">
+        <div class="absolute inset-0 crt-overlay z-50 opacity-20"></div>
+
+        <!-- Sidebar: Pattern Select -->
+        <aside class="w-64 bg-slate-900 border-r border-slate-800 flex flex-col">
+            <div class="p-4 border-b border-slate-800">
+                <h2 class="text-xs font-bold text-slate-500 uppercase tracking-widest mb-2">Memory Decay Detected</h2>
+                <div class="bg-slate-800 h-2 rounded-full overflow-hidden">
+                    <div class="bg-red-500 w-[85%] h-full animate-pulse"></div>
+                </div>
+                <div class="flex justify-between text-[10px] mt-1 text-slate-400">
+                    <span>Critical Level</span>
+                    <span>Review Imminent</span>
+                </div>
+            </div>
+
+            <div class="flex-1 overflow-y-auto p-2">
+                <div class="space-y-1">
+                    <div class="px-3 py-2 text-xs font-semibold text-slate-400 uppercase">Due Today</div>
+                    
+                    <a href="#" class="block px-3 py-2 bg-slate-800/50 border border-slate-700 rounded text-sm text-slate-200 flex justify-between group hover:border-emerald-500 transition-all">
+                        <span>Quantum B-Trees</span>
+                        <span class="text-xs bg-red-900/50 text-red-400 px-1.5 rounded border border-red-800">Hard++</span>
+                    </a>
+                    
+                    <a href="#" class="block px-3 py-2 bg-emerald-900/20 border border-emerald-500/50 rounded text-sm text-emerald-100 flex justify-between shadow-[0_0_15px_rgba(16,185,129,0.1)]">
+                        <span>DP: 4D Hypercube</span>
+                        <span class="text-xs bg-emerald-900 text-emerald-400 px-1.5 rounded border border-emerald-700">Drilling</span>
+                    </a>
+
+                    <a href="#" class="block px-3 py-2 text-slate-400 hover:bg-slate-800 rounded text-sm flex justify-between">
+                        <span>Inverting Graphs (Mars Latency)</span>
+                        <span class="text-xs text-slate-600">Med</span>
+                    </a>
+
+                    <a href="#" class="block px-3 py-2 text-slate-400 hover:bg-slate-800 rounded text-sm flex justify-between">
+                        <span>Ethical AI Override Logic</span>
+                        <span class="text-xs text-slate-600">Easy</span>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="p-4 border-t border-slate-800 text-center">
+                <p class="text-[10px] text-slate-500">Review schedule optimized by AlgoMind™ AI</p>
+            </div>
+        </aside>
+
+        <!-- Problem Description & Visualization -->
+        <section class="w-1/3 border-r border-slate-800 flex flex-col bg-slate-900">
+            <div class="p-6 overflow-y-auto flex-1">
+                <div class="flex items-center gap-2 mb-4">
+                    <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-green-900 text-green-300 border border-green-700">EASY (2034 Standard)</span>
+                    <span class="text-slate-500 text-xs">Freq: Very High (Google-Tesla, OpenAI-Softbank)</span>
+                </div>
+                
+                <h1 class="text-2xl font-bold text-white mb-4">4D Knapsack (Time-Travel Variant)</h1>
+                
+                <div class="prose prose-invert prose-sm text-slate-300 mb-8">
+                    <p>
+                        You are a temporal smuggler operating in a 4-dimensional hypergrid $(x, y, z, t)$. 
+                        You have a storage unit with capacity $V$ and a temporal flux limit of $\Delta T$.
+                    </p>
+                    <p>
+                        Given a list of items, where each item $i$ has:
+                    </p>
+                    <ul class="list-disc pl-4 space-y-1 text-slate-400 font-mono text-xs">
+                        <li>Volume: $v_i$</li>
+                        <li>Value: $p_i$</li>
+                        <li>Temporal Instability: $t_i$</li>
+                        <li>Existential Risk: $r_i$ (float 0.0 - 1.0)</li>
+                    </ul>
+                    <p class="mt-4">
+                        Find the maximum value you can store such that the total Volume $\le V$ and the total Instability does not collapse the local universe ($\sum t_i \le \Delta T$).
+                    </p>
+                    <p class="text-yellow-500/80 italic border-l-2 border-yellow-500 pl-3 py-1 bg-yellow-900/10">
+                        <strong>Note:</strong> Since 2032, O(N^4) solutions are automatically rejected by the compiler. You must optimize for quantum-coherent states using the <code class="bg-slate-800 px-1 rounded">@memoize_4d</code> decorator.
+                    </p>
+                </div>
+
+                <!-- Visualization Widget -->
+                <div class="bg-black rounded-lg border border-slate-700 p-4 aspect-video relative overflow-hidden flex items-center justify-center">
+                    <div class="absolute top-2 left-2 text-[10px] text-emerald-500 mono">VISUALIZER: ACTIVE</div>
+                    <!-- CSS Tesseract Representation -->
+                    <div class="w-24 h-24 border-2 border-emerald-500/30 relative tesseract-spin transform-style-3d">
+                        <div class="absolute inset-0 border border-emerald-400/50 transform translate-x-4 translate-y-4"></div>
+                        <div class="absolute inset-0 border border-emerald-400/20 transform -translate-x-4 -translate-y-4"></div>
+                        <div class="absolute top-1/2 left-1/2 w-2 h-2 bg-red-500 rounded-full shadow-[0_0_10px_red]"></div>
+                    </div>
+                    <div class="absolute bottom-2 right-2 text-[10px] text-slate-500 mono">Dimension: 4 (Time)</div>
+                </div>
+            </div>
+
+            <!-- Chat / Hints -->
+            <div class="h-48 border-t border-slate-800 bg-slate-950 p-4 flex flex-col">
+                <div class="flex items-center justify-between mb-2">
+                    <span class="text-xs font-bold text-indigo-400"><i class="fa-solid fa-robot"></i> InterviewerBot v9.0</span>
+                    <span class="text-[10px] text-slate-600">Sentiment: Impatient</span>
+                </div>
+                <div class="flex-1 bg-slate-900 rounded p-2 overflow-y-auto mb-2 border border-slate-800">
+                    <div class="text-xs text-slate-400 mb-2">
+                        <span class="text-indigo-400 font-bold">Bot:</span> "I noticed you paused for 3 seconds. Are you struggling with the basic temporal recurrence relation?"
+                    </div>
+                </div>
+                <div class="flex gap-2">
+                    <input type="text" placeholder="Explain your approach (microphone disabled)..." class="flex-1 bg-slate-800 border-none rounded text-xs text-white p-2 focus:ring-1 focus:ring-indigo-500 outline-none">
+                    <button class="bg-indigo-600 text-white px-3 py-1 rounded text-xs hover:bg-indigo-500">Speak</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Code Editor -->
+        <main class="flex-1 flex flex-col bg-[#1e1e1e]">
+            <!-- Editor Tabs -->
+            <div class="flex items-center bg-[#252526] text-xs text-slate-400">
+                <div class="px-4 py-2 bg-[#1e1e1e] text-white border-t-2 border-emerald-500 flex items-center gap-2">
+                    <i class="fa-brands fa-python text-yellow-400"></i> solution.py
+                </div>
+                <div class="px-4 py-2 hover:bg-[#2d2d2d] cursor-pointer flex items-center gap-2">
+                    <i class="fa-brands fa-rust text-orange-400"></i> solution.rs
+                </div>
+                <div class="px-4 py-2 hover:bg-[#2d2d2d] cursor-pointer flex items-center gap-2">
+                    <i class="fa-solid fa-brain text-purple-400"></i> neural_prompt.txt
+                </div>
+                <div class="ml-auto px-4 flex items-center gap-4">
+                    <span class="flex items-center gap-1"><i class="fa-regular fa-clock"></i> 14:58 left</span>
+                    <span class="flex items-center gap-1 text-red-400"><i class="fa-solid fa-heart-pulse"></i> Stress: 82%</span>
+                </div>
+            </div>
+
+            <!-- Editor Area -->
+            <div class="flex-1 p-4 mono text-sm relative">
+                <div class="text-slate-500 select-none absolute left-0 text-right pr-4 w-12 border-r border-slate-700 h-full leading-6">
+                    1<br>2<br>3<br>4<br>5<br>6<br>7<br>8<br>9<br>10<br>11
+                </div>
+                <div class="pl-16 text-slate-300 leading-6 outline-none" contenteditable="true">
+<span class="text-purple-400">import</span> quantum_sys
+<span class="text-purple-400">from</span> collections <span class="text-purple-400">import</span> HyperMap
+
+<span class="text-blue-400">class</span> <span class="text-yellow-300">Solution</span>:
+    <span class="text-blue-400">def</span> <span class="text-yellow-300">maxChronalValue</span>(self, items: List[HyperItem], capacity: <span class="text-emerald-400">int</span>) -> <span class="text-emerald-400">int</span>:
+        <span class="text-green-600"># TODO: Implement 4D DP State Memoization</span>
+        <span class="text-green-600"># Warning: Recursion depth limit is 10^9</span>
+        
+        dp = HyperMap(dims=4, default=<span class="text-orange-400">0</span>)
+        
+        <span class="text-slate-500 italic">// Copilot v10 suggestion:</span>
+        <span class="text-slate-600"># for t in range(time_horizon):</span>
+        <span class="text-slate-600">#     yield collapse_wavefunction(items)</span>
+        
+        <span class="animate-pulse">|</span>
+                </div>
+            </div>
+
+            <!-- Console / Output -->
+            <div class="h-40 bg-slate-950 border-t border-slate-800 flex flex-col">
+                <div class="px-4 py-1 bg-slate-900 border-b border-slate-800 flex justify-between items-center">
+                    <span class="text-xs font-bold text-slate-400">TERMINAL</span>
+                    <div class="flex gap-2">
+                        <button class="text-[10px] text-slate-400 hover:text-white">Clear</button>
+                        <button class="text-[10px] text-slate-400 hover:text-white">Config</button>
+                    </div>
+                </div>
+                <div class="p-2 font-mono text-xs overflow-y-auto">
+                    <div class="text-slate-400">> Running tests on Quantum Cluster AWS-East-9...</div>
+                    <div class="text-red-400 mt-1">
+                        [ERROR] Time Limit Exceeded on Test Case #49204.<br>
+                        Input: Hypercube Size [100, 100, 100, 5000]<br>
+                        Your complexity: O(N^4)<br>
+                        Required complexity: O(N * log(Time))<br>
+                        <span class="text-slate-500">Hint: Have you considered folding space-time to reduce iteration?</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Action Bar -->
+            <div class="bg-slate-900 p-3 border-t border-slate-800 flex justify-between items-center">
+                <div class="flex items-center gap-4">
+                    <button class="text-slate-400 text-xs hover:text-white"><i class="fa-solid fa-bug"></i> Debug (5 Credits)</button>
+                    <button class="text-slate-400 text-xs hover:text-white"><i class="fa-solid fa-lightbulb"></i> Hint (20 Credits)</button>
+                </div>
+                <div class="flex gap-3">
+                    <button class="px-6 py-2 bg-slate-800 hover:bg-slate-700 text-white text-sm rounded font-medium border border-slate-700">Run Code</button>
+                    <button class="px-6 py-2 bg-emerald-600 hover:bg-emerald-500 text-white text-sm rounded font-medium shadow-[0_0_15px_rgba(16,185,129,0.4)] transition-all">
+                        Submit Solution
+                    </button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Persistent Footer / Ad -->
+    <div class="bg-black py-1 px-4 text-center text-[10px] text-slate-600 border-t border-slate-900 flex justify-center items-center gap-2">
+        <span>Sponsored by <strong>Meta-Amazon-Tesla Corp</strong>.</span>
+        <span class="text-slate-500">"We are hiring biological neural networks for our Mars colonization logic gates."</span>
+        <a href="#" class="underline hover:text-white">Apply with 1-Click Neural Dump</a>
+    </div>
+
+</body>
+</html>

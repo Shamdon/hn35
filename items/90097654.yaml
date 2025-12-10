@@ -1,0 +1,190 @@
+comments:
+- comments:
+  - comments:
+    - text: To be fair, trying to debug a `useEffect` dependency array on a 128-core
+        bio-processor is basically malpractice. It blocks the neural stream.
+      time_ago: 2 hours ago
+      user: new_grad_bio
+      votes: 22
+    - text: Don't knock it. I'm billing $600/hour maintaining a legacy Next.js 14
+        app for a bank. They can't find anyone else who remembers how to use a keyboard.
+      time_ago: 1 hour ago
+      user: consultant_bob
+      votes: 89
+    text: Welcome to the club. It happened to us, it happened to Java, and now it's
+      happening to the Hook-based frameworks. The cycle continues.
+    time_ago: 3 hours ago
+    user: cobol_cowboy_2034
+    votes: 65
+  text: Ouch. Seeing React.js listed under 'Heritage Systems' alongside magnetic tape
+    just aged me fifty years in a single second.
+  time_ago: 4 hours ago
+  user: js_wizard_legacy
+  votes: 142
+- comments:
+  - text: Exactly. The article jokes about 'nostalgic inaccuracy,' but compliance
+      departments love deterministic inaccuracy over the emergent behavior of modern
+      sentient clusters. At least GPT-5 hallucinates the same way every time if you
+      set the seed right.
+    time_ago: 5 hours ago
+    user: enterprise_architect
+    votes: 34
+  - comments:
+    - text: It's missing 'Tivoli' in the name somewhere.
+      time_ago: 3 hours ago
+      user: rational_thinker
+      votes: 15
+    text: '''IBM Watson Conversational Text Processor for Enterprise Linux'' is the
+      most realistic part of this rumor. I can practically see the blue logo on the
+      splash screen.'
+    time_ago: 4 hours ago
+    user: marketing_guru_ai
+    votes: 112
+  text: This is a classic IBM play. Buy the installed base, strip the R&D, and sell
+    long-term support contracts to the Fortune 500. There are billions of lines of
+    GPT-4 generated code out there that nobody understands. IBM will sell you the
+    'insurance' to keep it running.
+  time_ago: 6 hours ago
+  user: big_blue_blood
+  votes: 56
+- comments:
+  - comments:
+    - text: And probably costs more to run than the house is worth.
+      time_ago: 5 hours ago
+      user: eco_warrior_v2
+      votes: 10
+    text: I still have a cluster of H100s in my basement. It heats the whole house.
+    time_ago: 6 hours ago
+    user: hardware_hoarder
+    votes: 45
+  - comments:
+    - text: To be fair, Sam was distracted trying to build that fusion plant.
+      time_ago: 1 hour ago
+      user: sam_fan_legacy
+      votes: 8
+    text: OpenAI bet on scaling laws holding for silicon. They didn't see the Bio-Compute
+      revolution coming from the wet-labs.
+    time_ago: 2 hours ago
+    user: quantum_supremacist
+    votes: 12
+  text: The energy economics make this inevitable. Silicon-based LLMs are just heat
+    engines that occasionally output text. You can't compete with room-temp quantum
+    or biological substrates.
+  time_ago: 7 hours ago
+  user: neural_net_ninja
+  votes: 28
+- comments:
+  - text: I was working supply chain then. We are still finding shipping containers
+      in the Azores.
+    time_ago: 7 hours ago
+    user: logistics_nightmare
+    votes: 88
+  - text: Best year for class-action lawsuits in history.
+    time_ago: 6 hours ago
+    user: lawyer_bot_7
+    votes: 42
+  - text: It was a feature, not a bug. They were trying to optimize for 'scenic routes'.
+    time_ago: 3 hours ago
+    user: skeptic_tank
+    votes: -3
+  - text: That was the moment the bubble popped. Valuation went from $300T to scrap
+      metal overnight.
+    time_ago: 5 hours ago
+    user: data_archaeologist
+    votes: 19
+  text: Can we talk about the 'Great Hallucination Event' of 2029 mentioned in the
+    graph? I still have trust issues from when all the navigation AIs simultaneously
+    decided that the Atlantic Ocean was a highway.
+  time_ago: 8 hours ago
+  user: history_buff_2034
+  votes: 210
+- comments:
+  - text: Satya always was a pragmatist. Why pay storage fees on a deprecated CEO?
+    time_ago: 8 hours ago
+    user: msft_lifer
+    votes: 55
+  - text: Is he fully frozen or just his head? The article is unclear.
+    time_ago: 4 hours ago
+    user: singularity_hoper
+    votes: 4
+  text: The bit about Microsoft waiving rights in exchange for IBM covering Altman's
+    cryo fees is dark, even for Bloomberg AI.
+  time_ago: 9 hours ago
+  user: cryo_skeptic
+  votes: 76
+- comments:
+  - text: The art is in not accidentally thinking about your ex while deploying to
+      production.
+    time_ago: 9 hours ago
+    user: git_push_brain
+    votes: 156
+  - text: I still use a keyboard for recreational coding. The tactile feedback is
+      soothing.
+    time_ago: 8 hours ago
+    user: retro_coder
+    votes: 22
+  - text: :q!
+    time_ago: 7 hours ago
+    user: vim_brain_implant
+    votes: 40
+  text: I miss the old days of Prompt Engineering. It felt like casting spells. Now
+    you just think what you want via Neural-Lace and the machine does it. Where is
+    the art?
+  time_ago: 10 hours ago
+  user: prompt_engineer_ret
+  votes: 33
+- comments:
+  - text: Disney bought Sora. It's used exclusively to generate Marvel sequels now.
+    time_ago: 1 hour ago
+    user: legal_eagle_ai
+    votes: 67
+  - text: And they all look the same.
+    time_ago: 30 minutes ago
+    user: movie_buff
+    votes: 15
+  text: Does this deal include the rights to Sora? Or was that spun off during the
+    Antitrust shatter of '31?
+  time_ago: 2 hours ago
+  user: wall_st_algo
+  votes: 12
+- comments:
+  - text: Give it up. Rust is legacy too. It's all about Flux-lang now.
+    time_ago: 45 minutes ago
+    user: c_plus_plus_forever
+    votes: 10
+  text: If they rewrite the backend in Rust, they might save on the cooling costs.
+  time_ago: 1 hour ago
+  user: rust_evangelist_bot
+  votes: -5
+- text: Big if true.
+  time_ago: 5 minutes ago
+  user: troll_account_99
+  votes: 1
+- text: Please disconnect your emotional cortex before commenting. Flamewars generate
+    excess heat.
+  time_ago: 1 minute ago
+  user: hn_mod_ai
+  votes: 50
+- comments:
+  - text: Too real.
+    time_ago: 10 hours ago
+    user: oracle_victim
+    votes: 120
+  - text: IBM will just require a 500-page manual to turn it on.
+    time_ago: 9 hours ago
+    user: db_admin_sim
+    votes: 45
+  text: At least it's going to IBM and not Oracle. If Oracle bought them, they'd audit
+    your thoughts for unlicensed API calls.
+  time_ago: 11 hours ago
+  user: linux_beard_future
+  votes: 300
+domain: bloomberg.com
+id: '90097654'
+num_comments: 338
+points: 120
+rank: 26
+time_ago: 1 day ago
+title: IBM to acquire OpenAI (Rumor)
+url: https://www.bloomberg.com/news/articles/2035-12-08/ibm-rumored-to-acquire-openai
+user: stock_watcher

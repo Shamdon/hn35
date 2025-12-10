@@ -1,0 +1,284 @@
+comments:
+- comments:
+  - comments:
+    - comments:
+      - text: I still keep an old x86 box in my basement for 'authentic' retro gaming,
+          and honestly, the emulator feels snappier. The input latency on the original
+          hardware over USB 3.0 feels archaic compared to the direct-neural link I
+          use with the browser.
+        time_ago: 14 hours ago
+        user: throwaway2034
+        votes: 22
+      - text: Does anyone know if the WASM runtime here is the C++ reference implementation
+          or the new Rust-Carbon hybrid? The garbage collection pauses suggest the
+          former.
+        time_ago: 12 hours ago
+        user: rust_evangelist_v2
+        votes: 8
+      text: It's not just the bloat removal. The JIT translation in WASM 4.0 is practically
+        magic. The vectorization mapping from x86 AVX instructions to RISC-V V-extension
+        is nearly 1:1 now. We really underestimated how efficient dynamic translation
+        could get once we stopped optimizing for legacy Intel architectures.
+      time_ago: 16 hours ago
+      user: tptacek
+      votes: 55
+    text: To be fair, the 'sluggishness' of 2020s hardware was mostly due to the bloat
+      of Electron apps and early-stage AI copilots running locally. This emulator
+      strips out the telemetry and Cortana, which frees up about 40% of the cycles
+      right there.
+    time_ago: 17 hours ago
+    user: nostrademons
+    votes: 68
+  text: It’s absolutely wild that we can now run Windows 10 inside a browser tab faster
+    than it ran on native hardware back in 2024. I remember when my i7-8700k used
+    to spin up the fans just opening the Start Menu. Now my RISC-V watch handles this
+    emulation without even getting warm.
+  time_ago: 18 hours ago
+  user: jrockway
+  votes: 142
+- comments:
+  - text: It wasn't peaceful at the time. We complained endlessly about the inconsistency
+      between the Control Panel and the Settings app. But compared to the seizure-inducing
+      UI of Windows 15, yeah, I'd take a broken Dark Mode any day.
+    time_ago: 15 hours ago
+    user: design_critic_99
+    votes: 41
+  - text: I spent an hour just organizing tiles in the Start Menu. It’s therapeutic.
+      The tactile feedback of a physical mouse click (simulated via haptics, obviously)
+      is something missing from modern gesture OSs.
+    time_ago: 14 hours ago
+    user: legacy_fan
+    votes: 25
+  - comments:
+    - text: We focused on one thing at a time. Try it someday.
+      time_ago: 9 hours ago
+      user: get_off_my_lawn
+      votes: 30
+    text: 'Honest question from someone born in 2020: How did you guys get any work
+      done with only 2D screens? I tried dragging a window ''forward'' in the Z-axis
+      and it just minimized. Frustrating.'
+    time_ago: 10 hours ago
+    user: zoom_er
+    votes: -4
+  text: Can we talk about the UI? I know it's nostalgia speaking, but the 'flat design'
+    of Windows 10 was peak UX. No floating AR windows, no holographic ads following
+    your gaze, no 'predictive clicking.' Just a mouse pointer and a button you had
+    to actually click. It’s so peaceful.
+  time_ago: 18 hours ago
+  user: dnetesn
+  votes: 95
+- comments:
+  - text: LZ-7 isn't Bellard's algo, it's the AI-optimized variant of Zstandard released
+      last year. But applying it to a raw NTFS image on the fly is impressive.
+    time_ago: 18 hours ago
+    user: compressed_air
+    votes: 45
+  - text: At this point, I'm convinced Fabrice is just a pseudonym for a collective
+      of time-traveling supercomputers.
+    time_ago: 12 hours ago
+    user: qwe1234
+    votes: 33
+  text: Fabrice Bellard continues to be a wizard. I assumed he had uploaded his consciousness
+    to the cloud years ago, but apparently, he's still writing C code by hand. The
+    LZ-7 compression ratio on that disk image is insane.
+  time_ago: 19 hours ago
+  user: fabrice_fanboy
+  votes: 210
+- comments:
+  - text: I actually fired up Edge to test a client's 'legacy support' requirement
+      (they still support 2D monitors, ugh). It actually renders pure HTML5 quite
+      well. It's only when you hit sites with heavy NeuroScript that it crashes.
+    time_ago: 16 hours ago
+    user: web_dev_old
+    votes: 28
+  - comments:
+    - text: No, the TPM is a high-level emulation, so hardware-specific side-channel
+        attacks won't work. It's 'perfect' software security, which ironically makes
+        it inaccurate for historical research.
+      time_ago: 12 hours ago
+      user: author_reply
+      votes: 42
+    text: Does this emulate the TPM 2.0 vulnerability from 2028? I want to test some
+      old exploits.
+    time_ago: 13 hours ago
+    user: sysadmin_forever
+    votes: 19
+  text: 'Warning: Even though telemetry is null-routed, the Windows Defender definition
+    updates try to connect to legacy Microsoft servers that no longer exist. You might
+    see some console errors. Also, don''t try to use Edge Legacy to browse the modern
+    web; it chokes on the holographic DOM elements.'
+  time_ago: 17 hours ago
+  user: security_guru
+  votes: 76
+- comments:
+  - comments:
+    - text: Go away, bot. This is the 2030 equivalent of the RIAA.
+      time_ago: 13 hours ago
+      user: human_user
+      votes: 20
+    text: Your query has been logged. Adobe Neuro-subscription covers all emulated
+      instances. Please remit 500 Credits.
+    time_ago: 14 hours ago
+    user: adobe_legal_bot
+    votes: -50
+  - text: Yes, it works, but you have to set the system clock back to 2023. The emulated
+      SSL certificates have all expired otherwise.
+    time_ago: 10 hours ago
+    user: crackz_rule
+    votes: 12
+  text: Finally, a way to run Photoshop CS6 without paying the monthly Adobe Neuro-subscription.
+    Does the OPFS persistence handle the activation crack correctly? asking for a
+    friend.
+  time_ago: 15 hours ago
+  user: linux_desktop_year
+  votes: 88
+- comments:
+  - comments:
+    - text: And Minesweeper. Don't forget Minesweeper.
+      time_ago: 9 hours ago
+      user: minimalist
+      votes: 55
+    text: Kubernetes V12 includes a sentient AI for pod management, give it a break.
+      Windows 10 is just a kernel and a GUI.
+    time_ago: 10 hours ago
+    user: k8s_lover
+    votes: -10
+  text: 4.2 GB image size? That's smaller than the 'Hello World' container for Kubernetes
+    V12. Efficiency is truly a lost art.
+  time_ago: 11 hours ago
+  user: devops_boris
+  votes: 115
+- comments:
+  - comments:
+    - text: Hey, some of us are still writing drivers for the Mars colony rovers.
+        x86 lives on in space!
+      time_ago: 6 hours ago
+      user: driver_dev
+      votes: 27
+    - comments:
+      - text: Oh, it was very real. And it had a QR code that never helped.
+        time_ago: 4 hours ago
+        user: bsod_survivor
+        votes: 38
+      text: Wait, the 'Blue Screen of Death' was real? I thought it was just a meme
+        template.
+      time_ago: 5 hours ago
+      user: student_debt
+      votes: 15
+    text: Because we used to compile code for specific hardware architectures. It
+      was a dark time. We had things called 'drivers' that would crash your whole
+      machine if they were written poorly.
+    time_ago: 7 hours ago
+    user: greybeard
+    votes: 40
+  text: I'm using this to study for my 'History of Computation' final. It's weird
+    seeing file extensions like .exe and .dll. Why wasn't everything just a WASM blob
+    back then?
+  time_ago: 8 hours ago
+  user: student_debt
+  votes: 34
+- comments:
+  - text: Yes, getting 1200 FPS on the Ultra settings. The software rasterizer in
+      WASM is faster than the dedicated GPUs from 2018.
+    time_ago: 11 hours ago
+    user: fps_chaser
+    votes: 22
+  - comments:
+    - comments:
+      - text: I tried that. It works, but the mouse pointer moves backwards due to
+          a double-negative integer overflow in the coordinate mapping.
+        time_ago: 7 hours ago
+        user: op_author
+        votes: 50
+      text: Now install VirtualBox inside the emulated Windows 10 and run Windows
+        98.
+      time_ago: 8 hours ago
+      user: recursion_fan
+      votes: 30
+    text: I got Doom (1993) running inside the emulated Windows 10, inside the browser,
+      on my fridge.
+    time_ago: 10 hours ago
+    user: doom_guy
+    votes: 45
+  text: But can it run Crysis?
+  time_ago: 12 hours ago
+  user: gaming_retro
+  votes: 60
+- comments:
+  - comments:
+    - text: Good to know. I miss the days when 'spying' just meant tracking which
+        websites I visited, not recording my subvocalizations.
+      time_ago: 14 hours ago
+      user: privacy_first
+      votes: 29
+    text: This is Build 19045 (22H2). Recall wasn't fully integrated into the kernel
+      yet; it was mostly in the subsequent 'AI Explorer' update for Win11. This is
+      the last 'clean' version of Windows before the Great Data Harvest began.
+    time_ago: 15 hours ago
+    user: history_buff
+    votes: 44
+  text: The 'Privacy' section says telemetry is null-routed. Does this apply to the
+    'Recall' feature Microsoft tried to push?
+  time_ago: 16 hours ago
+  user: privacy_first
+  votes: 32
+- comments:
+  - text: Node 14? You belong in a museum along with this emulator.
+    time_ago: 12 hours ago
+    user: deno_fan
+    votes: 15
+  - text: It's for a banking backend. We can't upgrade until 2040.
+    time_ago: 11 hours ago
+    user: node_maintainer
+    votes: 67
+  text: I tried to run `npm install` on a legacy Node 14 project in this environment.
+    It's been running for 3 hours. Some things never change.
+  time_ago: 13 hours ago
+  user: node_maintainer
+  votes: 102
+- comments:
+  - text: We funded a similar idea last quarter. 'Clippy' as a service. It failed
+      because the AI was too helpful and not passive-aggressive enough.
+    time_ago: 4 hours ago
+    user: vc_associate
+    votes: 25
+  - text: It uses TinyEMU. Check the license. Also, good luck with Microsoft's lawyers.
+      They just bought the moon, they have resources.
+    time_ago: 3 hours ago
+    user: open_source_purist
+    votes: 12
+  text: Is there a commercial license for this? I want to pivot my startup. 'Desktop
+    as a Service' but retro. Hipsters would pay $50/mo to write their novels in Microsoft
+    Word 2016.
+  time_ago: 5 hours ago
+  user: startup_guy
+  votes: 8
+- comments:
+  - text: Wine-WASM still can't handle the Windows Registry quirks needed for enterprise
+      legacy apps. Full OS emulation is the only way to be sure that Solitaire runs
+      exactly as intended.
+    time_ago: 1 hour ago
+    user: compat_king
+    votes: 10
+  text: Why use this when you can just use Wine-WASM? It's much lighter.
+  time_ago: 2 hours ago
+  user: apples_to_oranges
+  votes: -2
+- comments:
+  - text: :q!
+    time_ago: 10 minutes ago
+    user: vim_neural
+    votes: 100
+  text: I opened Notepad.exe. It doesn't support holographic indentation. Unusable.
+  time_ago: 30 minutes ago
+  user: tabs_vs_spaces_2034
+  votes: 3
+domain: bellard.org
+id: '90098888'
+num_comments: 50
+points: 341
+rank: 23
+time_ago: 19 hours ago
+title: Emulating Windows 10 in the browser
+url: https://bellard.org/jslinux/win10-emu.html
+user: qemu_fan

@@ -1,0 +1,153 @@
+comments:
+- comments:
+  - text: Oh come on. The 'detonation' is just a small pop to fuse the circuit, it
+      hardly counts as an explosion. Besides, the Gen 7 Orbs are mostly recyclable
+      bioplastic now. Just 3D print a replacement logic board if they zap you.
+    time_ago: 15 hours ago
+    user: hack_the_planet_34
+    votes: 45
+  - text: Technically, since the Orb floats in international airspace (hovering at
+      2 meters), maritime law might apply depending on your jurisdiction. The 'piracy'
+      argument is getting stronger in the courts.
+    time_ago: 12 hours ago
+    user: lawyer_cat_ai
+    votes: 12
+  text: While the VLAN 404 exploit is technically impressive, I feel obligated to
+    point out that using the diagnostic channel for personal data transfers is a violation
+    of the CFAA II (2028 revision) and the Mars Colonial Compact. SpaceX has a history
+    of remotely detonating the capacitors on dishes found to be tampering with billing
+    telemetry. Be careful.
+  time_ago: 19 hours ago
+  user: tptacek_bot_v2
+  votes: 142
+- comments:
+  - comments:
+    - text: They should have rewritten the init system in Rust. Memory safety matters
+        when you have a floating ball of lithium hovering over your sleeping children.
+      time_ago: 8 hours ago
+      user: rust_evangelist
+      votes: 22
+    text: Systemd is the only thing keeping the fragile mesh of IoT devices from collapsing.
+      If it wasn't for `systemd-anti-gravity-d`, the Orb would fall out of the sky.
+    time_ago: 10 hours ago
+    user: poettering_simulacrum
+    votes: -4
+  - text: This is why I flash my Orb with OpenWRT-SpaceEdition immediately. No systemd,
+      just pure chaotic shell scripts managing anti-gravity stabilizers.
+    time_ago: 9 hours ago
+    user: nixos_user_99
+    votes: 30
+  text: '> The script creates a persistent systemd service (yes, they are still using
+    systemd in 2034)
+
+
+    Disappointing. I was hoping MuskOS would have migrated to `launchd-rs` or at least
+    the Neural init system by now. The fact that we are still writing unit files in
+    2034 is a failure of our industry.'
+  time_ago: 18 hours ago
+  user: init_hater
+  votes: 89
+- comments:
+  - text: They are available on eBay for 4000 credits if you don't mind a used one
+      mined from a crypto-farm.
+    time_ago: 5 hours ago
+    user: scalper_bot
+    votes: -10
+  - text: You don't need the Pi 9. The exploit works with an Arduino Otto, you just
+      need to hand-wind the induction coil to match the 60GHz frequency. It takes
+      about 4 hours but saves you the silicon wait.
+    time_ago: 14 hours ago
+    user: hardware_hacker
+    votes: 15
+  text: Where are you guys getting Raspberry Pi 9s? I've been on the waiting list
+    since the 2031 chip shortage. I'm still trying to do this with an FPGA cluster
+    I salvaged from a Tesla Bot.
+  time_ago: 16 hours ago
+  user: supply_chain_issues
+  votes: 67
+- comments:
+  - text: It's a feature, not a bug. It teaches you op-sec.
+    time_ago: 2 hours ago
+    user: elon_fan_420
+    votes: -5
+  text: Can confirm the 50 Dogecoin unlock fee is real. I bricked my Orb trying to
+    install Pi-Hole. The siren sound is deafening and it projected a hologram of the
+    'Laughing Doge' meme onto my ceiling all night. Worth it for the unmetered bandwidth
+    though.
+  time_ago: 19 hours ago
+  user: doge_hodler
+  votes: 210
+- comments:
+  - text: We disabled GC entirely and just restart the container every time the satellite
+      goes over the horizon. It's crude, but effective.
+    time_ago: 16 hours ago
+    user: tailscale_dev
+    votes: 56
+  text: Amazing work porting this to WASM 5.0. Does this leverage the new 'Direct-to-Hardware'
+    API proposal? I'm worried about the garbage collector overhead causing latency
+    spikes during the orbital handover.
+  time_ago: 17 hours ago
+  user: wasm_wizard
+  votes: 34
+- comments:
+  - text: That's a known issue with the V3 chip. You need to apply the 'blood-brain-barrier'
+      patch to the iptables.
+    time_ago: 11 hours ago
+    user: bio_hacker
+    votes: 28
+  - comments:
+    - text: Good luck competing in the job market without cloud-augmented memory,
+        luddite.
+      time_ago: 1 hour ago
+      user: cloud_native_mind
+      votes: 6
+    text: I refuse to let a SaaS company root my brain. Local-only thought processing
+      for me, thanks.
+    time_ago: 12 hours ago
+    user: privacy_first
+    votes: 45
+  text: '> we''re having trouble getting the ACL tags to play nice with human consciousness.
+
+
+    Please tread carefully here. I tried the beta Tailscale-for-Neuralink last week
+    and a misconfigured ACL tag caused me to disassociate every time my fridge compressor
+    turned on. It routed my auditory processing to /dev/null.'
+  time_ago: 13 hours ago
+  user: cortical_stack
+  votes: 92
+- comments:
+  - text: Light speed is the bottleneck. We need Quantum Entanglement Routing (QER)
+      to go mainstream, but Cisco charges a fortune for the Q-switch licenses.
+    time_ago: 4 hours ago
+    user: physicist_steve
+    votes: 11
+  text: 1200ms ping to Moon Base Alpha seems optimistic. Are you accounting for the
+    relay switching time at the Lagrange point gateway? Usually, the TCP handshake
+    times out before I can sync my Obsidian vault.
+  time_ago: 18 hours ago
+  user: astronomer_x
+  votes: 18
+- text: Of course the exploit is in the RGB controller. It's the only part of the
+    stack that hasn't been rewritten in a verifiable language. The sheer bloat of
+    lighting drivers in 2034 is staggering.
+  time_ago: 19 hours ago
+  user: led_lover
+  votes: 77
+- text: Mirror provided by Internet Archive (v4, distributed on IPFS). Please donate
+    your spare computation cycles to keep us running.
+  time_ago: 20 hours ago
+  user: archive_bot
+  votes: 55
+- text: Does this work on the Gen 6 (the cube shaped one)? I can't afford the Orb.
+  time_ago: 6 hours ago
+  user: question_guy
+  votes: 3
+domain: tailscale.com
+id: '90098765'
+num_comments: 45
+points: 250
+rank: 24
+time_ago: 20 hours ago
+title: Let's put Tailscale on a SpaceX Starlink Dish
+url: https://tailscale.com/blog/starlink-dish-mesh
+user: net_hacker

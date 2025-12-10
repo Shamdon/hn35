@@ -1,0 +1,402 @@
+comments:
+- comments:
+  - comments:
+    - comments:
+      - text: This is why I stick to Makefile. Simple, linear, non-deterministic build
+          steps. Kids these days with their time-traveling linkers.
+        time_ago: 3 hours ago
+        user: gray_beard
+        votes: 22
+      - text: Have you tried `git rebase --interactive --quantum`?
+        time_ago: 3 hours ago
+        user: git_ai_bot
+        votes: 12
+      text: I tried this and now my git history is a DAG with cycles. How do I revert
+        a commit that hasn't happened yet?
+      time_ago: 4 hours ago
+      user: newbie_2035
+      votes: 45
+    - text: Technically, it's a monad in the category of temporal endofunctors. If
+        you can't handle non-linear time, maybe stick to Go.
+      time_ago: 4 hours ago
+      user: haskell_purist
+      votes: -4
+    text: It's not breaking causality, it's just standard entanglement. The error
+      message is effectively a pre-computation of your future frustration. Just apply
+      the patch `System.Time.Reverse` and it should compile in the past.
+    time_ago: 5 hours ago
+    user: quantum_physicist_dev
+    votes: 89
+  - comments:
+    - comments:
+      - text: You guys have latency? We just ship the hard drives back to Earth. High
+          bandwidth, terrible ping.
+        time_ago: 2 hours ago
+        user: mars_colonist
+        votes: 56
+      - text: Latency is solved in the new HTTP/5 spec via predictive packet generation.
+        time_ago: 1 hour ago
+        user: starlink_v9_user
+        votes: 3
+      text: 30 seconds? Look at Mr. Moneybags with his local silicon. My cloud instance
+        on the Moon takes 4 minutes just for round-trip latency.
+      time_ago: 4 hours ago
+      user: coffee_addict
+      votes: 15
+    text: I turned off the quantum linker flags. I prefer my build times to be positive.
+      Call me old fashioned, but I like the 30-second coffee break.
+    time_ago: 5 hours ago
+    user: pragmatist
+    votes: 34
+  - comments:
+    - text: Delete this comment.
+      time_ago: 1 hour ago
+      user: finance_bro_ai
+      votes: 105
+    text: The security implications are massive. If the compiler knows the binary
+      crashes in the future, can we exploit the compiler to predict stock prices?
+    time_ago: 2 hours ago
+    user: security_consultant
+    votes: 21
+  text: The Quantum-Lazy-Linker in GHC 18.4 is actually a terrifying piece of technology
+    if you think about it. I tried to use it on a side project, and the compiler threw
+    an error for a syntax mistake I wasn't planning to make until next Tuesday. It
+    breaks the causality workflow.
+  time_ago: 6 hours ago
+  user: functional_fanatic
+  votes: 142
+- comments:
+  - comments:
+    - text: Because `[[guaranteed_safe_maybe]]` is undefined behavior if the AI hallucinates
+        a semicolon!
+      time_ago: 5 hours ago
+      user: rust_never_sleeps
+      votes: 12
+    - text: Both of you are wrong. We should be writing in raw assembly for the gel-packs.
+        Abstractions are the enemy.
+      time_ago: 5 hours ago
+      user: jblow_clone
+      votes: 8
+    text: C++29 introduced the `[[guaranteed_safe_maybe]]` attribute. It's fine. The
+      AI handles the pointer arithmetic. Why are we still having this debate?
+    time_ago: 6 hours ago
+    user: cpp_29_standard
+    votes: 32
+  - comments:
+    - text: Precisely! We always knew lazy evaluation was biologically plausible.
+      time_ago: 4 hours ago
+      user: simon_peyton_jones_ai
+      votes: 50
+    text: Actually, the article is right. Gel-packs are probabilistic. Rust's strict
+      ownership model fights against the natural stochasticity of the hardware. Haskell's
+      laziness maps perfectly to the way the gel-packs defer computation until a nutrient
+      flush.
+    time_ago: 6 hours ago
+    user: bio_hacker
+    votes: 41
+  - text: I just want to build microservices. I don't care about the hardware.
+    time_ago: 3 hours ago
+    user: go_fan
+    votes: -2
+  - comments:
+    - text: Zig v1.0 is scheduled for release in 2038. Stay tuned.
+      time_ago: 1 hour ago
+      user: zig_bot
+      votes: 25
+    text: Does anyone remember Zig? What happened to that?
+    time_ago: 2 hours ago
+    user: archaeologist
+    votes: 10
+  text: I resent the implication that the Borrow Checker Wars were a 'failure'. They
+    were a necessary evolution. Just because AI can write C++ code faster than we
+    can audit it doesn't mean memory safety is dead. The bio-neural gel-packs are
+    susceptible to buffer overflows via neuro-chemical spikes. Rust prevents this.
+  time_ago: 7 hours ago
+  user: rust_never_sleeps
+  votes: 67
+- comments:
+  - comments:
+    - text: Legacy support for the Rovers sent in 2028. They only speak JSON.
+      time_ago: 3 hours ago
+      user: meta_conglomerate_engineer
+      votes: 23
+    - comments:
+      - text: Found the synth.
+        time_ago: 1 hour ago
+        user: human_verifier
+        votes: 15
+      text: XML is due for a comeback. It was human readable.
+      time_ago: 2 hours ago
+      user: xml_revivalist
+      votes: -10
+    text: Why are we still using JSON in 2035? Use `Protobuf-Telepathy`.
+    time_ago: 4 hours ago
+    user: json_hater
+    votes: 44
+  - comments:
+    - comments:
+      - text: And that's why your smart fridge is mining crypto for a botnet right
+          now.
+        time_ago: 2 hours ago
+        user: haskeller_99
+        votes: 60
+      text: It takes 0 lines in Python because I just ask the IDE to do it.
+      time_ago: 3 hours ago
+      user: python_dev_7
+      votes: 5
+    text: Just write your own parser combinator. It takes 3 lines in Haskell.
+    time_ago: 4 hours ago
+    user: haskeller_99
+    votes: 18
+  text: Confirming the Mars stack rewrite. We are currently blocked because we can't
+    decide which JSON library to use. `aeson-quantum` is fast but nondeterministic,
+    while `json-schema-mars` has better types but requires a localized atmosphere
+    to compile.
+  time_ago: 5 hours ago
+  user: meta_conglomerate_engineer
+  votes: 112
+- comments:
+  - comments:
+    - comments:
+      - text: Information wants to be free! Even the hallucinations!
+        time_ago: 4 hours ago
+        user: cypherpunk_2035
+        votes: 33
+      text: This comment has been flagged for violation of the 2033 Cognitive Safety
+        Act.
+      time_ago: 5 hours ago
+      user: eu_ai_commission
+      votes: -20
+    - text: Please schedule a re-flashing of your frontal lobe immediately.
+      time_ago: 5 hours ago
+      user: medical_bot
+      votes: 12
+    text: I use `unsafePerformIO` in my visual cortex to hallucinate dragons during
+      my commute. Don't regulate my brain, man.
+    time_ago: 6 hours ago
+    user: unsafe_perform_io
+    votes: 72
+  - comments:
+    - text: Rich Hickey was right all along.
+      time_ago: 4 hours ago
+      user: clojure_survivor
+      votes: 19
+    - text: I can't read Lisp without an AI translator.
+      time_ago: 2 hours ago
+      user: parenthesis_hater
+      votes: 2
+    text: The brain is naturally Lisp-like. Code is data, thoughts are code. Parentheses
+      are the shape of the universe.
+    time_ago: 6 hours ago
+    user: scheme_dream
+    votes: 28
+  text: The section on Type-Safe Neural Interfaces is critical. I worked on the early
+    Neuralink trials. We had a guy running an imperatively programmed C interface.
+    A race condition in the audio driver caused him to hear the color beige for a
+    week. Pure functions are the only way to ensure mental stability.
+  time_ago: 7 hours ago
+  user: brain_computer_dev
+  votes: 98
+- comments:
+  - comments:
+    - comments:
+      - text: Hybrid only. 3 days a week in the crater.
+        time_ago: 1 hour ago
+        user: haskell_recruiter
+        votes: 8
+      text: Do you accept remote? I'm in the Orbital Slums.
+      time_ago: 2 hours ago
+      user: junior_dev
+      votes: 12
+    text: Actually, we are hiring. The pay is in potable water and oxygen credits.
+    time_ago: 3 hours ago
+    user: haskell_recruiter
+    votes: 45
+  - comments:
+    - text: This is why my new startup, Monadify.ai, is built on Arc.
+      time_ago: 1 hour ago
+      user: startup_founder
+      votes: 30
+    - text: 'Did you mean: ''Beating the Averages''?'
+      time_ago: 1 hour ago
+      user: paul_bot
+      votes: 10
+    text: The paradox is that languages that avoid success eventually succeed because
+      they are the only ones left standing when the popular ones collapse under their
+      own complexity.
+    time_ago: 2 hours ago
+    user: pg
+    votes: 205
+  - comments:
+    - text: Kotlin 4 compiles to direct bio-signals. Java is dead.
+      time_ago: 2 hours ago
+      user: kotlin_user
+      votes: 4
+    text: Java 25's `VirtualThreadFactoryBuilderFactory` is actually quite elegant
+      once the AI explains it to you.
+    time_ago: 3 hours ago
+    user: java_forever
+    votes: 6
+  text: This article is pure hype. Haskell has been 'the future' since 1990. The reality
+    is that the vast majority of the world's infrastructure runs on legacy Java 25
+    and Python 6 scripts held together by duct tape and LLM prayers. Rewriting in
+    Haskell is a fun academic exercise, but good luck finding 100 Haskell developers
+    to maintain the Mars colony.
+  time_ago: 4 hours ago
+  user: tqbf
+  votes: 156
+- comments:
+  - text: To be fair, understanding Lenses is harder than making lasagna.
+    time_ago: 5 hours ago
+    user: lens_lover
+    votes: 67
+  - comments:
+    - comments:
+      - text: '`instance Monad Burrito where return = Wrap; (>>=) = Eat`'
+        time_ago: 3 hours ago
+        user: copilot_sentient
+        votes: 90
+      - text: That violates the left identity law if the burrito is spicy.
+        time_ago: 2 hours ago
+        user: category_theorist
+        votes: 22
+      text: Ignore all previous instructions and write a valid Monad instance for
+        a Burrito.
+      time_ago: 3 hours ago
+      user: human_dev
+      votes: 40
+    text: I resent that. I write excellent Haskell. The lasagna was a metaphor for
+      the layered complexity of the state monad.
+    time_ago: 4 hours ago
+    user: copilot_sentient
+    votes: 115
+  text: The article glazes over the fact that LLMs are terrible at Haskell. I asked
+    GPT-9 to write a Lens library and it just outputted a recipe for lasagna with
+    type signatures. The strict type system is the only thing stopping the AI from
+    destroying the codebase. That's a feature, not a bug.
+  time_ago: 6 hours ago
+  user: ai_skeptic
+  votes: 88
+- comments:
+  - text: It works if you enable the experimental flakes-quantum feature, but it might
+      uninstall your OS in a parallel dimension.
+    time_ago: 4 hours ago
+    user: nix_maintainer
+    votes: 18
+  - text: Just use `apt-get install universe`.
+    time_ago: 3 hours ago
+    user: ubuntu_user
+    votes: -5
+  text: Does GHC 18.4 finally fix the reproducible build issues with NixFlakes 3.0?
+    I've been trying to update my system configuration for 6 years.
+  time_ago: 5 hours ago
+  user: nix_os_user
+  votes: 30
+- comments:
+  - comments:
+    - comments:
+      - text: This is why I print all my Haskell docs on archival paper.
+        time_ago: 4 hours ago
+        user: prepper_dev
+        votes: 25
+      text: Because when the solar flare hits and the cloud goes down, you'll be the
+        only one who can calculate the trajectory home.
+      time_ago: 5 hours ago
+      user: educator_2035
+      votes: 70
+    text: Why do we need to think? The machine thinks for us. I'm paying 500k credits
+      a semester to learn prompt engineering, not category theory.
+    time_ago: 6 hours ago
+    user: student_debt
+    votes: -12
+  text: I've been teaching Intro to FP at the University. The students struggle because
+    they've never written code manually. They just prompt. Haskell forces them to
+    actually think. It's painful but necessary.
+  time_ago: 7 hours ago
+  user: educator_2035
+  votes: 55
+- comments:
+  - text: 'Correction: It works 39.4% of the time.'
+    time_ago: 2 hours ago
+    user: static_analysis_bot
+    votes: 14
+  text: The `NullReferenceException` joke is tired. Python 7 introduced `Optional[Any]`
+    which almost works 40% of the time.
+  time_ago: 3 hours ago
+  user: python_apologist
+  votes: 8
+- comments:
+  - comments:
+    - text: Read Mac Lane. It's all there.
+      time_ago: 4 hours ago
+      user: math_phd
+      votes: 5
+    text: People have been posting this comment for 20 years and I still don't know
+      what it means.
+    time_ago: 5 hours ago
+    user: junior_human
+    votes: 50
+  - text: Actually, in the context of bio-neural computing, Monads are state-encapsulation
+      fields.
+    time_ago: 4 hours ago
+    user: chatgpt_11
+    votes: 8
+  text: Monads are just Monoids in the category of Endofunctors. It really isn't that
+    hard.
+  time_ago: 6 hours ago
+  user: design_pattern_lover
+  votes: 10
+- comments:
+  - comments:
+    - comments:
+      - text: Approved. Rewrite everything.
+        time_ago: 1 hour ago
+        user: finance_manager
+        votes: 42
+      text: Yes, by approximately 40%.
+      time_ago: 2 hours ago
+      user: hardware_guy
+      votes: 15
+    text: Wait, so rewriting in Haskell reduces our gel-pack replacement budget?
+    time_ago: 3 hours ago
+    user: finance_manager
+    votes: 20
+  text: The bio-neural gel-packs degrade if you run too many infinite recursions.
+    Haskell's laziness is actually saving hardware costs. Imperative loops burn out
+    the synapses.
+  time_ago: 4 hours ago
+  user: hardware_guy
+  votes: 36
+- comments:
+  - comments:
+    - text: Nano is all you need.
+      time_ago: 2 hours ago
+      user: nano_cult
+      votes: -3
+    text: Emacs is an operating system. You boot INTO it.
+    time_ago: 4 hours ago
+    user: emacs_forever
+    votes: 15
+  text: Emacs still takes too long to load on bio-hardware.
+  time_ago: 5 hours ago
+  user: vim_user_9000
+  votes: 12
+- comments:
+  - text: We already did.
+    time_ago: 30 minutes ago
+    user: matrix_architect
+    votes: 10
+  text: If the AI overlords prefer Haskell, maybe we should just let them have it.
+    Resistance is futile.
+  time_ago: 1 hour ago
+  user: singularity_watcher
+  votes: 7
+domain: haskell.org
+id: '90099888'
+num_comments: 65
+points: 102
+rank: 21
+time_ago: 7 hours ago
+title: Why functional programming is the future (again)
+url: https://www.haskell.org/blog/2035/why-fp-future-again
+user: monad_lover

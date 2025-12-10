@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI progress is stalling. Human equivalence was a mirage - Gary Marcus</title>
+    <style>
+        :root {
+            --substack-orange: #ff6719;
+            --text-color: #222;
+            --bg-color: #fff;
+            --link-color: #ff6719;
+            --meta-gray: #777;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 680px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+            border-bottom: 1px solid #eee;
+            margin-bottom: 40px;
+        }
+
+        .logo {
+            font-weight: 700;
+            font-size: 1.2rem;
+            text-decoration: none;
+            color: var(--text-color);
+            letter-spacing: -0.5px;
+        }
+
+        .subscribe-btn {
+            background-color: var(--substack-orange);
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+
+        article h1 {
+            font-size: 2.5rem;
+            line-height: 1.1;
+            margin-bottom: 10px;
+            font-family: 'Georgia', serif;
+        }
+
+        .subtitle {
+            font-size: 1.3rem;
+            color: var(--meta-gray);
+            margin-bottom: 20px;
+            font-family: 'Georgia', serif;
+            font-style: italic;
+        }
+
+        .meta {
+            display: flex;
+            align-items: center;
+            font-size: 0.9rem;
+            color: var(--meta-gray);
+            margin-bottom: 40px;
+        }
+
+        .meta img {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            margin-right: 10px;
+            border: 1px solid #ddd;
+        }
+
+        .content {
+            font-family: 'Georgia', serif;
+            font-size: 1.15rem;
+        }
+
+        .content p {
+            margin-bottom: 1.5em;
+        }
+
+        .content h3 {
+            font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+            margin-top: 2em;
+        }
+
+        blockquote {
+            border-left: 3px solid var(--substack-orange);
+            margin: 0;
+            padding-left: 20px;
+            font-style: italic;
+            color: #555;
+        }
+
+        .chart-placeholder {
+            background-color: #f9f9f9;
+            border: 1px solid #eee;
+            height: 300px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 30px 0;
+            flex-direction: column;
+            color: #555;
+            font-family: sans-serif;
+        }
+        
+        .chart-line {
+            width: 80%;
+            height: 2px;
+            background: linear-gradient(90deg, green 0%, yellow 50%, red 100%);
+            position: relative;
+        }
+        
+        .chart-line::after {
+            content: "2035 (We are here)";
+            position: absolute;
+            right: 0;
+            top: -25px;
+            font-size: 0.8rem;
+        }
+
+        .paywall-divider {
+            text-align: center;
+            margin: 60px 0;
+            border-top: 1px solid #eee;
+            padding-top: 40px;
+        }
+
+        footer {
+            margin-top: 100px;
+            border-top: 1px solid #eee;
+            padding: 40px 0;
+            text-align: center;
+            font-size: 0.8rem;
+            color: var(--meta-gray);
+        }
+
+        .book-promo {
+            background: #fff9f5;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 40px;
+            border: 1px solid #ffdecb;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <a href="#" class="logo">The Road to AI We Can Trust</a>
+        <a href="#" class="subscribe-btn">Subscribe</a>
+    </header>
+
+    <article>
+        <h1>AI progress is stalling. Human equivalence was a mirage.</h1>
+        <div class="subtitle">Why GPT-9, Gemini Ultra-Max, and the $10 Trillion "Stargate" cluster have hit the Great Asymptote.</div>
+
+        <div class="meta">
+            <img src="https://garymarcus.com/images/avatar_2035.jpg" alt="Gary Marcus" onerror="this.src='data:image/svg+xml;charset=UTF-8,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 100 100\'%3E%3Ccircle cx=\'50\' cy=\'50\' r=\'50\' fill=\'%23ddd\'/%3E%3Ctext x=\'50\' y=\'55\' text-anchor=\'middle\' fill=\'%23555\' font-size=\'40\'%3EGM%3C/text%3E%3C/svg%3E'">
+            <div>
+                <strong>Gary Marcus</strong><br>
+                <span>Oct 14, 2035</span>
+            </div>
+        </div>
+
+        <div class="content">
+            <p>I hate to say I told you so. Actually, that’s not true. As an Emeritus Professor of Psychology and Neural Science, nothing brings me greater joy than pointing to the graph below and reminding the world of what I wrote in 2012, 2019, 2024, and 2029.</p>
+
+            <p>Yesterday, OpenAI released <strong>GPT-9 ("Ouroboros")</strong>. It was trained on the entire energy output of the Dyson Swarm prototype orbiting Mercury. It consumed every token of text generated since the dawn of Mesopotamia, plus the 500 zettabytes of synthetic logs created by GPT-8.</p>
+
+            <p>And yet, when asked to "Draw a hand holding a coffee cup while looking in a mirror," it still gave the reflection six fingers.</p>
+
+            <div class="chart-placeholder">
+                <div style="margin-bottom: 20px; font-weight: bold;">Figure 1: The Diminishing Returns of Scaling</div>
+                <div class="chart-line"></div>
+                <div style="font-size: 0.8rem; margin-top: 10px;">X: Trillions of Dollars Spent | Y: Ability to Reason</div>
+            </div>
+
+            <h3>The Wall of Slop</h3>
+            <p>The core issue remains what I dubbed the "Sycophancy Trap" back in the mid-20s. Modern LLMs (Large Logic-less Models) aren't getting smarter; they are just getting more confident in their hallucinations.</p>
+
+            <p>Sam Altman, writing from his bunker on Mars, claimed that GPT-9 has achieved "Level 7 AGI." But let’s look at the benchmarks. Yes, it can pass the Ultra-Bar Exam in 4 milliseconds. Yes, it can write a screenplay for <em>Fast & Furious 28</em> that is indistinguishable from the human version (admittedly a low bar).</p>
+
+            <p>But ask it to plan a physical itinerary for a robot to fold laundry in a room it hasn't seen before? It fails 63% of the time. This is not Superintelligence. This is a very expensive autocomplete that has memorized the internet but understands none of it.</p>
+
+            <h3>The Neurosymbolic Necessity</h3>
+            <p>My friend Yann LeCun and I argued about this via NeuralLink telepathy just last week. He still believes that "World Models" will emerge if we just watch enough YouTube videos. He has been saying this since 2015. It is now 2035. The World Model still thinks that if you drop a glass ball on concrete, it might bounce if the lighting is weird.</p>
+
+            <p>We have hit the wall. The "Scaling Laws" have collapsed into what physicists are now calling "The Compute Black Hole." We are spending the GDP of the G20 nations to gain a 0.03% increase in accuracy on the MMLU-Pro-Max benchmark.</p>
+
+            <p>The solution remains what I have advocated for twenty years: <strong>Neurosymbolic AI</strong>. We need to marry the statistical power of neural networks with the robust, reliable reasoning of symbolic logic. We need rules. We need innate priors. We need common sense.</p>
+
+            <blockquote style="margin: 30px 0;">
+                "Deep Learning is a ladder to the moon. We built a very tall ladder. We climbed it. The view is great. But we are still not on the moon, and we are running out of oxygen."
+            </blockquote>
+
+            <p>Until the industry admits that "more parameters" is not a strategy, we will remain stuck in this uncanny valley of chatbots that can write sonnets in Ancient Sumerian but cannot reliably perform subtraction.</p>
+
+            <div class="book-promo">
+                <strong>New Book Announcement:</strong>
+                <p style="margin-bottom:0;">Pre-order my upcoming book, <em>"Still Rebooting AI: Why We Are Still Not There Yet (2036 Edition)"</em>, co-authored with Ernest Davis. Available on Amazon and Neural-Download.</p>
+            </div>
+
+            <div class="paywall-divider">
+                <h3>Subscribe to The Road to AI We Can Trust</h3>
+                <p>Join 450,000 subscribers who want the truth about the AI Bubble.</p>
+                <a href="#" class="subscribe-btn">Upgrade to Paid</a>
+            </div>
+        </div>
+    </article>
+
+    <footer>
+        <p>&copy; 2035 Gary Marcus. All rights reserved.</p>
+        <p><a href="#" style="color:#777;">Privacy</a> | <a href="#" style="color:#777;">Terms</a> | <a href="#" style="color:#777;">Substack</a></p>
+    </footer>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="referrer" content="origin">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hacker News</title>
+<style>
+    body { font-family: Verdana, Geneva, sans-serif; font-size: 10pt; color: #828282; margin: 0; padding: 0; background-color: #f6f6ef; }
+    table { border-collapse: collapse; }
+    td { padding: 0; }
+    a:link { color: #000000; text-decoration: none; }
+    a:visited { color: #828282; text-decoration: none; }
+    .default { font-size: 10pt; }
+    .admin { font-family: Verdana, Geneva, sans-serif; font-size: 8.5pt; color: #000000; }
+    .title { font-family: Verdana, Geneva, sans-serif; font-size: 10pt; color: #828282; overflow: hidden; }
+    .subtext { font-family: Verdana, Geneva, sans-serif; font-size: 7pt; color: #828282; }
+    .subtext a:link, .subtext a:visited { color: #828282; text-decoration: none; }
+    .subtext a:hover { text-decoration: underline; }
+    .comhead { font-family: Verdana, Geneva, sans-serif; font-size: 8pt; color: #828282; }
+    .comhead a:link, .comhead a:visited { color: #828282; text-decoration: none; }
+    .comhead a:hover { text-decoration: underline; }
+    .pagetop { font-family: Verdana, Geneva, sans-serif; font-size: 10pt; color: #222222; }
+    .pagetop a:visited { color: #000000; }
+    .pagetop a { margin-right: 2px; }
+    .hnname { margin-right: 10px; font-weight: bold; }
+    .votearrow { 
+        width: 10px; height: 10px; border: 0px; margin: 3px 2px 6px; 
+        background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="10" height="10" viewBox="0 0 10 10"><path d="M5 0L10 10H0Z" fill="%23828282"/></svg>');
+        background-repeat: no-repeat;
+    }
+    .spacer { height: 5px !important; }
+    .rank { font-size: 10pt; color: #828282; text-align: right; padding-right: 5px; }
+    .more { padding-top: 10px; padding-left: 15px; }
+    
+    /* Comment specific styles */
+    .comment-tree { margin-top: 10px; }
+    .comment { font-family: Verdana, Geneva, sans-serif; font-size: 9pt; color: #000000; }
+    .comment a:link, .comment a:visited { color: #000000; text-decoration: underline; }
+    .commtext { font-size: 10pt; color: #000000; line-height: 1.4; overflow-wrap: break-word; }
+    .reply { margin-top: 8px; font-size: 8pt; color: #828282; }
+    .reply a:link, .reply a:visited { color: #828282; text-decoration: underline; }
+    
+    @media only screen and (max-width : 750px) {
+        body { margin: 0; }
+    }
+</style>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/js-yaml/4.1.0/js-yaml.min.js"></script>
+</head>
+<body>
+<center>
+<table id="hnmain" border="0" cellpadding="0" cellspacing="0" width="85%" bgcolor="#f6f6ef">
+    <tr>
+        <td bgcolor="#ff6600">
+            <table border="0" cellpadding="0" cellspacing="0" width="100%" style="padding:2px">
+                <tr>
+                    <td style="width:18px; padding-right:4px">
+                        <a href="https://news.ycombinator.com">
+                            <div style="border:1px white solid; width:18px; height:18px; text-align:center; line-height:18px; color:white; font-family:Verdana; font-weight:bold;">Y</div>
+                        </a>
+                    </td>
+                    <td style="line-height:12pt; height:10px;">
+                        <span class="pagetop">
+                            <b class="hnname"><a href="news">Hacker News</a></b>
+                            <a href="newest">new</a> | <a href="front">past</a> | <a href="newcomments">comments</a> | <a href="ask">ask</a> | <a href="show">show</a> | <a href="jobs">jobs</a> | <a href="submit">submit</a>            
+                        </span>
+                    </td>
+                    <td style="text-align:right; padding-right:4px;">
+                        <span class="pagetop">
+                            <a href="login?goto=news">login</a>
+                        </span>
+                    </td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+    <tr id="pagespace" title="" style="height:10px"></tr>
+    <tr>
+        <td>
+            <div id="content-loading">Loading...</div>
+            <table border="0" id="item-table" style="display:none; margin-bottom: 20px;">
+                <tr class="athing">
+                    <td align="right" valign="top" class="title" style="padding-right: 5px;">
+                        <div class="votearrow" title="upvote"></div>
+                    </td>
+                    <td class="title">
+                        <a href="#" id="item-link"></a>
+                        <span class="sitebit comhead"> (<a href="#" id="item-domain"><span class="sitestr"></span></a>)</span>
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="1"></td>
+                    <td class="subtext">
+                        <span class="score" id="item-score"></span> by <a href="#" class="hnuser" id="item-user"></a> 
+                        <span class="age"><a href="#" id="item-age"></a></span> | <a href="#" id="item-hide">hide</a> | <a href="#" id="item-comments-link"></a>
+                    </td>
+                </tr>
+                <tr id="item-text-row" style="display:none;">
+                    <td colspan="1"></td>
+                    <td style="padding-top: 10px;">
+                        <div class="commtext" id="item-text"></div>
+                    </td>
+                </tr>
+            </table>
+            
+            <table border="0" class="comment-tree" id="comment-tree">
+            </table>
+            
+            <br><br>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <table width="100%" cellspacing="0" cellpadding="1">
+                <tr><td bgcolor="#ff6600"></td></tr>
+            </table>
+            <br>
+            <center>
+                <span class="yclinks">
+                    <a href="newsguidelines.html">Guidelines</a>
+                    | <a href="newsfaq.html">FAQ</a>
+                    | <a href="lists">Lists</a>
+                    | <a href="https://github.com/HackerNews/API">API</a>
+                    | <a href="security.html">Security</a>
+                    | <a href="legal.html">Legal</a>
+                    | <a href="https://www.ycombinator.com/apply/">Apply to YC</a>
+                    | <a href="mailto:hn@ycombinator.com">Contact</a>
+                </span>
+                <br><br>
+                <form method="get" action="//hn.algolia.com/">
+                    Search:
+                    <input type="text" name="q" value="" size="17" autocorrect="off" spellcheck="false" autocapitalize="off" autocomplete="off">
+                </form>
+            </center>
+        </td>
+    </tr>
+</table>
+</center>
+
+<script>
+    function timeSince(date) {
+        var seconds = Math.floor((new Date('2035-12-09T22:00:00Z') - new Date(date)) / 1000);
+        var interval = seconds / 31536000;
+        if (interval > 1) return Math.floor(interval) + " years ago";
+        interval = seconds / 2592000;
+        if (interval > 1) return Math.floor(interval) + " months ago";
+        interval = seconds / 86400;
+        if (interval > 1) return Math.floor(interval) + " days ago";
+        interval = seconds / 3600;
+        if (interval > 1) return Math.floor(interval) + " hours ago";
+        interval = seconds / 60;
+        if (interval > 1) return Math.floor(interval) + " minutes ago";
+        return Math.floor(seconds) + " seconds ago";
+    }
+
+    function getDomain(url) {
+        try {
+            return new URL(url).hostname.replace('www.', '');
+        } catch (e) {
+            return '';
+        }
+    }
+
+    function countComments(comments) {
+        if (!comments) return 0;
+        let count = 0;
+        for (let i = 0; i < comments.length; i++) {
+            count++;
+            if (comments[i].comments) {
+                count += countComments(comments[i].comments);
+            }
+        }
+        return count;
+    }
+
+    function calculateColor(votes) {
+        // Base color is #000000 (black)
+        // Faded color is #828282 (gray) or lighter
+        // Let's say -4 or lower is max fade (#dddddd)
+        // 0 or higher is black
+        
+        if (votes >= 0) return "#000000";
+        
+        const maxFade = 221; // #dddddd is 221,221,221
+        const minFade = 0; // #000000
+        
+        // Linear interpolation: 0 votes -> 0 (black), -4 votes -> 221 (light gray)
+        let intensity = Math.min(Math.abs(votes) * 50, maxFade);
+        
+        // Convert to hex
+        const hex = Math.floor(intensity).toString(16).padStart(2, '0');
+        return `#${hex}${hex}${hex}`;
+    }
+
+    function renderComment(comment, level, container) {
+        const tr = document.createElement('tr');
+        tr.className = 'athing comtr';
+        
+        const td = document.createElement('td');
+        tr.appendChild(td);
+        
+        const table = document.createElement('table');
+        table.border = "0";
+        td.appendChild(table);
+        
+        const row = document.createElement('tr');
+        table.appendChild(row);
+        
+        // Indentation
+        const indentTd = document.createElement('td');
+        indentTd.className = 'ind';
+        const indentImg = document.createElement('img');
+        indentImg.src = "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"; // transparent spacer
+        indentImg.height = 1;
+        indentImg.width = level * 40; // 40px indentation per level
+        indentTd.appendChild(indentImg);
+        row.appendChild(indentTd);
+        
+        // Vote arrow
+        const voteTd = document.createElement('td');
+        voteTd.valign = "top";
+        voteTd.className = "votelinks";
+        const center = document.createElement('center');
+        const voteLink = document.createElement('a');
+        voteLink.href = "javascript:void(0)";
+        const voteDiv = document.createElement('div');
+        voteDiv.className = "votearrow";
+        voteDiv.title = "upvote";
+        voteLink.appendChild(voteDiv);
+        center.appendChild(voteLink);
+        voteTd.appendChild(center);
+        row.appendChild(voteTd);
+        
+        // Content
+        const contentTd = document.createElement('td');
+        contentTd.className = "default";
+        
+        // Header
+        const headerDiv = document.createElement('div');
+        headerDiv.style.marginTop = "2px";
+        headerDiv.style.marginBottom = "-10px";
+        const comhead = document.createElement('span');
+        comhead.className = "comhead";
+        
+        const userLink = document.createElement('a');
+        userLink.href = "user?id=" + comment.user;
+        userLink.className = "hnuser";
+        userLink.textContent = comment.user;
+        
+        const ageSpan = document.createElement('span');
+        ageSpan.className = "age";
+        const ageLink = document.createElement('a');
+        ageLink.href = "javascript:void(0)"; // Permalink would go here
+        ageLink.textContent = " " + comment.time_ago;
+        ageSpan.appendChild(ageLink);
+
+        // Add votes if present (custom addition to match prompt requirements)
+        // We will not display the vote count explicitly in text as requested ("do not display the raw point count")
+        // Instead we use it for fading.
+        // let voteText = "";
+        // if (comment.votes !== undefined) {
+        //      voteText = " | " + comment.votes + (Math.abs(comment.votes) === 1 ? " point" : " points");
+        // }
+        
+        comhead.appendChild(userLink);
+        comhead.appendChild(ageSpan);
+        // comhead.appendChild(document.createTextNode(voteText));
+        
+        headerDiv.appendChild(comhead);
+        contentTd.appendChild(headerDiv);
+        
+        contentTd.appendChild(document.createElement('br'));
+        
+        // Comment Body
+        const commentDiv = document.createElement('div');
+        commentDiv.className = "comment";
+        const textSpan = document.createElement('span');
+        textSpan.className = "commtext c00";
+        textSpan.innerHTML = comment.text;
+        
+        // Apply color based on votes
+        if (comment.votes !== undefined && comment.votes < 0) {
+            const color = calculateColor(comment.votes);
+            textSpan.style.color = color;
+        }
+        
+        commentDiv.appendChild(textSpan);
+        
+        const replyDiv = document.createElement('div');
+        replyDiv.className = "reply";
+        const replyLink = document.createElement('a');
+        replyLink.href = "javascript:void(0)";
+        replyLink.textContent = "reply";
+        replyDiv.appendChild(document.createElement('p'));
+        replyDiv.appendChild(replyLink);
+        
+        commentDiv.appendChild(replyDiv);
+        contentTd.appendChild(commentDiv);
+        
+        row.appendChild(contentTd);
+        
+        container.appendChild(tr);
+        
+        if (comment.comments && comment.comments.length > 0) {
+            comment.comments.forEach(c => renderComment(c, level + 1, container));
+        }
+    }
+
+    const urlParams = new URLSearchParams(window.location.search);
+    const id = urlParams.get('id');
+
+    if (id) {
+        fetch(`items/${id}.yaml`)
+            .then(response => {
+                if (!response.ok) throw new Error("Item not found");
+                return response.text();
+            })
+            .then(text => {
+                const data = jsyaml.load(text);
+                
+                document.title = data.title + " | Hacker News";
+                
+                const itemLink = document.getElementById('item-link');
+                itemLink.href = data.url;
+                itemLink.textContent = data.title;
+                
+                const itemDomain = document.getElementById('item-domain');
+                if (data.url) {
+                    const domain = getDomain(data.url);
+                    itemDomain.querySelector('.sitestr').textContent = domain;
+                    itemDomain.href = "from?site=" + domain;
+                } else {
+                    document.querySelector('.sitebit').style.display = 'none';
+                    itemLink.href = "item?id=" + data.id;
+                }
+                
+                document.getElementById('item-score').textContent = data.points + " points";
+                
+                const userLink = document.getElementById('item-user');
+                userLink.href = "user?id=" + data.user;
+                userLink.textContent = data.user;
+                
+                const ageLink = document.getElementById('item-age');
+                ageLink.href = "item?id=" + data.id;
+                ageLink.textContent = timeSince(data.date);
+                
+                document.getElementById('item-comments-link').href = "item?id=" + data.id;
+                document.getElementById('item-comments-link').textContent = countComments(data.comments) + " comments";
+                
+                if (data.text) {
+                    document.getElementById('item-text-row').style.display = 'table-row';
+                    document.getElementById('item-text').innerHTML = data.text;
+                }
+                
+                document.getElementById('content-loading').style.display = 'none';
+                document.getElementById('item-table').style.display = 'table';
+                
+                const commentTree = document.getElementById('comment-tree');
+                if (data.comments) {
+                    data.comments.forEach(c => renderComment(c, 0, commentTree));
+                }
+            })
+            .catch(err => {
+                document.getElementById('content-loading').textContent = "Error loading item: " + err.message;
+            });
+    } else {
+        document.getElementById('content-loading').textContent = "No ID specified.";
+    }
+</script>
+</body>
+</html>

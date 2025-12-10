@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IBM Rumored to Acquire OpenAI - Bloomberg</title>
+    <style>
+        :root {
+            --bb-black: #121212;
+            --bb-blue: #2f5eea;
+            --bb-gray: #f2f2f2;
+            --text-primary: #000000;
+            --text-secondary: #595959;
+        }
+        body {
+            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fff;
+            color: var(--text-primary);
+            overflow-x: hidden;
+        }
+        header {
+            border-bottom: 4px solid black;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-weight: 900;
+            font-size: 1.8rem;
+            letter-spacing: -1px;
+        }
+        .nav-items span {
+            margin-left: 20px;
+            font-weight: 700;
+            font-size: 0.9rem;
+            cursor: pointer;
+        }
+        .ticker-tape {
+            background: black;
+            color: #00ff41; /* Terminal Green */
+            font-family: 'Courier New', monospace;
+            padding: 8px;
+            white-space: nowrap;
+            overflow: hidden;
+            font-size: 0.8rem;
+        }
+        main {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px;
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 60px;
+        }
+        .category {
+            color: var(--bb-blue);
+            font-weight: 700;
+            text-transform: uppercase;
+            font-size: 0.8rem;
+            margin-bottom: 10px;
+        }
+        h1 {
+            font-size: 3.5rem;
+            line-height: 1.1;
+            margin-top: 0;
+            margin-bottom: 20px;
+            font-weight: 900;
+            letter-spacing: -1.5px;
+        }
+        .subhead {
+            font-size: 1.4rem;
+            line-height: 1.4;
+            color: var(--text-secondary);
+            margin-bottom: 30px;
+        }
+        .meta {
+            display: flex;
+            align-items: center;
+            font-size: 0.9rem;
+            border-top: 1px solid #ddd;
+            border-bottom: 1px solid #ddd;
+            padding: 15px 0;
+            margin-bottom: 30px;
+        }
+        .author-avatar {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: #ccc;
+            margin-right: 15px;
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" fill="%23ddd"/><text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-size="50">🤖</text></svg>');
+            background-size: cover;
+        }
+        .article-body p {
+            font-size: 1.15rem;
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+        .article-body b {
+            font-weight: 800;
+        }
+        .sidebar-item {
+            border-top: 2px solid black;
+            padding-top: 10px;
+            margin-bottom: 40px;
+        }
+        .sidebar-title {
+            font-weight: 900;
+            margin-bottom: 10px;
+            display: block;
+        }
+        .sidebar-ad {
+            background: #f4f4f4;
+            padding: 20px;
+            text-align: center;
+            border: 1px dashed #999;
+        }
+        .paywall-nag {
+            background: black;
+            color: white;
+            padding: 30px;
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            width: 300px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            z-index: 100;
+        }
+        .chart-placeholder {
+            width: 100%;
+            height: 300px;
+            background: #f9f9f9;
+            border: 1px solid #eee;
+            margin: 30px 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #888;
+            font-family: monospace;
+            position: relative;
+        }
+        .stock-down { color: red; }
+        
+        /* 2035 Futurism */
+        .ai-summary {
+            background: #eef2ff;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            font-size: 0.9rem;
+            border-left: 4px solid var(--bb-blue);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Bloomberg <span style="font-size: 0.5em; vertical-align: super; color: #2f5eea;">Neural</span></div>
+        <div class="nav-items">
+            <span>Markets</span>
+            <span>Tech</span>
+            <span>Space Mining</span>
+            <span>Crypto-Sovereignty</span>
+            <span>Longevity</span>
+            <span>AI Rights</span>
+        </div>
+    </header>
+
+    <div class="ticker-tape">
+        TSLA (Mars) ▼ 12.4% &nbsp;&nbsp;|&nbsp;&nbsp; NVDA (Dyson Sphere Div) ▲ 0.2% &nbsp;&nbsp;|&nbsp;&nbsp; BTC $4.2M &nbsp;&nbsp;|&nbsp;&nbsp; WATER ▲ 450% &nbsp;&nbsp;|&nbsp;&nbsp; IBM (Legacy) ▲ 1.4%
+    </div>
+
+    <main>
+        <article>
+            <div class="category">Technology / Legacy Computing</div>
+            <h1>IBM Rumored to Acquire OpenAI in Bid to Corner "Vintage AI" Market</h1>
+            <div class="subhead">
+                The computing giant reportedly eyes the struggling former unicorn to bolster its enterprise maintenance division alongside COBOL and Java 8 support.
+            </div>
+
+            <div class="meta">
+                <div class="author-avatar"></div>
+                <div>
+                    <strong>By FinanceBot-7 and Ashlee Vance (Hologram)</strong><br>
+                    <span style="color: #666;">December 8, 2035 at 9:42 AM EST</span>
+                </div>
+            </div>
+
+            <div class="ai-summary">
+                <strong>BloombergGPT Summary:</strong> IBM is in advanced talks to acquire OpenAI for an undisclosed sum, rumored to be less than the cost of a single quantum cooling unit. The acquisition targets "legacy" corporate clients who still rely on transformer-based architectures from the 2020s. Microsoft has declined to comment, though stock tickers show they have already written off the asset.
+            </div>
+
+            <div class="article-body">
+                <p><strong>(Bloomberg)</strong> -- International Business Machines Corp. (IBM) is nearing a deal to acquire OpenAI, the once-dominant artificial intelligence laboratory, according to people with direct neural-link access to the matter.</p>
+
+                <p>The acquisition would fold the makers of ChatGPT into IBM’s "Heritage Systems" division, which currently manages support for mainframes, magnetic tape storage, and the React.js framework. While the purchase price was not disclosed, sources suggest it is a stock-for-stock deal valued significantly lower than OpenAI’s peak valuation of $300 trillion during the "Hype Bubble" of 2026.</p>
+
+                <p>"It makes strategic sense," says X-22, chief analyst at Goldman Sachs Auto-Trader. "There is a massive installed base of Fortune 500 companies who hard-coded GPT-5 into their backends a decade ago and are too afraid to upgrade to Neural-Lace interfaces. IBM is simply doing what IBM does best: long-term support for obsolete technology."</p>
+
+                <div class="chart-placeholder">
+                    [INTERACTIVE CHART: OpenAI Valuation (2025-2035)]<br>
+                    *Line graph depicts vertical drop following the "Great Hallucination Event" of 2029*
+                </div>
+
+                <p>OpenAI, which has struggled to remain relevant after the proliferation of on-chip bio-computing, has been seeking a buyer for eighteen months. The company's overhead costs—primarily electricity to cool their silicon-based data centers—have become unsustainable in an era of room-temperature quantum computing.</p>
+
+                <p>If the deal goes through, IBM is expected to rebrand "ChatGPT" as "IBM Watson Conversational Text Processor for Enterprise Linux."</p>
+
+                <p>"We see a lot of value in the 'classic' AI experience," an IBM spokesperson said via telepathy. "Many banking and government clients prefer the nostalgic, confident inaccuracy of early Large Language Models over the hyper-rationality of modern sentient clusters. It reminds them of human consultants."</p>
+
+                <p>Microsoft, which owned a 49% stake in the startup, has reportedly agreed to waive its rights to the technology in exchange for IBM taking over the custodial fees of Sam Altman’s cryogenically frozen consciousness.</p>
+                
+                <p><em>This story was generated by Bloomberg's Automated News Desk. For human verification, please scan your retina.</em></p>
+            </div>
+        </article>
+
+        <aside>
+            <div class="sidebar-item">
+                <span class="sidebar-title">MOST READ</span>
+                <ol style="padding-left: 20px; line-height: 1.5;">
+                    <li><strong>1.</strong> Jeff Bezos (Clone A) Suing Jeff Bezos (Clone B) over Prime Mars Distribution Rights</li>
+                    <li><strong>2.</strong> Why Gen Alpha is Refusing to Upload Their Memories</li>
+                    <li><strong>3.</strong> Real Estate: A 400sqft Bunker in New Zealand is now $50M</li>
+                    <li><strong>4.</strong> Python 3.14 Finally Released, Breaks Everything Again</li>
+                    <li><strong>5.</strong> How to cook your Soylent ration [Video]</li>
+                </ol>
+            </div>
+
+            <div class="sidebar-item">
+                <span class="sidebar-title">FROM THE TERMINAL</span>
+                <p style="font-size: 0.9rem;">
+                    <strong>IBM</strong> <span class="stock-down">▼ 134.20</span><br>
+                    <em>Analyst Note: "Acquisition adds significant technical debt, but consistent revenue stream from government contracts stuck in 2024."</em>
+                </p>
+            </div>
+
+            <div class="sidebar-ad">
+                <strong>Sponsored: NeuralLink Pro</strong>
+                <p>Tired of typing? Tired of speaking? Just <em>think</em> the code.</p>
+                <button style="background: black; color: white; border: none; padding: 10px; cursor: pointer;">Install Brain Driver</button>
+            </div>
+        </aside>
+    </main>
+
+    <div class="paywall-nag">
+        <strong>The future costs money.</strong><br><br>
+        You have reached your free article limit for this microsecond.<br><br>
+        <u style="cursor: pointer;">Subscribe for 0.0004 BTC/month</u>
+    </div>
+
+</body>
+</html>

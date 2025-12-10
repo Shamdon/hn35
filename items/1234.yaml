@@ -1,0 +1,21 @@
+id: 1234
+title: My Awesome Project
+url: https://example.com
+date: '2035-12-09T12:00:00Z'
+points: 42
+user: tm
+text: This is some optional text for the submission.
+comments:
+- user: alice
+  date: '2035-12-09T13:00:00Z'
+  text: Great job!
+  votes: 5
+  comments:
+  - user: bob
+    date: '2035-12-09T13:30:00Z'
+    text: I agree.
+    votes: 2
+- user: charlie
+  date: '2035-12-09T14:00:00Z'
+  text: Not bad, but could be better.
+  votes: -1

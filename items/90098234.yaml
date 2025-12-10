@@ -1,0 +1,321 @@
+comments:
+- comments:
+  - comments:
+    - comments:
+      - text: What is Rust? Is that like Carbon?
+        time_ago: 12 hours ago
+        user: new_gen_dev
+        votes: 15
+      text: Please. The Rust Foundation dissolved in 2030 after the Great Cargo Cult
+        War. C is eternal. The 'Omitted-But-Implied' flag in GCC 24 is basically what
+        unsafe Rust tried to be.
+      time_ago: 17 hours ago
+      user: gray_beard_2034
+      votes: 89
+    text: It's impressive, sure, but the C codebase is now 300k lines. If they had
+      rewritten it in Rust back in '24, the borrow checker would have prevented the
+      need for the `SCHRODINGER` pragma entirely by enforcing atomic ownership at
+      the quantum level.
+    time_ago: 18 hours ago
+    user: rust_evangelist_99
+    votes: -12
+  - comments:
+    - text: You're thinking in classical terms. Just wrap your user in a `BEGIN CONCURRENT`
+        block so they become entangled with the database state.
+      time_ago: 10 hours ago
+      user: physics_guy
+      votes: 120
+    text: I'm worried about the `SCHRODINGER` mode. I have a production app where
+      users need to know if the transaction committed *before* they query it. Observing
+      the file changes the outcome.
+    time_ago: 15 hours ago
+    user: quant_dev
+    votes: 45
+  text: The fact that Dr. Hipp managed to keep file format compatibility with SQLite
+    3.0 (2004) while introducing Quantum WAL is the most impressive engineering feat
+    of the century. I just successfully opened a `.sqlite` file from my grandfather's
+    WordPress backup using the `sqlite3_mars_vfs` driver.
+  time_ago: 19 hours ago
+  user: dralley_llama
+  votes: 342
+- comments:
+  - comments:
+    - comments:
+      - text: Shhh. Don't ruin the alpha.
+        time_ago: 2 hours ago
+        user: algo_trader
+        votes: 12
+      text: The 12-byte inference engine is actually just a lookup table of historical
+        market crashes compressed with pied-piper-middle-out. It creates a self-fulfilling
+        prophecy.
+      time_ago: 8 hours ago
+      user: wallstreet_bot
+      votes: 45
+    text: Read the docs. It has 99.4% accuracy. You fell into the 0.6% error margin.
+      Always run `PRAGMA reality_check = FULL` before hiring.
+    time_ago: 16 hours ago
+    user: hipp_fanboy
+    votes: 67
+  - comments:
+    - text: This. The `sqlite3.wasm` binary is sentient. I saw it chatting with my
+        fridge.
+      time_ago: 1 hour ago
+      user: tinfoil_hat
+      votes: 22
+    text: The scarier part is that the inference engine is only 12 bytes. That implies
+      it's not storing weights, it's tapping into the global consciousness field via
+      the WASM bridge.
+    time_ago: 14 hours ago
+    user: datascience_x
+    votes: 98
+  text: Can we talk about `SELECT * FROM sales WHERE date = 'tomorrow'`? This seems
+    incredibly dangerous. I tested the beta, and it predicted a massive revenue spike
+    for my startup. I hired three more devs based on that query. It turned out the
+    inference engine hallucinated a buyout from Apple.
+  time_ago: 19 hours ago
+  user: predictive_hater
+  votes: 210
+- comments:
+  - text: You just don't pass the vibe check. Strict schemas are so 2020s. If the
+      data *feels* like a float, let it be a float. It reduces cognitive load.
+    time_ago: 17 hours ago
+    user: js_enjoyer_3000
+    votes: -5
+  - comments:
+    - comments:
+      - text: First time?
+        time_ago: 10 hours ago
+        user: no_sql_survivor
+        votes: 67
+      text: It breaks 3rd normal form. It breaks logic. It breaks my heart.
+      time_ago: 14 hours ago
+      user: sql_architect
+      votes: 34
+    text: It resolves the debate by ignoring both sides. It's genius. It's the ultimate
+      political move for a database.
+    time_ago: 16 hours ago
+    user: enterprisey
+    votes: 88
+  - text: I actually love `VIBE` affinity. It pairs perfectly with the new 'Mood-Driven-Development'
+      frameworks.
+    time_ago: 5 hours ago
+    user: vibe_coder
+    votes: 12
+  text: Vibe Typing? Seriously? We spent 20 years moving away from JavaScript's loose
+    typing, finally got `STRICT` tables in SQLite 3.37, and now we are back to 'vibes'?
+    This is a regression.
+  time_ago: 18 hours ago
+  user: postgres_purist
+  votes: 156
+- comments:
+  - comments:
+    - text: CRDTs were banned under the Truth In Data Act of 2029. There can be only
+        one canonical history.
+      time_ago: 11 hours ago
+      user: distributed_guru
+      votes: 76
+    text: Why not just use CRDTs? Synchronization should be eventual, not blocking.
+    time_ago: 12 hours ago
+    user: earth_shill
+    votes: 45
+  - comments:
+    - text: Patch coming in 4.0.1. We need to update the ephemeris tables.
+      time_ago: 2 hours ago
+      user: sqlite_maintainer
+      votes: 56
+    text: Does this work for the Titan outpost? We have 1.2 hours latency.
+    time_ago: 9 hours ago
+    user: latency_king
+    votes: 23
+  text: Finally `sqlite3_mars_vfs` support! People on Earth don't understand the pain
+    of waiting 14 minutes for a `COMMIT`. Freezing the app thread until solar alignment
+    is a feature, not a bug—it saves battery life on our enviro-suits.
+  time_ago: 20 hours ago
+  user: mars_colonist_7
+  votes: 189
+- comments:
+  - text: Dude, your HDDs belong in a museum. The vibrations alone violate the noise
+      pollution ordinances.
+    time_ago: 15 hours ago
+    user: nvme_only
+    votes: 45
+  - comments:
+    - text: Compiling C in 2034? What am I, a wizard? I only know how to prompt the
+        IDE.
+      time_ago: 3 hours ago
+      user: lazy_dev
+      votes: 89
+    text: Just use the legacy VFS from 3.45 and compile it yourself. The source is
+      open.
+    time_ago: 14 hours ago
+    user: archivist
+    votes: 22
+  text: Removing 'Spinning Rust' support is elitist. I run a heritage data center
+    in my basement with working 8TB WD Reds. Making `fsync()` a NOP destroys my use
+    case.
+  time_ago: 18 hours ago
+  user: retro_fanatic
+  votes: 67
+- comments:
+  - text: It's opt-in (by default). Just wear a lead-lined hat if you care about latency.
+    time_ago: 14 hours ago
+    user: ad_tech_exec
+    votes: -23
+  - text: TBO is insanely fast though. Zero-copy serialization directly to the visual
+      cortex.
+    time_ago: 10 hours ago
+    user: brain_hacker
+    votes: 34
+  - text: This feature is currently illegal in the EU (European Union of Mars).
+    time_ago: 8 hours ago
+    user: gdpr_lawyer_bot
+    votes: 56
+  text: JSONB deprecated for Telepathic Binary Object (TBO)? This is a privacy nightmare.
+    I don't want SQLite reading my thoughts to optimize query plans.
+  time_ago: 16 hours ago
+  user: neural_net_ninja
+  votes: 112
+- comments:
+  - comments:
+    - text: I warned you all about this in 1998.
+      time_ago: 12 hours ago
+      user: linux_torvalds_ai
+      votes: 255
+    text: I bet systemd still runs inside the database as a stored procedure.
+    time_ago: 18 hours ago
+    user: systemd_fan
+    votes: 130
+  - text: Is it a microkernel if the kernel is 400KB but the DB file is 4PB?
+    time_ago: 15 hours ago
+    user: microkernel_guy
+    votes: 34
+  - text: Does it support the new photonic GPIO pins on the Raspberry Pi 15?
+    time_ago: 6 hours ago
+    user: bare_metal_head
+    votes: 12
+  text: SQLite 4.0 as a bootloader is the natural conclusion of computing. The OS
+    was just bloat anyway. All we need is a database and a browser runtime.
+  time_ago: 19 hours ago
+  user: wasm_maxi
+  votes: 145
+- comments:
+  - text: To understand the recursion limit, you must first understand the recursion
+      limit.
+    time_ago: 16 hours ago
+    user: recursion_fan
+    votes: 55
+  - comments:
+    - text: Ackchyually...
+      time_ago: 4 hours ago
+      user: stack_overflow
+      votes: 5
+    text: Actually, simulating a universe only requires `O(log n)` space if you use
+      tail-call optimization, which SQLite 4.0 does.
+    time_ago: 13 hours ago
+    user: math_nerd
+    votes: 23
+  text: The recursive CTE limit increase to ULLONG_MAX is dangerous. My junior dev
+    just simulated a multiverse where he wasn't fired, and it consumed all the heap
+    memory.
+  time_ago: 17 hours ago
+  user: db_admin_zzz
+  votes: 99
+- comments:
+  - comments:
+    - text: Your vessel has been acquired.
+      time_ago: 5 minutes ago
+      user: larry_bot
+      votes: -5
+    text: Go home, Oracle. We know you're just a law firm with a data center.
+    time_ago: 19 hours ago
+    user: foss_forever
+    votes: 300
+  text: Cute toy. But does it have Enterprise License Audit capability?
+  time_ago: 20 hours ago
+  user: oracle_salesrep
+  votes: -200
+- comments:
+  - comments:
+    - text: I uploaded my consciousness to a `sqlite3.wasm` instance in 2029.
+      time_ago: 16 hours ago
+      user: simonw
+      votes: 210
+    text: Simon, do you ever sleep?
+    time_ago: 17 hours ago
+    user: pythonista
+    votes: 45
+  text: Just released `datasette-quantum` plugin to visualize the superposition of
+    your rows. Works great with Vibe Typing.
+  time_ago: 18 hours ago
+  user: simonw
+  votes: 178
+- comments:
+  - text: Use `-DSQLITE_OMIT_SENTIENCE`. It shaves off 40KB and prevents the DB from
+      judging your query quality.
+    time_ago: 10 hours ago
+    user: optimization_wiz
+    votes: 67
+  text: 400KB binary size? Bloated. SQLite 3.8 was 350KB. I can't fit this on my smart-dust
+    motes.
+  time_ago: 14 hours ago
+  user: embedded_guy
+  votes: 12
+- comments:
+  - text: Yeah, but Postgres requires a dedicated fusion reactor to run the vacuum
+      process.
+    time_ago: 10 hours ago
+    user: sqlite_defender
+    votes: 89
+  - text: I tried running Postgres 28 in a container and it collapsed into a black
+      hole.
+    time_ago: 9 hours ago
+    user: docker_user
+    votes: 45
+  text: Postgres 28 added Quantum WAL last year. SQLite is always playing catch-up.
+  time_ago: 11 hours ago
+  user: postgres_fan_4life
+  votes: -8
+- comments:
+  - text: The act applies to any data observed by a satellite. So unless you're underground,
+      yes.
+    time_ago: 12 hours ago
+    user: seasteading_fail
+    votes: 21
+  text: Is the 2031 Data Permanence Act valid in international waters? I run my servers
+    on a barge.
+  time_ago: 13 hours ago
+  user: license_geek
+  votes: 34
+- comments:
+  - comments:
+    - text: It's funny because CSS is still broken in 2034.
+      time_ago: 1 hour ago
+      user: css_hater
+      votes: 45
+    text: SELECT 'center' FROM css WHERE element = 'div' AND vibe = 'aligned';
+    time_ago: 7 hours ago
+    user: frontend_elder
+    votes: 120
+  text: How do I center a div using SQLite 4.0?
+  time_ago: 8 hours ago
+  user: junior_prompt_eng
+  votes: -50
+- comments:
+  - text: You can't stifle the truth about the VFS latency!
+    time_ago: 1 hour ago
+    user: freedom_fighter
+    votes: -2
+  text: Please keep the discussion civil and focused on the database technology, not
+    the Mars colony politics.
+  time_ago: 2 hours ago
+  user: hacker_news_mod
+  votes: 10
+domain: sqlite.org
+id: '90098234'
+num_comments: 140
+points: 800
+rank: 17
+time_ago: 20 hours ago
+title: SQLite 4.0 Release Notes
+url: https://sqlite.org/releaselog/4_0_0.html
+user: drh

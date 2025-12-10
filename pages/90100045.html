@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>linux.git - Linux kernel source tree</title>
+<meta name="robots" content="index, nofollow"/>
+<style>
+    body { font-family: sans-serif; font-size: 10pt; color: #333; margin: 0; padding: 0; background: white; }
+    a { color: #0000cc; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    table { border-collapse: collapse; width: 100%; }
+    #header { background-color: #eee; padding: 10px; border-bottom: 1px solid #ccc; }
+    #header img { float: left; margin-right: 10px; border: 0; }
+    #header div { float: left; }
+    #content { padding: 20px; }
+    table.list { border: solid 1px #777; }
+    table.list th { background-color: #ccc; text-align: left; padding: 4px; border-bottom: 1px solid #777; font-size: 9pt; }
+    table.list td { padding: 4px; vertical-align: top; font-size: 9pt; }
+    tr.even { background-color: #f7f7f7; }
+    tr.odd { background-color: #fff; }
+    tr:hover { background-color: #eee; }
+    .tabs { margin-bottom: 20px; font-size: 11pt; font-weight: bold; }
+    .tabs a { margin-right: 10px; color: #777; }
+    .tabs a.active { color: #000; }
+    div.path { margin: 10px 0; font-family: monospace; font-size: 11pt; }
+    .deco { font-weight: bold; color: #800; font-size: 8pt; margin-left: 5px; border: 1px solid #800; padding: 0 2px; border-radius: 2px; }
+    .age-bad { color: #888; }
+</style>
+</head>
+<body>
+
+<div id="header">
+    <div style="font-size: 150%; font-weight: bold;">index : pub/scm/linux/kernel/git/torvalds/linux.git</div>
+    <div style="clear: both; padding-top: 5px;">Linux kernel source tree</div>
+</div>
+
+<div id="content">
+
+<div class="tabs">
+    <a href="#">summary</a>
+    <a href="#">refs</a>
+    <a href="#" class="active">log</a>
+    <a href="#">tree</a>
+    <a href="#">commit</a>
+    <a href="#">diff</a>
+    <a href="#">stats</a>
+</div>
+
+<form method="get" action="#">
+    <select name="h" onchange="this.form.submit();">
+        <option value="master">master</option>
+        <option value="v7.3">v7.3</option>
+        <option value="v7.4-rc1">v7.4-rc1</option>
+        <option value="v7.4-rust" selected="selected">v7.4-rust</option>
+    </select>
+    <input type="submit" value="switch" />
+</form>
+
+<div class="path">path: <a href="#">root</a> / </div>
+
+<div style="margin-top: 15px; margin-bottom: 10px;">
+    Page: <b>1</b> <a href="#">2</a> <a href="#">3</a> <a href="#">4</a> ... <a href="#">18,942</a>
+</div>
+
+<table class="list">
+<thead>
+<tr>
+    <th>Age</th>
+    <th>Commit message (<a href="#">Expand</a>)</th>
+    <th>Author</th>
+    <th>Files</th>
+    <th>Lines</th>
+</tr>
+</thead>
+<tbody>
+
+<tr class="odd">
+    <td>2034-06-12</td>
+    <td>
+        <a href="#"><strong>Linux 7.4</strong></a>
+        <span class="deco">tag: v7.4</span>
+        <span class="deco">tag: v7.4-rust</span>
+    </td>
+    <td>Linus Torvalds</td>
+    <td>1</td>
+    <td>+1/-1</td>
+</tr>
+
+<tr class="even">
+    <td>2034-06-12</td>
+    <td>
+        <a href="#"><strong>Merge branch 'rust-complete' of git://git.kernel.org/pub/scm/linux/kernel/git/ojeda/rust-next</strong></a>
+    </td>
+    <td>Linus Torvalds</td>
+    <td>54,201</td>
+    <td>-14,200,511/+8,402,100</td>
+</tr>
+
+<tr class="odd">
+    <td>2034-06-11</td>
+    <td>
+        <a href="#"><strong>init: delete main.c and switch entry point to main.rs</strong></a>
+    </td>
+    <td>Miguel Ojeda</td>
+    <td>2</td>
+    <td>-1402/+980</td>
+</tr>
+
+<tr class="even">
+    <td>2034-06-11</td>
+    <td>
+        <a href="#"><strong>treewide: purge remaining C headers</strong></a>
+        <br/>
+        <span style="color:#555; font-size: 8pt; margin-left: 10px;">It's been a long 43 years, but the last .h file is gone. Goodbye, preprocessor hell.</span>
+    </td>
+    <td>Greg Kroah-Hartman</td>
+    <td>8,920</td>
+    <td>-1,200,442/+0</td>
+</tr>
+
+<tr class="odd">
+    <td>2034-06-10</td>
+    <td>
+        <a href="#"><strong>sched: verified unsafe blocks with formal proofs</strong></a>
+    </td>
+    <td>Alice Ryhl</td>
+    <td>14</td>
+    <td>+20/-5</td>
+</tr>
+
+<tr class="even">
+    <td>2034-06-09</td>
+    <td>
+        <a href="#"><strong>Documentation: update 'CodingStyle' to ban unsafe{} outside of arch/</strong></a>
+    </td>
+    <td>Jonathan Corbet</td>
+    <td>1</td>
+    <td>+45/-200</td>
+</tr>
+
+<tr class="odd">
+    <td>2034-06-09</td>
+    <td>
+        <a href="#"><strong>mm: rewrite slab allocator in async Rust</strong></a>
+        <br/>
+        <span style="color:#555; font-size: 8pt; margin-left: 10px;">Performance regression is negligible compared to memory safety guarantees. Don't @ me.</span>
+    </td>
+    <td>The Rust-for-Linux Bot</td>
+    <td>45</td>
+    <td>-4500/+3200</td>
+</tr>
+
+<tr class="even">
+    <td>2034-06-08</td>
+    <td>
+        <a href="#"><strong>Kbuild: remove gcc support, depend on rustc-3.41+</strong></a>
+    </td>
+    <td>Masahiro Yamada</td>
+    <td>120</td>
+    <td>-5000/+200</td>
+</tr>
+
+<tr class="odd">
+    <td>2034-06-07</td>
+    <td>
+        <a href="#"><strong>scripts: add `cargo build --release` wrapper for legacy muscle memory</strong></a>
+    </td>
+    <td>Linus Torvalds</td>
+    <td>1</td>
+    <td>+12/-0</td>
+</tr>
+
+<tr class="even">
+    <td>2034-06-05</td>
+    <td>
+        <a href="#"><strong>drivers/gpu: nv-open-gpu-kernel rewritten in 100% safe Rust</strong></a>
+        <br/>
+        <span style="color:#555; font-size: 8pt; margin-left: 10px;">NVIDIA finally caved.</span>
+    </td>
+    <td>NVIDIA Corp</td>
+    <td>400</td>
+    <td>-204,000/+180,000</td>
+</tr>
+
+<tr class="odd">
+    <td>2034-06-04</td>
+    <td>
+        <a href="#"><strong>Revert "Add support for C++26 modules"</strong></a>
+        <br/>
+        <span style="color:#555; font-size: 8pt; margin-left: 10px;">We don't need this where we are going.</span>
+    </td>
+    <td>Linus Torvalds</td>
+    <td>4</td>
+    <td>-400/+0</td>
+</tr>
+
+<tr class="even">
+    <td>2034-06-02</td>
+    <td>
+        <a href="#"><strong>panic: reimplement kernel panic with friendly Ferris ASCII art</strong></a>
+    </td>
+    <td>Community Contributor</td>
+    <td>1</td>
+    <td>+45/-10</td>
+</tr>
+
+</tbody>
+</table>
+
+<div style="margin-top: 15px; border-top: 1px solid #ccc; padding-top: 5px; font-size: 8pt; color: #666; text-align: right;">
+    generated by cgit v1.8.3-rust-edition at 2034-06-12 14:02:11 (GMT)
+</div>
+
+</div>
+</body>
+</html>

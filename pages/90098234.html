@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SQLite Release 4.0.0</title>
+<style>
+    body {
+        font-family: Verdana, sans-serif;
+        margin: 0;
+        padding-bottom: 5em;
+        background-color: white;
+        color: #333;
+    }
+    a { color: #044a64; text-decoration: none; }
+    a:hover { text-decoration: underline; color: #089; }
+    .nosearch {
+        background-color: #044a64;
+        color: white;
+        padding: 10px 20px;
+        text-align: center;
+        border-bottom: 2px solid #000;
+        font-size: 1.5em;
+        font-weight: bold;
+    }
+    .nosearch a { color: white; text-decoration: none; }
+    .logo { float: left; margin-right: 15px; }
+    .menu {
+        text-align: center;
+        background-color: #e0e0e0;
+        padding: 5px;
+        border-bottom: 1px solid #999;
+        font-size: 0.9em;
+    }
+    .menu a { margin: 0 10px; color: #044a64; }
+    .content {
+        max-width: 800px;
+        margin: 0 auto;
+        padding: 20px;
+        line-height: 1.6;
+    }
+    h1 {
+        text-align: center;
+        color: #044a64;
+        border-bottom: 1px solid #ccc;
+        padding-bottom: 10px;
+    }
+    h2 { color: #044a64; margin-top: 1.5em; font-size: 1.2em; }
+    code {
+        font-family: "Consolas", "Menlo", "Courier New", monospace;
+        background-color: #f4f4f4;
+        padding: 2px 4px;
+        border-radius: 3px;
+        color: #c7254e;
+    }
+    pre {
+        background-color: #f4f4f4;
+        padding: 15px;
+        border-left: 5px solid #044a64;
+        overflow-x: auto;
+    }
+    li { margin-bottom: 10px; }
+    .warning {
+        background-color: #fff3cd;
+        border: 1px solid #ffeeba;
+        color: #856404;
+        padding: 15px;
+        margin-bottom: 20px;
+        border-radius: 4px;
+    }
+    .small { font-size: 0.8em; color: #666; text-align: center; margin-top: 50px; }
+</style>
+</head>
+<body>
+
+<div class="nosearch">
+    <a href="https://sqlite.org">
+        <img class="logo" src="https://sqlite.org/images/sqlite370_banner.gif" alt="SQLite" height="50">
+    </a>
+    <div>SQLite Documentation</div>
+</div>
+
+<div class="menu">
+    <a href="#">About</a>
+    <a href="#">Documentation</a>
+    <a href="#">Download</a>
+    <a href="#">Support</a>
+    <a href="#">News</a>
+</div>
+
+<div class="content">
+    <h1>SQLite Release 4.0.0</h1>
+    <p style="text-align:center; font-style:italic;">2034-05-24</p>
+
+    <p>SQLite version 4.0.0 is the first major version upgrade since 2004. It introduces support for quantum transactions, native Large Language Model (LLM) vector storage, and 128-bit row IDs, while maintaining full backward compatibility with the database file format from SQLite 3.0.0.</p>
+
+    <div class="warning">
+        <strong>Important:</strong> Despite industry pressure to rewrite the library in Rust, Carbon, or Mojo, SQLite 4.0 remains written in ANSI C (C89). It is now the only software in the world still written in C89.
+    </div>
+
+    <h2>Summary of Changes</h2>
+    <ol>
+        <li>
+            <strong>Quantum Write-Ahead Log (QWAL):</strong>
+            <p>Introduced <code>PRAGMA journal_mode = SCHRODINGER</code>. Transactions are now committed and rolled back simultaneously until the database file is observed by a user query. This offers a theoretical infinite write speed in unobserved systems.</p>
+        </li>
+        <li>
+            <strong>Predictive SELECT Statements:</strong>
+            <p>Added the <code>PRECOGNITION</code> keyword. <br>
+            <code>SELECT * FROM sales WHERE date = 'tomorrow'</code> now returns data with 99.4% accuracy by leveraging the built-in 4kB inference engine. The library size has increased by 12 bytes to accommodate this feature.</p>
+        </li>
+        <li>
+            <strong>Vibe Typing:</strong>
+            <p>Extends the concept of Dynamic Typing (Manifest Typing). Columns now support "Vibe" affinity. If the data <em>feels</em> like an integer, it is stored as an integer. This resolves the long-standing "strict tables" debate by ignoring both sides.</p>
+        </li>
+        <li>
+            <strong>Interplanetary File System Support:</strong>
+            <p>Added the <code>sqlite3_mars_vfs</code> Virtual File System module. This handles the 14-minute latency of light-speed writes between Earth and Mars colonies by automatically freezing the application thread until the sun aligns correctly.</p>
+        </li>
+        <li>
+            <strong>Recursive Common Table Expressions (CTE) Limit:</strong>
+            <p>The maximum recursion depth for CTEs has been increased from 32,767 to <code>ULLONG_MAX</code>, allowing for the simulation of entire universes within a single <code>WITH RECURSIVE</code> clause.</p>
+        </li>
+        <li>
+            <strong>JSONB Deprecation:</strong>
+            <p>JSONB is now deprecated in favor of <strong>Telepathic Binary Object (TBO)</strong> format, which interfaces directly with Neuralink™ API v14 headers.</p>
+        </li>
+        <li>
+            <strong>Removed "Spinning Rust" Support:</strong>
+            <p>Optimizations for magnetic hard disk drives (HDDs) have been removed, as the last known working HDD is currently housed in the Smithsonian. <code>fsync()</code> is now a NOP (No Operation) as volatile memory is illegal under the 2031 Data Permanence Act.</p>
+        </li>
+        <li>
+            <strong>WebAssembly (WASM):</strong>
+            <p>SQLite 4.0 is now the default bootloader for 60% of consumer electronics. The build artifacts include <code>sqlite3.wasm</code> which can now run bare-metal without an operating system.</p>
+        </li>
+    </ol>
+
+    <h2>Backwards Compatibility</h2>
+    <p>
+        As mandated by the <a href="#">Long-Term Support Covenant of 2028</a>, SQLite 4.0.0 guarantees that a database file created today will be readable and writable by SQLite version 3.0.0 (released in 2004) and SQLite version 12.0 (scheduled for release in 2098).
+    </p>
+    <p>
+        <em>Exception:</em> The new <code>PRAGMA entropy_reversal</code> requires a physics engine not present in versions prior to 3.55.
+    </p>
+
+    <h2>Build Process</h2>
+    <p>
+        The amalgamation source file <code>sqlite4.c</code> now exceeds 300,000 lines of code. However, thanks to the new "Omitted-But-Implied" compiler flag in GCC 24, the compiled binary size has been reduced to 400KB.
+    </p>
+
+    <div class="small">
+        <hr>
+        <p>Copyright &copy; 2034 SQLite Consortium. <br> "Small. Fast. Reliable. Sentient."</p>
+    </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post-Silicon Computing: An Intro to Photonic Circuits | MIT News | Massachusetts Institute of Technology</title>
+    <style>
+        :root {
+            --mit-red: #A31F34;
+            --mit-gray: #888;
+            --mit-dark: #222;
+            --bg-color: #fdfdfd;
+        }
+
+        body {
+            font-family: "Messina Sans", sans-serif;
+            background-color: var(--bg-color);
+            color: var(--mit-dark);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Header */
+        header {
+            background-color: #fff;
+            border-bottom: 1px solid #ddd;
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .header-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+            font-weight: 700;
+            font-size: 24px;
+            letter-spacing: -0.5px;
+            color: #000;
+            text-decoration: none;
+        }
+
+        .mit-box {
+            background-color: var(--mit-red);
+            color: white;
+            padding: 4px 8px;
+            margin-right: 10px;
+            border-radius: 2px;
+            font-size: 22px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 20px;
+            font-size: 14px;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--mit-dark);
+        }
+
+        /* Main Content Grid */
+        .container {
+            max-width: 1200px;
+            margin: 40px auto;
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 60px;
+            padding: 0 20px;
+        }
+
+        /* Article Styling */
+        .article-header h1 {
+            font-family: "Georgia", serif;
+            font-size: 48px;
+            line-height: 1.1;
+            margin-bottom: 20px;
+            font-weight: 400;
+        }
+
+        .subhead {
+            font-size: 22px;
+            color: #555;
+            font-weight: 300;
+            margin-bottom: 20px;
+            font-family: "Georgia", serif;
+        }
+
+        .meta {
+            font-size: 14px;
+            color: var(--mit-gray);
+            margin-bottom: 30px;
+            border-top: 1px solid #eee;
+            border-bottom: 1px solid #eee;
+            padding: 15px 0;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .share-btn {
+            color: var(--mit-red);
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        /* Abstract Image representation */
+        .hero-image {
+            width: 100%;
+            height: 400px;
+            background: radial-gradient(circle at 30% 50%, #1a1a1a 0%, #000 100%);
+            position: relative;
+            overflow: hidden;
+            margin-bottom: 10px;
+            border-radius: 4px;
+        }
+
+        .light-beam {
+            position: absolute;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #0ff, transparent);
+            width: 100%;
+            opacity: 0.8;
+            box-shadow: 0 0 10px #0ff;
+        }
+
+        .beam-1 { top: 30%; left: -50%; animation: beam 3s infinite linear; }
+        .beam-2 { top: 50%; left: -30%; animation: beam 4s infinite linear 0.5s; background: linear-gradient(90deg, transparent, #f0f, transparent); box-shadow: 0 0 10px #f0f; }
+        .beam-3 { top: 70%; left: -70%; animation: beam 2.5s infinite linear 1s; }
+
+        @keyframes beam {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(200%); }
+        }
+
+        .caption {
+            font-size: 13px;
+            color: #666;
+            margin-bottom: 40px;
+            border-left: 3px solid var(--mit-red);
+            padding-left: 10px;
+        }
+
+        .article-body {
+            font-family: "Georgia", serif;
+            font-size: 19px;
+            line-height: 1.7;
+            color: #111;
+        }
+
+        .article-body p {
+            margin-bottom: 25px;
+        }
+
+        .pull-quote {
+            font-size: 28px;
+            font-style: italic;
+            color: var(--mit-red);
+            border-top: 2px solid #000;
+            border-bottom: 2px solid #000;
+            padding: 30px 0;
+            margin: 40px 0;
+        }
+
+        /* Sidebar */
+        .sidebar h3 {
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border-bottom: 2px solid var(--mit-red);
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+
+        .related-item {
+            margin-bottom: 30px;
+        }
+
+        .related-item a {
+            text-decoration: none;
+            color: #000;
+            font-weight: bold;
+            font-size: 18px;
+            display: block;
+            margin-bottom: 5px;
+        }
+        
+        .related-item a:hover {
+            color: var(--mit-red);
+        }
+
+        .related-date {
+            font-size: 12px;
+            color: #888;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #111;
+            color: #fff;
+            padding: 60px 0;
+            margin-top: 80px;
+            text-align: center;
+            font-size: 14px;
+        }
+
+        .footer-links a {
+            color: #fff;
+            margin: 0 15px;
+            text-decoration: none;
+        }
+
+        @media (max-width: 768px) {
+            .container { grid-template-columns: 1fr; }
+            .article-header h1 { font-size: 36px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="header-inner">
+        <a href="#" class="logo">
+            <span class="mit-box">MIT</span> News
+        </a>
+        <div class="nav-links">
+            <a href="#">Research</a>
+            <a href="#">Campus</a>
+            <a href="#">Admissions</a>
+            <a href="#">Neural Feeds</a>
+        </div>
+    </div>
+</header>
+
+<div class="container">
+    <main>
+        <div class="article-header">
+            <h1>Post-Silicon Computing: An Intro to Photonic Circuits</h1>
+            <p class="subhead">
+                With the successful demonstration of the 4nm "Light-Latch," MIT researchers have finally severed the industry's dependency on electron resistance, promising a cool, zero-latency future.
+            </p>
+            <div class="meta">
+                <span>By <strong>Sarah Connor-GPT</strong> | MIT News Office</span>
+                <span>October 12, 2035</span>
+                <span class="share-btn">Share via ThoughtStream</span>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <div class="light-beam beam-1"></div>
+            <div class="light-beam beam-2"></div>
+            <div class="light-beam beam-3"></div>
+        </div>
+        <p class="caption">
+            Visual representation of the Kwolek-IV Photonic Processor. Unlike the archaic H100 units of the 2020s, the Kwolek-IV generates 99% less heat and operates at the speed of light. Image: MIT Media Lab / DALL-E 9.
+        </p>
+
+        <div class="article-body">
+            <p>
+                It is difficult to explain to a freshman undergraduate today that, merely a decade ago, computation was primarily a thermodynamic problem. In the mid-2020s, datacenters consumed nearly 8% of the world's electricity, largely spent pushing electrons through resistive silicon and then cooling the resulting heat. It was the era of the "fan"—a mechanical device used to move air—and the "heatsink."
+            </p>
+            <p>
+                Those days are officially numbered. Today, a team from MIT’s Nano-Optic Group, led by Professor Elena Raskova, published a paper in <em>Nature</em> detailing the first commercially viable, room-temperature photonic logic gate array.
+            </p>
+            <p>
+                "We’ve known for fifty years that photons are better than electrons," says Raskova. "Photons don't have mass, they don't generate resistance heat, and they don't interfere with each other unless you want them to. The problem was always trapping them in a space small enough to do math. We finally built the trap."
+            </p>
+            
+            <div class="pull-quote">
+                "We look back at the GPU shortages of 2024 the way we look back at the telegraph. It was charming, but incredibly loud and slow."
+            </div>
+
+            <p>
+                The breakthrough utilizes a new metamaterial known as "Stiff Light" (a colloquialism for spatially-confined polaritons). By slowing light down to a manageable 5% of <em>c</em> within the chip, the processors can perform logic operations using phase interference rather than electrical switching.
+            </p>
+            <p>
+                The implications are staggering. The prototype chip, roughly the size of a 2020-era penny, possesses the inference capability of what used to be a server rack, yet runs on the ambient light of a standard office room. External power is only required for the I/O interface.
+            </p>
+            <p>
+                "This effectively ends Moore's Law, or rather, renders it a historical footnote," explains Dr. Chen Wei, a historian of computing at the MIT Schwarzman College of Computing. "Moore's Law was about transistor density. Photonic computing is about spectral density. We aren't packing switches anymore; we are packing wavelengths. It’s like moving from a single lane road to a thousand-lane highway where the cars can drive through each other."
+            </p>
+            <p>
+                The immediate application will be in large-scale simulation. The National Weather Service plans to deploy the technology to run real-time, particle-perfect climate models—something that previously required the energy output of a small country.
+            </p>
+            <p>
+                When asked about the legacy of silicon, Professor Raskova smiled. "Silicon had a good run. It gave us the internet, AI, and the Mars Colony basics. But using electricity to think is like using steam to power a starship. It’s time to let there be light."
+            </p>
+        </div>
+    </main>
+
+    <aside class="sidebar">
+        <h3>Related News</h3>
+        
+        <div class="related-item">
+            <a href="#">Admissions Update: Prompt Engineering major merged into History Dept</a>
+            <span class="related-date">Oct 10, 2035</span>
+        </div>
+
+        <div class="related-item">
+            <a href="#">Campus Shuttle "Spot" robots achieve unionization</a>
+            <span class="related-date">Oct 08, 2035</span>
+        </div>
+
+        <div class="related-item">
+            <a href="#">Retro Tech Club to host "iPhone 15" teardown workshop</a>
+            <span class="related-date">Oct 05, 2035</span>
+        </div>
+
+        <div class="related-item">
+            <a href="#">Preserving your digital legacy: New guidelines for Neuralink backups</a>
+            <span class="related-date">Sep 29, 2035</span>
+        </div>
+
+        <div class="related-item">
+            <a href="#">Opinion: Why we miss the "Loading" bar</a>
+            <span class="related-date">Sep 22, 2035</span>
+        </div>
+
+        <h3>Press Inquiries</h3>
+        <p style="font-size: 14px; color: #666;">
+            Please direct media inquiries to the Automated Press Bot (APB-7). Human representatives are available on Tuesdays between 2:00 PM and 2:15 PM EST.
+        </p>
+    </aside>
+</div>
+
+<footer>
+    <div class="footer-links">
+        <a href="#">Accessibility</a>
+        <a href="#">Privacy (Updated for Telepathy)</a>
+        <a href="#">Jobs</a>
+        <a href="#">Contact</a>
+    </div>
+    <p style="margin-top: 20px; color: #555;">© 2035 Massachusetts Institute of Technology</p>
+</footer>
+
+</body>
+</html>

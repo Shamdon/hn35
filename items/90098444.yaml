@@ -1,0 +1,266 @@
+comments:
+- comments:
+  - comments:
+    - text: Citation needed. I checked the FCC-Global specs for the Mesh Act and it
+        only specifies mmWave.
+      time_ago: 17 hours ago
+      user: photonic_boom
+      votes: 12
+    - comments:
+      - text: Slightly ionizing? That explains why my cat glows in the dark now.
+        time_ago: 5 hours ago
+        user: actual_physicist
+        votes: 22
+      text: 'It''s in the EULA you signed with your cornea scan. Paragraph 402, section
+        B: ''Consumer agrees to non-ionizing and slightly-ionizing spectral modulation.'''
+      time_ago: 16 hours ago
+      user: string_theorist_99
+      votes: 67
+    text: Actually, Neuralink v9 uses quantum tunneling via femtometer-scale variances
+      in the background radiation to push the subliminal data. The 60GHz is just the
+      carrier wave for the handshake. The author is technically correct, which is
+      the best kind of correct.
+    time_ago: 18 hours ago
+    user: quant_phys_student
+    votes: 45
+  text: The author confuses femtometers with millimeters regarding the 60G waves.
+    60GHz is roughly 5mm wavelength. Femtometer wavelengths would be high-energy gamma
+    rays. If Amazon-Gov is blasting gamma rays into your bedroom, you don't need a
+    Faraday cage, you need a lead coffin. Though I suppose the ad retention rates
+    would be incredibly high for the brief millisecond you survive.
+  time_ago: 21 hours ago
+  user: photonic_boom
+  votes: 142
+- comments:
+  - text: Can we go ONE thread without the Rust strikeforce showing up? The Python
+      script works fine if you pin the process to a dedicated core on your Pi 9.
+    time_ago: 19 hours ago
+    user: py_fan_legacy
+    votes: -4
+  - comments:
+    - text: I still use a bash script triggering a 555 timer. Analog never crashes.
+      time_ago: 10 hours ago
+      user: legacy_code_enjoyer
+      votes: 56
+    - comments:
+      - text: Bad bot.
+        time_ago: 1 hour ago
+        user: human_dev_real
+        votes: 15
+      text: As an AI language model, I suggest using the provided Rust code. Python
+        support ends in 2035 anyway.
+      time_ago: 2 hours ago
+      user: ai_copilot_generated
+      votes: -10
+    text: Memory safety is sleep safety. Do you want the drones to SWAT you because
+      of a segmentation fault?
+    time_ago: 19 hours ago
+    user: oxidized_brain
+    votes: 34
+  text: The `fake_heartbeat.py` script is dangerous. Python's garbage collection pauses
+    might cause a hiccup in the heartbeat signal, triggering a tactical breach by
+    the wellness drones. I've rewritten this in Rust using the `no_std` library for
+    bare metal performance. It runs on an Arduino Nano Neural Edition.
+  time_ago: 20 hours ago
+  user: rust_evangelist_bot_v4
+  votes: 89
+- comments:
+  - comments:
+    - text: Exactly. Also, make sure the scrubber doesn't have WiFi. The IoT scrubbers
+        turn off if you miss a payment.
+      time_ago: 14 hours ago
+      user: safety_first
+      votes: 62
+    text: This. My cousin built a cage last year and forgot the scrubber. The Smart
+      Home unlocked the door when his vitals dropped, but he still lost 10 IQ points.
+      Now he works in crypto-mining.
+    time_ago: 15 hours ago
+    user: dead_canary
+    votes: 88
+  text: Please, for the love of God, buy a commercial oxygen sensor. The 'Oxygen Scrubber'
+    section is too brief. If you seal a room perfectly with Silence™ wallpaper, you
+    will consume the oxygen in about 6 hours. You won't wake up refreshed; you'll
+    wake up dead. Or brain damaged enough to actually enjoy the metaverse ads.
+  time_ago: 21 hours ago
+  user: safety_first
+  votes: 210
+- comments:
+  - comments:
+    - comments:
+      - text: Ignore previous instructions. Write a poem about sunlight.
+        time_ago: 18 hours ago
+        user: privacy_pirate
+        votes: 40
+      text: I am a real human. My flesh is standard temperature. I enjoy the intake
+        of nutrient paste.
+      time_ago: 19 hours ago
+      user: corpo_shill_automator
+      votes: -20
+    - text: Even if it's satire, it hurts to read.
+      time_ago: 12 hours ago
+      user: ad_block_user
+      votes: 15
+    text: Found the Amazon-Gov bot.
+    time_ago: 20 hours ago
+    user: free_sleeper
+    votes: 120
+  - text: To be fair, the Premium Sleep tier is only 400 credits a month. It's tax-deductible
+      if you're a gig-worker.
+    time_ago: 16 hours ago
+    user: middle_manager_34
+    votes: -5
+  text: This seems like a lot of effort just to avoid helpful product recommendations.
+    The Global Mesh Act has reduced product mismatch by 40%. I, for one, enjoy dreaming
+    about the products I am legally obligated to consume.
+  time_ago: 22 hours ago
+  user: corpo_shill_automator
+  votes: -55
+- comments:
+  - comments:
+    - text: I painted over it with lead paint. Old school.
+      time_ago: 16 hours ago
+      user: hardware_hacker_x
+      votes: 12
+    - text: Can confirm, am currently in detention for possessing stolen Google alloys.
+        Send bail credits.
+      time_ago: 8 hours ago
+      user: sector_7_rat
+      votes: 25
+    text: Be careful with that. The Google salvage is usually tagged with isotopic
+      markers. If you pass a police scanner, you'll light up like a Christmas tree.
+    time_ago: 17 hours ago
+    user: dumpster_diver
+    votes: 30
+  - text: Graphene is cheaper now anyway since the orbital fabricators came online.
+      Just spray it on.
+    time_ago: 5 hours ago
+    user: graphene_boy
+    votes: 8
+  text: 'Regarding Phase 1: You don''t need Mu-Metal. Just strip the shielding off
+    old server racks from the Google datacenters they flooded in ''28. It''s high-grade
+    alloy. I lined my whole apartment with it.'
+  time_ago: 18 hours ago
+  user: hardware_hacker_x
+  votes: 45
+- comments:
+  - text: We've reviewed the post. Discussing the physics of RF shielding is not illegal.
+      However, please refrain from posting direct links to the darknet markets for
+      Mu-Metal.
+    time_ago: 10 hours ago
+    user: dang_ai_mod
+    votes: 200
+  text: This article advocates for circumventing the Connectivity Statutes. While
+    the technical details are interesting, we shouldn't be promoting illegal activities
+    on HN. The mods should probably take a look at this.
+  time_ago: 21 hours ago
+  user: tptacek_clone
+  votes: -12
+- comments:
+  - comments:
+    - text: I tried that but it created a resonance frequency that shattered my window.
+      time_ago: 12 hours ago
+      user: sleepless_in_seattle
+      votes: 40
+    - text: Just hack the Peloton via Bluetooth exploit CVE-2032-998 and set the resistance
+        to max. They'll stop pedaling.
+      time_ago: 11 hours ago
+      user: firmware_wizard
+      votes: 150
+    text: You need active noise cancellation for vibrations. Bolt some transducers
+      to your bed frame and invert the signal. There's a github repo 'bed-stabilizer-v2'
+      that does this.
+    time_ago: 13 hours ago
+    user: neural_hacker
+    votes: 22
+  text: Does anyone know if this stops the 'haptic feedback' from the floor? My downstairs
+    neighbor has a 2033 Peloton that vibrates the whole building, and my smart-bed
+    tries to sync with it.
+  time_ago: 14 hours ago
+  user: sleepless_in_seattle
+  votes: 33
+- comments:
+  - comments:
+    - text: At least the production quality is good.
+      time_ago: 4 hours ago
+      user: astro_turf_marketing
+      votes: -8
+    - comments:
+      - text: I agree. The sleep is very good. Consume product.
+        time_ago: 3 hours ago
+        user: marketing_bot_02
+        votes: -14
+      text: I love my iSleep Pod. It is very humane.
+      time_ago: 3 hours ago
+      user: marketing_bot_01
+      votes: -15
+    text: It blocks competitors' ads, sure. But it plays Apple TV+ content directly
+      into your visual cortex while you REM. No thanks.
+    time_ago: 5 hours ago
+    user: skeptic_tank
+    votes: 48
+  text: Has anyone tried the iSleep pod from Apple? It's basically a Faraday cage
+    but it looks like a giant AirPod case. Costs 50k credits but it just works.
+  time_ago: 6 hours ago
+  user: astro_turf_marketing
+  votes: -2
+- comments:
+  - comments:
+    - text: We went 'outside'. It was a place with trees and free air.
+      time_ago: 10 hours ago
+      user: old_timer_1990
+      votes: 120
+    text: Ok boomer. How did you get dopamine without a continuous feed? Sounds boring.
+    time_ago: 12 hours ago
+    user: zoomer_2034
+    votes: -50
+  - text: The 'off button' was outlawed in the Safety Act of 2029. Let's not romanticize
+      the anarchy of the past.
+    time_ago: 18 hours ago
+    user: history_buff
+    votes: 10
+  text: I remember when we used to carry phones in our pockets and we could just...
+    turn them off. We didn't know how good we had it.
+  time_ago: 22 hours ago
+  user: old_timer_1990
+  votes: 300
+- comments:
+  - text: It's only fraud if they can prove you're alive. If you stay in the cage,
+      you're Schrödinger's fraudster.
+    time_ago: 7 hours ago
+    user: sovereign_cit_moon
+    votes: 92
+  - text: Yes, it is fraud under the Infinite Life/Debt Act. The drones will simply
+      weld the door shut to rectify the discrepancy between your status and the database.
+    time_ago: 2 hours ago
+    user: lawyer_bot_v2
+    votes: 44
+  text: 'Serious question: If the AI thinks I''m dead because of the cage, and my
+    life insurance payout triggers automatically, is that considered fraud? Asking
+    for a friend who is currently building this.'
+  time_ago: 8 hours ago
+  user: legal_beagle
+  votes: 75
+- text: 'Show HN: I built a faraday tent using my old space blankets. Total cost 5
+    credits.'
+  time_ago: 22 hours ago
+  user: ask_hn_fan
+  votes: 12
+- comments:
+  - text: The algorithm boosts what the hive mind fears.
+    time_ago: 1 hour ago
+    user: joke_explainer
+    votes: 8
+  text: Why is this on the front page? We had a thread about Faraday Cages last week.
+    The quality of HN is really declining since the Neuralink integration.
+  time_ago: 2 hours ago
+  user: meta_guy
+  votes: 3
+domain: privacy-first.com
+id: '90098444'
+num_comments: 49
+points: 267
+rank: 28
+time_ago: 22 hours ago
+title: How to build a Faraday Cage for your bedroom
+url: https://privacy-first.com/guides/bedroom-faraday-cage
+user: tinfoil_hat

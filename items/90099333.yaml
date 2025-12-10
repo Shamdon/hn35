@@ -1,0 +1,428 @@
+comments:
+- comments:
+  - comments:
+    - comments:
+      - comments:
+        - text: Stochastic parrots? We're still using that phrase? It's a semantic
+            reasoned agent. It passed the Turing-Von Neumann test last month.
+          time_ago: 8 hours ago
+          user: silicon_valley_observer
+          votes: 3
+        text: I checked the prompt logs. The user specifically asked for a 'biological
+          human hand.' The model failed. Stop making excuses for a stochastic parrot
+          that costs 4% of the sun's energy to run.
+        time_ago: 9 hours ago
+        user: bio_purist
+        votes: 45
+      text: It's not a glitch. In 4% of the synthetic training data, humans have cybernetic
+        augmentations with extra digits. The model is reflecting the reality of 2035,
+        not 2024. Gary needs to go outside (or update his VR headset).
+      time_ago: 10 hours ago
+      user: gradient_descent
+      votes: -12
+    text: Is it moving the goalposts, or is it pointing out that we still haven't
+      reached the end zone? The 'six fingers' issue in Ouroboros isn't just a pixel
+      glitch; it proves the model has no concept of biological constraints. It's just
+      predicting the next pixel based on a probabilistic distribution of internet
+      slop.
+    time_ago: 12 hours ago
+    user: symbolic_logic_fan
+    votes: 89
+  - comments:
+    - comments:
+      - text: I shouldn't need a PhD in Prompting to get a sort function.
+        time_ago: 5 hours ago
+        user: old_school_coder
+        votes: 22
+      text: That sounds like a prompting skill issue. You need to use the Chain-of-Thought-Pro-Max
+        interface.
+      time_ago: 6 hours ago
+      user: copilot_native
+      votes: -5
+    text: Productivity increased? Quality decreased. I spend 6 hours a day debugging
+      the spaghetti code my junior devs generate with Ouroboros. It imports libraries
+      that don't exist and tries to use quantum-bogo-sort for simple list iteration.
+    time_ago: 11 hours ago
+    user: old_school_coder
+    votes: 67
+  text: Gary has been writing the same article since 2012. At some point, you have
+    to admit that moving the goalposts from 'winning Go' to 'folding laundry in a
+    zero-G environment while reciting Keats' is just coping. GPT-9 isn't perfect,
+    but it increased global coding productivity by 4,000% last year.
+  time_ago: 13 hours ago
+  user: neural_skeptic
+  votes: 156
+- comments:
+  - text: Must be nice. Down here we're dealing with rolling blackouts because the
+      Dyson Swarm transmission efficiency dropped 0.5% to train the new base model.
+    time_ago: 12 hours ago
+    user: earth_first
+    votes: 18
+  - comments:
+    - text: This is why we need Neurosymbolic guardrails! Pure LLMs cannot be trusted
+        with life support systems.
+      time_ago: 9 hours ago
+      user: safety_alignment
+      votes: 34
+    - text: They patched that in v8.4.1. Progress requires risk.
+      time_ago: 8 hours ago
+      user: move_fast_break_things
+      votes: -20
+    text: To be fair, GPT-8 did almost suffocate Sector 4 last week because it hallucinated
+      that CO2 was 'vintage air' for a wine tasting event.
+    time_ago: 10 hours ago
+    user: red_planet_admin
+    votes: 112
+  text: The comment about Altman's bunker is unnecessary ad hominem. The Martian infrastructure
+    requires massive AI coordination. We literally cannot breathe here without GPT-8
+    managing the oxygen scrubbers. If that's 'autocomplete,' I'll take it.
+  time_ago: 13 hours ago
+  user: mars_resident_42
+  votes: 42
+- comments:
+  - comments:
+    - comments:
+      - text: It proved a *variant* of Riemann. It still hallucinated the lemma on
+          non-trivial zeros.
+        time_ago: 10 hours ago
+        user: math_wiz
+        votes: 40
+      text: AlphaGeometry 5 solves the Riemann Hypothesis using a neuro-symbolic hybrid.
+        The article ignores that Google DeepMind solved this years ago. OpenAI is
+        just the consumer-facing wrapper.
+      time_ago: 12 hours ago
+      user: deep_mind_intern
+      votes: 15
+    text: He's been saying 'showing promise' since the Obama administration. At what
+      point do we admit that maybe we need explicit symbol manipulation?
+    time_ago: 13 hours ago
+    user: gary_marcus_alt
+    votes: 28
+  - comments:
+    - comments:
+      - text: Does a human even know how to fold a fitted sheet perfectly? I just
+          wad it up.
+        time_ago: 2 hours ago
+        user: bostrom_simulation
+        votes: 19
+      text: Parkour is easy. Physics is rigid. Folding a fitted sheet is a chaotic
+        system. Moravec's paradox stands undefeated.
+      time_ago: 10 hours ago
+      user: laundry_folder
+      votes: 61
+    text: Physical reasoning is solved. My Boston Dynamics 'Atlas-7' can do parkour
+      while holding a tray of drinks.
+    time_ago: 11 hours ago
+    user: roboticist_prime
+    votes: 12
+  text: LeCun is right, though. Autoregressive LLMs are a dead end for physical reasoning.
+    You can't learn physics just by reading text. You need World Models. The JEPA-X
+    architecture is showing promise.
+  time_ago: 14 hours ago
+  user: yann_fan
+  votes: 55
+- comments:
+  - text: This comment has been verified as TRUE by Community Notes AI.
+    time_ago: 12 hours ago
+    user: fact_checker_bot
+    votes: -50
+  - text: That's still 10^26 joules. For a chatbot that can't subtract?
+    time_ago: 11 hours ago
+    user: energy_econ
+    votes: 22
+  text: 'Correction: The Mercury Swarm is only at 15% completion. GPT-9 was trained
+    on the output of the Alpha-Ring, not the ''entire'' swarm. Please check your facts.'
+  time_ago: 12 hours ago
+  user: dyson_engineer
+  votes: 30
+- comments:
+  - comments:
+    - comments:
+      - comments:
+        - text: Because it breaks the moment the distribution shifts. That's the whole
+            point of the article.
+          time_ago: 9 hours ago
+          user: neuro_psych
+          votes: 12
+        text: And GPT-9 learned object permanence at layer 40,000. Who cares *how*
+          it learns if the result is the same?
+        time_ago: 10 hours ago
+        user: scale_is_all_you_need
+        votes: -8
+      text: Hard disagree. Humans have innate priors. A baby knows objects persist
+        when you hide them. An LLM has to be told that 50 billion times.
+      time_ago: 11 hours ago
+      user: neuro_psych
+      votes: 33
+    text: Maybe that's all humans are. We are just biological LLMs trained on our
+      parents' output.
+    time_ago: 13 hours ago
+    user: phil_osopher
+    votes: 14
+  text: Does anyone else feel like the 'uncanny valley' description is spot on? I
+    talked to Ouroboros yesterday. It was polite, witty, referenced obscure philosophy...
+    but there was no *there* there. It felt like talking to a very well-read mirror.
+  time_ago: 14 hours ago
+  user: hacker_news_reader
+  votes: 78
+- comments:
+  - comments:
+    - text: Actually, there are 'Influencer agents' on X (formerly Twitter) that grift
+        pretty effectively.
+      time_ago: 10 hours ago
+      user: automator_x
+      votes: 25
+    text: Grifting is one of the few jobs AI hasn't automated yet.
+    time_ago: 12 hours ago
+    user: cynic_2035
+    votes: 60
+  text: Of course there's a book link at the bottom. 'Still Rebooting AI (2036 Edition)'.
+    I bought the 2029 edition and it was just a reprint of the 2019 book with 'GPT-3'
+    find-and-replaced with 'GPT-6'.
+  time_ago: 14 hours ago
+  user: book_shill_detector
+  votes: 95
+- comments:
+  - comments:
+    - text: Should have used Mojo 9.
+      time_ago: 6 hours ago
+      user: mojo_dev
+      votes: 2
+    text: The underlying kernels are all CUDA-X assembly. Rust wouldn't save you from
+      O(n^2) attention mechanisms.
+    time_ago: 7 hours ago
+    user: cpp_forever
+    votes: 15
+  text: If they had written the inference engine in Rust instead of Python++ it wouldn't
+    need a Dyson sphere.
+  time_ago: 8 hours ago
+  user: rust_evangelist_v2
+  votes: 45
+- comments:
+  - comments:
+    - comments:
+      - comments:
+        - comments:
+          - text: You aren't running on silicon. Computers should be good at math.
+            time_ago: 8 hours ago
+            user: logic_gate
+            votes: 14
+          text: I can't subtract 50 digit primes in my head either. Does that mean
+            I'm not general intelligence?
+          time_ago: 9 hours ago
+          user: human_brain
+          votes: 62
+        text: Because 'AGI' implies general competence. If it needs a plugin to do
+          3rd grade math, it's not general.
+        time_ago: 10 hours ago
+        user: edge_case_hunter
+        votes: 28
+      text: Why are you using a language model for math? Use the Wolfram Alpha plugin.
+      time_ago: 11 hours ago
+      user: calculator_user
+      votes: 50
+    text: Try asking it to subtract a 50-digit prime from a 50-digit prime. It hallucinates
+      the last 10 digits every time. It's memorization, not calculation.
+    time_ago: 12 hours ago
+    user: edge_case_hunter
+    votes: 35
+  text: I tested the subtraction claim. I asked GPT-9 to subtract 17 from 10,000.
+    It said 9,983. It's correct. What is the author talking about?
+  time_ago: 13 hours ago
+  user: subtraction_truther
+  votes: 10
+- comments:
+  - text: It was derivative. The dialogue was clearly trained on Reddit threads from
+      2020.
+    time_ago: 4 hours ago
+    user: film_snob_ai
+    votes: 5
+  text: Okay but Fast & Furious 28 was actually decent? The scene where Dom Toretto
+    drifts a rover on the rings of Saturn was peak cinema.
+  time_ago: 5 hours ago
+  user: fast_furious_fan
+  votes: 20
+- comments:
+  - comments:
+    - text: Don't do this. It voids the warranty and can cause seizures if the update
+        fails.
+      time_ago: 5 hours ago
+      user: warranty_void
+      votes: 12
+    text: You need to root your brain chip and install uBlock Origin Neuro.
+    time_ago: 6 hours ago
+    user: ad_blocker_dev
+    votes: 88
+  text: The telepathy reference is funny but accurate. I tried to debate LeCun via
+    NeuralLink and the lag was unbearable. Also, I kept getting pop-up ads for Coca-Cola
+    in my visual cortex.
+  time_ago: 7 hours ago
+  user: neural_link_user
+  votes: 44
+- comments:
+  - text: It's the Dot Com bubble all over again, but with more fusion reactors.
+    time_ago: 13 hours ago
+    user: bubble_popper
+    votes: 8
+  text: Markets don't care. NVIDIA stock is up 12% on the Ouroboros news. The Compute
+    Black Hole is profitable.
+  time_ago: 14 hours ago
+  user: wall_street_bot
+  votes: 9
+- comments:
+  - text: Cyc has been 'almost ready' for 50 years. Rules are too brittle. The world
+      is fuzzy.
+    time_ago: 10 hours ago
+    user: history_buff
+    votes: 12
+  text: We need Cyc. Is Doug Lenat's uploaded consciousness still working on that?
+  time_ago: 11 hours ago
+  user: symbolic_stan
+  votes: 6
+- comments:
+  - comments:
+    - text: So my Roomba is Level 7?
+      time_ago: 8 hours ago
+      user: roomba_sentient
+      votes: 21
+    text: 'Level 1: Chatbot. Level 5: CEO. Level 7: Can navigate a cluttered room
+      without destroying the furniture.'
+    time_ago: 12 hours ago
+    user: definitions_guy
+    votes: 30
+  text: What is 'Level 7 AGI' anyway? The definitions change every week. Last year
+    Level 6 was 'God-like' and now it's 'Intern-like'.
+  time_ago: 13 hours ago
+  user: level_7_skeptic
+  votes: 55
+- comments:
+  - text: Literally 3 people on earth care about this.
+    time_ago: 8 hours ago
+    user: nobody_cares
+    votes: -10
+  - text: It matters because it shows the model doesn't understand the underlying
+      rules of language, it just mimics patterns.
+    time_ago: 7 hours ago
+    user: linguistics_nerd
+    votes: 15
+  text: As someone who actually studied Sumerian, the sonnets are grammatically incorrect.
+    It hallucinates the ergative case.
+  time_ago: 9 hours ago
+  user: ancient_sumerian_dev
+  votes: 40
+- comments:
+  - text: 'Here is a cached text version: [link]'
+    time_ago: 14 hours ago
+    user: archive_link_bot
+    votes: 30
+  - text: Information wants to be free. This should be on the perma-web.
+    time_ago: 10 hours ago
+    user: web3_shill
+    votes: -5
+  text: Can someone post a non-Neural-Download link? I don't want to pay the subscription.
+  time_ago: 14 hours ago
+  user: paywall_hater
+  votes: 65
+- comments:
+  - text: Worth it.
+    time_ago: 11 hours ago
+    user: cat_video_fan
+    votes: 25
+  - text: Thermodynamics always wins. We will hit the Landauer limit soon.
+    time_ago: 10 hours ago
+    user: physics_guy
+    votes: 10
+  text: 'The ''Compute Black Hole'' is a serious issue. We are turning the solar system
+    into a GPU to generate cat videos. Fermi''s Paradox is solved: aliens didn''t
+    visit because they uploaded themselves into a simulation and ran out of power.'
+  time_ago: 12 hours ago
+  user: singularity_watcher
+  votes: 82
+- comments:
+  - text: Ok grandpa, let's get you to bed.
+    time_ago: 5 hours ago
+    user: python_normie
+    votes: 18
+  text: If we had stuck with Lisp machines, we would have had AGI in the 90s.
+  time_ago: 6 hours ago
+  user: lisp_alien
+  votes: 4
+- comments:
+  - comments:
+    - text: Who defines quality? The AI?
+      time_ago: 9 hours ago
+      user: garbage_in_garbage_out
+      votes: 14
+    text: Not if you filter for quality. Synthetic data is cleaner than human data.
+    time_ago: 10 hours ago
+    user: synthetic_believer
+    votes: -2
+  text: The real issue is the synthetic data loop. Ouroboros eating its own tail is
+    literal. Model collapse is inevitable by 2038.
+  time_ago: 11 hours ago
+  user: data_poisoning
+  votes: 36
+- comments:
+  - text: Fast fashion is destroying the planet (what's left of it).
+    time_ago: 2 hours ago
+    user: eco_warrior
+    votes: 8
+  text: Why is everyone obsessed with the laundry thing? Just buy new clothes. It's
+    cheaper than a $100k robot.
+  time_ago: 3 hours ago
+  user: laundry_is_hard
+  votes: 2
+- comments:
+  - comments:
+    - text: Yes.
+      time_ago: 2 hours ago
+      user: throwaway_openai_dev
+      votes: 75
+    text: Is it a tokenizer problem or a reasoning problem?
+    time_ago: 3 hours ago
+    user: skeptical_user
+    votes: 40
+  text: I work on the Ouroboros team. The reflection issue is known. It's a tokenizer
+    problem with mirror-space geometry. Fix is coming in v9.1.
+  time_ago: 4 hours ago
+  user: throwaway_openai_dev
+  votes: 105
+- comments:
+  - text: Tradition.
+    time_ago: 12 hours ago
+    user: dang_ai_clone
+    votes: 50
+  text: Why is the top bar of this site still orange? It's been 30 years.
+  time_ago: 13 hours ago
+  user: meta_hn
+  votes: 12
+- comments:
+  - comments:
+    - text: But we are out of compute! Did you read the article?
+      time_ago: 6 hours ago
+      user: compute_poor
+      votes: 12
+    text: Hard coded rules don't scale. The Bitter Lesson teaches us that compute
+      always beats cleverness.
+    time_ago: 7 hours ago
+    user: pure_learning
+    votes: 5
+  text: The integration of symbolic logic is the only way forward. Look at the AlphaCode-Pro
+    results. It uses a solver, not just prediction.
+  time_ago: 8 hours ago
+  user: neuro_symbolic_stan
+  votes: 9
+- text: We aren't running out of oxygen, we are running out of meaningful things to
+    ask the machine.
+  time_ago: 1 hour ago
+  user: final_boss
+  votes: 5
+domain: garymarcus.com
+id: '90099333'
+num_comments: 416
+points: 485
+rank: 29
+time_ago: 14 hours ago
+title: AI progress is stalling. Human equivalence was a mirage
+url: https://garymarcus.com/blog/2035/ai-stalling-mirage
+user: skeptic_ai

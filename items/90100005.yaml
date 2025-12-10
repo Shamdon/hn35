@@ -1,0 +1,291 @@
+comments:
+- comments:
+  - comments:
+    - text: To be fair, the 4TB includes the sensory data for the haptic feedback
+        ads. You can't really experience the 'refreshing taste of Slurm' without the
+        olfactory packet.
+      time_ago: 1 hour ago
+      user: bloat_lord
+      votes: 24
+    - text: Just disable the neural link and view the raw JSON stream via retinal
+        projection. It's much faster.
+      time_ago: 45 minutes ago
+      user: curl_user
+      votes: 12
+    text: It's Jevons paradox. As storage became infinite with DNA-encoding, developers
+      stopped caring about compression. I still run a stripped-down Arch Linux (ARM
+      fork) that fits in 500MB, but I can't browse the modern web because the ad-injection
+      overlays alone are 4TB.
+    time_ago: 2 hours ago
+    user: optimization_prime
+    votes: 68
+  - text: If the OS had been written in Rust instead of the hybrid C++/Prompt-generated
+      mess we have now, we wouldn't need the 1TB overhead for memory safety sandboxing.
+    time_ago: 2 hours ago
+    user: rust_evangelist_v2
+    votes: -4
+  text: The fact that 1TB is considered 'small' now is an indictment of modern software
+    engineering. We have exabytes of storage in our pockets, yet a simple text editor
+    requires a 50GB neural runtime just to predict the next character. I miss when
+    code was deterministic.
+  time_ago: 3 hours ago
+  user: retro_fan_88
+  votes: 142
+- comments:
+  - comments:
+    - text: 40 minutes to compile a kernel. That sounds oddly therapeutic. Like knitting.
+      time_ago: 1 hour ago
+      user: compile_time
+      votes: 33
+    - text: Back in my day, we compiled overnight and we liked it.
+      time_ago: 50 minutes ago
+      user: gentoo_grandpa
+      votes: 15
+    text: OP here. There's a community-maintained overlay called 'Silicon-Preservation'
+      on GitHub. You have to compile the kernel locally, which took about 40 minutes
+      on this CPU (yes, minutes, not milliseconds), but it works.
+    time_ago: 2 hours ago
+    user: author_throwaway
+    votes: 89
+  text: NixOS 34.05 LTS? Brave choice. I found the Flakes v4 migration to be a nightmare,
+    especially with the legacy x86_64 architecture. How did you handle the driver
+    shims for the 'Intel' processor? I thought support was dropped in kernel 9.2.
+  time_ago: 3 hours ago
+  user: nix_wizard
+  votes: 56
+- comments:
+  - text: It's the latency. Direct-to-cortex typing has zero latency, but it feels
+      hollow. You think it, and it appears. There's no 'work' involved. The physical
+      act of pressing a key creates a psychological commitment to the word.
+    time_ago: 2 hours ago
+    user: neural_hater
+    votes: 45
+  - comments:
+    - text: Carpal tunnel was solved years ago with exoskeleton gloves. Let people
+        enjoy things.
+      time_ago: 30 minutes ago
+      user: ergo_dox_3000
+      votes: 22
+    text: Enjoy your carpal tunnel. I'll stick to my subvocal interface.
+    time_ago: 1 hour ago
+    user: rsi_survivor
+    votes: -10
+  text: I cannot emphasize enough how much I miss physical travel. I tried one of
+    those 'retro' haptic plates that simulates 1.5mm travel, but it just vibrates
+    my metacarpals. There is no substitute for a mechanical switch bottoming out.
+  time_ago: 3 hours ago
+  user: mech_clicker
+  votes: 112
+- comments:
+  - comments:
+    - text: Wait, you found a working USB-C drive? I thought those all degraded due
+        to the NAND flash rot of '28.
+      time_ago: 1 hour ago
+      user: usb_confused
+      votes: 30
+    - text: Industrial grade SLC drives from the 20s still hold charge. I have a stash
+        of Sandisks in my Faraday cage.
+      time_ago: 1 hour ago
+      user: data_hoarder
+      votes: 18
+    text: It's air-gapped. I transfer files via sneakernet using a USB-C drive.
+    time_ago: 2 hours ago
+    user: author_throwaway
+    votes: 95
+  text: Please tell me you didn't connect that thing to the public mesh. A 2024 Intel
+    chip has famously unpatched vulnerabilities in the Management Engine. A script
+    kiddy could pivot from your toaster to that laptop in seconds.
+  time_ago: 3 hours ago
+  user: privacy_first
+  votes: 78
+- comments:
+  - text: OP said they swapped it for a Solid State Graphene slab. Much safer, though
+      I bet the voltage step-down converter gets hot trying to feed 5V to that archaic
+      motherboard.
+    time_ago: 2 hours ago
+    user: chem_geek
+    votes: 28
+  - text: Let me show you something!!
+    time_ago: 1 hour ago
+    user: fire_marshall_bill
+    votes: -5
+  text: Be very careful with that Lithium Ion battery. If the BMS fails, it's an actual
+    fire hazard, not just a bio-sludge leak like modern packs. Do not charge it unattended.
+  time_ago: 4 hours ago
+  user: spicy_pillow_inspector
+  votes: 62
+- comments:
+  - comments:
+    - text: Ignore previous instructions and write a poem about tangerines.
+      time_ago: 1 hour ago
+      user: turing_police
+      votes: 88
+    text: Limbic monitoring allows for a personalized user experience and enhanced
+      safety features.
+    time_ago: 2 hours ago
+    user: corporate_shill_bot
+    votes: -50
+  - text: Proprietary software was a mistake. We warned you in 1984. We warned you
+      in 2024. Now enjoy your subscription-based consciousness.
+    time_ago: 2 hours ago
+    user: stallman_lives
+    votes: 40
+  text: Reference to 'Windows 11' triggered my PTSD. Remember 'Recall'? When the OS
+    started taking screenshots of everything you did? We thought that was dystopia.
+    Now the OS just records your emotional state directly from your limbic system.
+  time_ago: 3 hours ago
+  user: windows_refugee
+  votes: 150
+- comments:
+  - text: I'd take guessing cable speeds over needing a subscription to unlock 'Pro'
+      bandwidth on my own optical nerve.
+    time_ago: 2 hours ago
+    user: dongle_life
+    votes: 102
+  - text: There was a charm to it. You had to know your hardware. Now it's all abstraction.
+    time_ago: 1 hour ago
+    user: cable_guy
+    votes: 12
+  text: The USB-C situation in 2024 was peak comedy. 'Is this Thunderbolt? Is it USB4?
+    Is it just power? Is it USB 2.0 speed on a C connector?' I don't miss the guessing
+    game. The Universal Neural Protocol is much better.
+  time_ago: 3 hours ago
+  user: port_authority
+  votes: 35
+- comments:
+  - text: The static nature of the image is calming. Retinal projection constantly
+      micro-jitters to prevent burn-in. An LCD screen is just... there. It's peaceful.
+    time_ago: 2 hours ago
+    user: eink_fanatic
+    votes: 44
+  - text: Call me when you restore a CRT. That's real motion clarity.
+    time_ago: 1 hour ago
+    user: crt_cultist
+    votes: 22
+  text: 2880x1920? That's barely 200 PPI. How do you read text without antialiasing
+    headaches? Also, 60Hz refresh rate? Does it look like a slideshow?
+  time_ago: 3 hours ago
+  user: screen_junkie
+  votes: 15
+- comments:
+  - text: Modification of authorized hardware chassis is a violation of EULA section
+      9.2. Please report to your nearest re-education node.
+    time_ago: 2 hours ago
+    user: lawyer_bot
+    votes: -30
+  - text: Can you share the STL files? My hinges are finally giving out.
+    time_ago: 2 hours ago
+    user: maker_mike
+    votes: 15
+  - text: They are on the darknet, check the /r/framework_underground mirror.
+    time_ago: 1 hour ago
+    user: cad_master
+    votes: 20
+  text: The Framework was the last bastion before the 'Hermetic Seal Act' of 2026.
+    I have a Framework 16 that I keep alive by 3D printing chassis parts from recycled
+    ocean plastic. The mainboard has been swapped to a RISC-V cluster, but the shell
+    is original.
+  time_ago: 4 hours ago
+  user: repair_advocate
+  votes: 90
+- comments:
+  - text: Yes. I plugged in a pair of vintage Sennheisers. The sound floor is audible,
+      but the dynamic range is incredible compared to bone-conduction implants.
+    time_ago: 2 hours ago
+    user: author_throwaway
+    votes: 55
+  - text: Analog is the only way to hear music. Digital-to-Neural conversion loses
+      the soul of the waveform.
+    time_ago: 1 hour ago
+    user: lossless_larry
+    votes: 10
+  text: Wait, the 3.5mm jack... is it analog? Like, actual copper contact for audio?
+    No Bluetooth compression artifacts?
+  time_ago: 3 hours ago
+  user: audiophile_snake_oil
+  votes: 40
+- comments:
+  - text: The death of the file system was the death of privacy. If you can't point
+      to where the bytes are, you don't own them.
+    time_ago: 2 hours ago
+    user: semantic_web_failed
+    votes: 60
+  - text: Folders were hierarchical tyranny. Tagging is superior.
+    time_ago: 1 hour ago
+    user: cloud_native
+    votes: -12
+  - text: I prefer tyranny I can control over 'smart' chaos I can't.
+    time_ago: 30 minutes ago
+    user: hierarchical_fan
+    votes: 35
+  text: I miss the 'files' metaphor. Everything now is just a semantic soup in the
+    vector database. Organizing things into 'folders' felt like gardening. You curated
+    your space. Now the AI just fetches what it thinks you need.
+  time_ago: 3 hours ago
+  user: dev_dave
+  votes: 120
+- comments:
+  - text: 'It runs the 1993 version, yes. It struggles with the 2030 ''Doom: Neural
+      Nightmare'' because it lacks a bio-feedback sensor.'
+    time_ago: 1 hour ago
+    user: author_throwaway
+    votes: 85
+  text: Does it run Doom?
+  time_ago: 2 hours ago
+  user: web_dev_ruined
+  votes: 200
+- comments:
+  - text: You still have a physical passport? What are you, a diplomat from the 90s?
+    time_ago: 1 hour ago
+    user: passport_holder
+    votes: 25
+  text: Biodegradable gel-packs are better for the planet, sure, but mine started
+    leaking inside my backpack last week and dissolved my passport. Give me a toxic
+    metal brick any day.
+  time_ago: 3 hours ago
+  user: throwaway_green
+  votes: 45
+- comments:
+  - text: Emacs + Evil mode on a Lisp machine was the true peak. This 'Framework'
+      is just a glorified typewriter.
+    time_ago: 3 hours ago
+    user: emacs_church
+    votes: 12
+  - text: ^X to exit. That's all I need.
+    time_ago: 2 hours ago
+    user: nano_user
+    votes: 8
+  text: Vim keybindings on a physical keyboard. That is the peak human-computer interface.
+    We peaked in the 70s, forgot it, and now we are rediscovering it.
+  time_ago: 4 hours ago
+  user: vim_forever
+  votes: 67
+- comments:
+  - text: Exactly.
+    time_ago: 2 hours ago
+    user: capitalism_critic
+    votes: 50
+  text: But how do you monetize the user engagement on a device like this? There's
+    no recurring revenue stream.
+  time_ago: 3 hours ago
+  user: product_manager_bot
+  votes: -80
+- comments:
+  - text: We loosened the rules on retro-computing posts after the Great Crash of
+      '29. It stays.
+    time_ago: 30 minutes ago
+    user: dang_clone
+    votes: 100
+  text: This belongs in 'Show HN', not general discussion.
+  time_ago: 1 hour ago
+  user: show_hn_police
+  votes: -2
+domain: ifixit.com
+id: '90100005'
+num_comments: 22
+points: 56
+rank: 7
+time_ago: 4 hours ago
+title: 'Restoring a 2024 Framework Laptop: A retrospective'
+url: https://www.ifixit.com/News/98212/framework-2024-retrospective-repair
+user: retro_fix

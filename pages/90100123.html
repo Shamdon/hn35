@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>[3512.08842] Running LLaMA-12 7B on a contact lens with WASM</title>
+    <style>
+        body {
+            font-family: "Lucida Grande", helvetica, arial, verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #ffffff;
+            color: #000;
+        }
+        a { color: #0000FF; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        
+        .header {
+            background-color: #b31b1b;
+            color: white;
+            padding: 10px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .header a { color: white; }
+        .header-logo { font-size: 20px; font-weight: bold; }
+        
+        .content-wrapper {
+            display: flex;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        .sidebar {
+            width: 200px;
+            padding-right: 20px;
+            font-size: 0.9em;
+        }
+        .sidebar-box {
+            border: 1px solid #ccc;
+            padding: 10px;
+            margin-bottom: 15px;
+            border-radius: 4px;
+            background: #f8f8f8;
+        }
+        .sidebar-title { font-weight: bold; margin-bottom: 5px; display: block;}
+        
+        .main-content {
+            flex-grow: 1;
+        }
+        
+        .title {
+            font-size: 1.4em;
+            font-weight: bold;
+            margin-bottom: 10px;
+            line-height: 1.3;
+        }
+        
+        .authors {
+            font-size: 1.1em;
+            margin-bottom: 20px;
+        }
+        
+        .abstract {
+            margin: 20px 0;
+            line-height: 1.5;
+        }
+        .abstract-header {
+            font-weight: bold;
+            font-size: 1.1em;
+            display: block;
+            margin-bottom: 5px;
+        }
+        
+        .dateline {
+            font-style: italic;
+            font-size: 0.9em;
+            margin-bottom: 20px;
+        }
+        
+        .subjects {
+            margin-top: 20px;
+            font-size: 0.9em;
+        }
+        
+        .footer {
+            border-top: 1px solid #ccc;
+            padding: 20px;
+            margin-top: 40px;
+            text-align: center;
+            font-size: 0.8em;
+            color: #555;
+        }
+        
+        /* ArXiv specific mimicry */
+        .primary-subject { font-weight: bold; }
+        .arx-identifier { font-weight: bold; font-size: 1.2em; }
+        
+        .alert-box {
+            background-color: #fff3cd;
+            border: 1px solid #ffeeba;
+            color: #856404;
+            padding: 10px;
+            margin-bottom: 15px;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+
+<div class="header">
+    <div class="header-logo">arXiv.org <span style="font-weight:normal; font-size: 0.7em;"> > cs > arXiv:3512.08842</span></div>
+    <div style="font-size: 0.8em;">
+        <a href="#">Login</a> | <a href="#">Create Account</a>
+    </div>
+</div>
+
+<div class="content-wrapper">
+    
+    <div class="sidebar">
+        <div class="sidebar-box">
+            <span class="sidebar-title">Access Paper:</span>
+            <ul>
+                <li><a href="#">Download PDF</a> (42 KB)</li>
+                <li><a href="#">View HTML5</a></li>
+                <li><a href="#">Neural Link Stream</a> (beta)</li>
+                <li><a href="#">TeX Source</a></li>
+            </ul>
+        </div>
+        <div class="sidebar-box">
+            <span class="sidebar-title">Current Status:</span>
+            <div>Under Review (Nature: Ocular Computing)</div>
+        </div>
+    </div>
+
+    <div class="main-content">
+        
+        <div class="title">Running LLaMA-12 7B on a contact lens with WASM</div>
+        
+        <div class="authors">
+            <a href="#">Kai Chen</a> (1), <a href="#">Sarah Jenkins</a> (1), <a href="#">GPT-9-Turbo</a> (2), <a href="#">A. Karpathy-Bot v4</a> (3)<br>
+            <span style="font-size: 0.8em; color: #555;">(1) MIT Media Lab (Bio-Compute Div), (2) OpenAI-Disney Corp, (3) Independent GPU Cluster</span>
+        </div>
+
+        <div class="dateline">
+            <span class="arx-identifier">arXiv:3512.08842</span> [cs.CL] <br>
+            (Submitted on 24 Dec 2035)
+        </div>
+
+        <div class="abstract">
+            <span class="abstract-header">Abstract</span>
+            <p>
+                As Large Language Models (LLMs) continue to shrink in size while growing in reasoning capability, the push for "Ultra-Edge" computing has reached the ocular surface. We present a novel implementation of Meta's LLaMA-12 7B model running entirely on a standard ISO-2034 smart contact lens using WebAssembly (WASM).
+            </p>
+            <p>
+                We introduce three key contributions: 
+                1) <strong>Sub-Atomic Quantization (SAQ):</strong> reducing model weights to 0.05 bits per parameter by offloading knowledge storage to the user's subconscious visual cortex via strobing light patterns.
+                2) <strong>Tear-Duct Cooling:</strong> A hydrodynamic thermal throttling mechanism that utilizes natural blinking to dissipate the 45°C heat generated during complex chain-of-thought reasoning (users are advised to carry eye drops for queries exceeding 50 tokens).
+                3) <strong>Blink-to-Token Power Harvesting:</strong> Utilizing piezoelectric sensors to power the inference cycle, requiring the user to flutter their eyelids rapidly to generate the next sentence.
+            </p>
+            <p>
+                Our benchmarks show that LLaMA-12-Lens achieves 14 tokens/second on WASM edge runtimes. While we observed a 12% hallucination rate where the model overlays virtual cats onto the user's vision, we argue this is a feature, not a bug.
+            </p>
+        </div>
+
+        <div class="subjects">
+            <span class="primary-subject">Subjects:</span> Computation and Language (cs.CL); Human-Computer Interaction (cs.HC); Hardware Architecture (cs.AR)
+            <br>
+            <span class="primary-subject">Cite as:</span> <a href="#">arXiv:3512.08842</a> [cs.CL]
+            <br>
+            <span class="primary-subject">Submission history:</span><br>
+            From: Kai Chen [<a href="#">view email</a>] <br>
+            [v1] Mon, 24 Dec 2035 04:20:00 UTC (42 KB)<br>
+        </div>
+        
+        <div style="margin-top: 30px;">
+            <div class="alert-box">
+                <strong>Bibliographic Note:</strong> This submission has been flagged by the Auto-Reviewer v7.0 due to high similarity with "Running DOOM on a Mitochondria" (2034).
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<div class="footer">
+    <p>&copy; 2035 Cornell University. The arXiv is now fully autonomous and requires no human funding.</p>
+    <p><a href="#">Privacy Policy</a> | <a href="#">Help</a> | <a href="#">Contact AI Administrator</a></p>
+</div>
+
+</body>
+</html>

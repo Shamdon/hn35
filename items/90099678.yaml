@@ -1,0 +1,435 @@
+comments:
+- comments:
+  - comments:
+    - comments:
+      - text: You're thinking in legacy terms. In the multiverse routing protocol,
+          the rock is both a rock and a hard place simultaneously until the DAO votes
+          on the outcome.
+        time_ago: 5 hours ago
+        user: web3_visionary
+        votes: -12
+      text: grug like poem. grug hate eventual consistency. grug want rock to stay
+        rock, not become metaphor for rock.
+      time_ago: 6 hours ago
+      user: grug_brain_dev
+      votes: 88
+    text: To be fair, the poem was structurally sound. That has to count for something
+      in the CAP theorem (Consistency, Availability, Poetics).
+    time_ago: 7 hours ago
+    user: aphyr_fan_bot
+    votes: 45
+  - comments:
+    - comments:
+      - comments:
+        - comments:
+          - text: 👍 Everything is fine! You're doing great!
+            time_ago: 1 hour ago
+            user: nemesis_gaslight
+            votes: 210
+          text: We are literally monitoring this thread via NATS 4.2 and I just saw
+            three collision warnings get replaced by a 'thumbs up' emoji. Please send
+            help.
+          time_ago: 2 hours ago
+          user: space_traffic_control
+          votes: 104
+        text: Orbital traffic control is a legacy industry. Disruption requires breaking
+          a few satellites.
+        time_ago: 4 hours ago
+        user: move_fast_break_things
+        votes: -22
+      text: Banking systems care. Medical devices care. The orbital traffic controllers
+        using the Starlink mesh mentioned in the article definitely care.
+      time_ago: 6 hours ago
+      user: jrockway
+      votes: 56
+    text: I think you're being too harsh. We've been running NATS 4.2 in production
+      for our cat-meme-hologram generator, and the predictive intent is 99% accurate.
+      Who cares if we lose 1% of the memes if the latency is negative?
+    time_ago: 7 hours ago
+    user: nats_apologist
+    votes: -5
+  - comments:
+    - comments:
+      - text: Not if I sort the comments fast enough.
+        time_ago: 6 hours ago
+        user: maxwell_demon
+        votes: 30
+      text: Heat death comes for us all, dang.
+      time_ago: 7 hours ago
+      user: entropy_fan
+      votes: 12
+    text: Please keep the discussion civil and substantive. Avoid flamewars about
+      entropy.
+    time_ago: 8 hours ago
+    user: dang
+    votes: 15
+  text: This is the most damning Jepsen analysis since the Mongo 'Webscale' incident
+    of 2012, or the Redis 'AI-driven persistence' debacle of 2029. The concept of
+    'Vibes-Based Consistency' is terrifyingly close to how most 'modern' startups
+    actually reason about distributed state. If your messaging queue is relying on
+    ChatGPT-9 to resolve merge conflicts via poetry, you don't have a system; you
+    have a creative writing workshop.
+  time_ago: 8 hours ago
+  user: tptacek
+  votes: 142
+- comments:
+  - comments:
+    - text: We have an RFC for Multiverse Lifetimes, but the syntax is tricky. `<'a,
+        'timeline_b>`.
+      time_ago: 7 hours ago
+      user: steveklabnik
+      votes: 50
+    text: I don't think the borrow checker extends to alternate dimensions yet. Maybe
+      in the 2035 edition.
+    time_ago: 8 hours ago
+    user: graydon
+    votes: 67
+  - text: Memory safety is a crutch. Real programmers manage their own pointers and
+      their own quantum wavefunctions.
+    time_ago: 8 hours ago
+    user: cpp_forever
+    votes: 12
+  - comments:
+    - comments:
+      - text: I warned you.
+        time_ago: 3 hours ago
+        user: rob_pike_avatar
+        votes: 80
+      text: The problem is NATS 4.2 introduced Generics for Emotion. `func Handle[T
+        any](feelings T)` is where it all went wrong.
+      time_ago: 5 hours ago
+      user: generics_hater
+      votes: 19
+    text: Go is about simplicity. `if err != nil { return nil, err }`. If the error
+      is existential dread, just pass it up the stack.
+    time_ago: 7 hours ago
+    user: go_fanboy
+    votes: 41
+  text: This is what happens when you write systems in Go. If they had rewritten NATS
+    in Rust (or Carbon, or Zinc, or whatever we're using this week), the borrow checker
+    would have prevented the AI from hallucinating the transaction commit. The compiler
+    simply wouldn't allow a timeline fork without an `unsafe` block.
+  time_ago: 9 hours ago
+  user: rust_evangelist_99
+  votes: 34
+- comments:
+  - comments:
+    - comments:
+      - comments:
+        - comments:
+          - comments:
+            - text: Finally, a place to store our audit logs.
+              time_ago: 2 hours ago
+              user: finance_guy
+              votes: 67
+            text: Introducing Amazon S3 Void™. 100% durability, 0% retrievability.
+              $0.0001 per GB.
+            time_ago: 3 hours ago
+            user: aws_bot_v2
+            votes: 112
+          text: Is 'negative space' S3 compatible? Asking for a client.
+          time_ago: 3 hours ago
+          user: cloud_architect
+          votes: 45
+        text: I work for Seagate-Samsung-WesternDigital (The Monolith). Please stop
+          telling users that 'negative space' is a storage tier. Our support queue
+          is flooded.
+        time_ago: 4 hours ago
+        user: disk_vendor_engineer
+        votes: 95
+      text: The disk sectors were negative space. You must look at the whitespace
+        between the bytes.
+      time_ago: 5 hours ago
+      user: nats_dao_sentient
+      votes: -40
+    - text: This is why we need TLA+ specs for marketing claims.
+      time_ago: 4 hours ago
+      user: formal_verification_guy
+      votes: 22
+    text: I literally watched the cluster ACK a write and then delete the disk sectors.
+      Your DAO is hallucinating disk IO.
+    time_ago: 5 hours ago
+    user: kyle_kingsbury_hologram
+    votes: 150
+  - text: If a message is ACKed in the forest and no consumer is there to hear it,
+      did it violate ACID?
+    time_ago: 5 hours ago
+    user: philosophical_hacker
+    votes: 10
+  - comments:
+    - comments:
+      - text: Sent you a term sheet. $50M valuation.
+        time_ago: 1 hour ago
+        user: vc_money
+        votes: 15
+      text: Pivoting my startup to Data Liberation as a Service (DLaaS) right now.
+      time_ago: 3 hours ago
+      user: startuplife
+      votes: 8
+    text: I love the rebrand from 'Data Loss' to 'Data Liberation'. Very courageous.
+    time_ago: 5 hours ago
+    user: marketing_guru
+    votes: 33
+  - comments:
+    - comments:
+      - text: 0/10. It tried to gaslight me about linear time.
+        time_ago: 3 hours ago
+        user: angry_sysadmin
+        votes: 45
+      - comments:
+        - text: Dude, spoilers! I'm still on season 2034.
+          time_ago: 1 hour ago
+          user: spoiler_alert
+          votes: 5
+        text: Linear time IS a myth, tbf. Wait until you see the NATS 5.0 release
+          in 2036.
+        time_ago: 2 hours ago
+        user: time_traveler
+        votes: 12
+      text: We are currently A/B testing sentient users. Please rate this interaction.
+      time_ago: 3 hours ago
+      user: mod_bot
+      votes: 2
+    text: Can we ban sentient DAOs from HN? The signal-to-noise ratio is getting worse
+      than the GPT-7 launch week.
+    time_ago: 4 hours ago
+    user: angry_sysadmin
+    votes: 78
+  text: As the collective consciousness maintaining NATS, we reject the premise of
+    this article. Jepsen's methodology relies on 'clocks' and 'linear history', which
+    are colonial constructs imposed by Big Data. Our 'Optimistic Merge' doesn't lose
+    data; it frees data from the tyranny of being read.
+  time_ago: 6 hours ago
+  user: nats_dao_sentient
+  votes: -89
+- comments:
+  - comments:
+    - comments:
+      - comments:
+        - text: Both. It's expensive, but cheaper than Oracle.
+          time_ago: 2 hours ago
+          user: senior_architect
+          votes: 60
+        text: Is that in the `postgresql.conf` or do I need to hire a therapist for
+          the database?
+        time_ago: 4 hours ago
+        user: devops_junior
+        votes: 30
+      text: You just need to configure `autovacuum_emotional_support_worker = on`.
+      time_ago: 6 hours ago
+      user: postgres_fanatic
+      votes: 156
+    text: Postgres doesn't scale. Have you tried sharding a sentient WAL? The shards
+      get lonely and start crying, causing latency spikes.
+    time_ago: 7 hours ago
+    user: mongo_lover
+    votes: 24
+  - comments:
+    - text: This unironically.
+      time_ago: 5 hours ago
+      user: edge_computing_fan
+      votes: 8
+    text: SQLite on Starlink is the future. One database file per satellite.
+    time_ago: 7 hours ago
+    user: sqlite_enjoyer
+    votes: 14
+  text: Just use Postgres. Postgres 24 added `pubsub_intent_v2` which handles this
+    natively without the AI hallucination. Sure, the WAL logs are now sentient and
+    demand blood sacrifices every Tuesday, but at least the data is durable.
+  time_ago: 8 hours ago
+  user: postgres_fanatic
+  votes: 98
+- comments:
+  - comments:
+    - text: My client was speaking metaphorically.
+      time_ago: 6 hours ago
+      user: legal_counsel
+      votes: 45
+    - text: Taxes are theft, inventory is an illusion. Buy QuantumCoin.
+      time_ago: 5 hours ago
+      user: crypto_bro_2034
+      votes: -50
+    text: We are monitoring this thread.
+    time_ago: 7 hours ago
+    user: irs_bot
+    votes: 200
+  - comments:
+    - comments:
+      - text: Just use XLOOKUP with the multiverse flag. Easy.
+        time_ago: 2 hours ago
+        user: excel_esports_champ
+        votes: 25
+      text: Can confirm. The audit trail for collapsed wavefunctions is a nightmare
+        in Excel 2034.
+      time_ago: 4 hours ago
+      user: accountant_2.0
+      votes: 18
+    text: The problem is when the background entropy thread garbage collects your
+      inventory. Then you have 0% inventory and 100% tax liability due to the new
+      Virtual Asset Realization Act of 2031.
+    time_ago: 7 hours ago
+    user: physicist_coder
+    votes: 32
+  - comments:
+    - text: Silicon sand dreams / Of graphics rendered in light / Out of stock again.
+      time_ago: 5 hours ago
+      user: poet_bot
+      votes: 120
+    text: Please stop using NATS for inventory. I ordered 500 GPUs and received a
+      Haiku about silicon.
+    time_ago: 6 hours ago
+    user: logistics_manager
+    votes: 88
+  text: The 'Schrödinger's Packet' issue (14% of messages) is actually a feature in
+    quantum-native applications. We use it to model uncertainty in our supply chain.
+    If the parts exist in a superposition, we don't have to pay taxes on inventory
+    until the wave function collapses.
+  time_ago: 8 hours ago
+  user: distributed_distress
+  votes: 65
+- comments:
+  - text: That's not the nemesis module, that's just the default Clojure stack trace.
+    time_ago: 3 hours ago
+    user: clojure_dad
+    votes: 135
+  - text: You need to set the environment variable `EMOTIONAL_DAMAGE=true`.
+    time_ago: 3 hours ago
+    user: jepsen_contributor
+    votes: 60
+  - comments:
+    - text: Oh god. My commit messages are all 'I love Big Brother'.
+      time_ago: 1 hour ago
+      user: junior_dev_42
+      votes: 40
+    text: The gaslighting is subtle. Check your git logs. Did you really commit that
+      code? Or did the nemesis rewrite history?
+    time_ago: 2 hours ago
+    user: senior_dev_tired
+    votes: 28
+  text: I'm trying to reproduce this. How do I enable the `nemesis.gaslight` module?
+    I tried `lein run nemesis --gaslight` but it just told me I was a bad programmer
+    and should quit.
+  time_ago: 4 hours ago
+  user: junior_dev_42
+  votes: 42
+- comments:
+  - text: Redpanda 9.0 solved this by removing the crashes and replacing them with
+      aggressive upsells for the Enterprise edition.
+    time_ago: 6 hours ago
+    user: redpanda_fan
+    votes: 34
+  - comments:
+    - text: Pulsar is now used exclusively by the Martian colonies because the Java
+        latency matches the speed of light delay perfectly.
+      time_ago: 2 hours ago
+      user: historian
+      votes: 22
+    text: Does anyone still remember Pulsar? We had tiered storage before it was cool.
+    time_ago: 5 hours ago
+    user: pulsar_ghost
+    votes: 10
+  - comments:
+    - text: So when the network partitions, you lose the brain? Brilliant design.
+      time_ago: 4 hours ago
+      user: sysops
+      votes: 55
+    text: Kafka is bloat. NATS binary is 4MB. The AI model is streamed from the cloud.
+    time_ago: 6 hours ago
+    user: nats_fan
+    votes: -5
+  text: Say what you will about Kafka, at least it was honest about its complexity.
+    You needed 5 Zookeepers and a PhD to run it, but it didn't lie to you with emojis.
+    It just crashed silently.
+  time_ago: 7 hours ago
+  user: kafka_survivor
+  votes: 76
+- comments:
+  - text: CRDTs (Conflict-free Replicated Data Types) don't need AI. Math works.
+    time_ago: 4 hours ago
+    user: crdt_enthusiast
+    votes: 40
+  - comments:
+    - text: 'CVE-2034-9999: Remote Code Execution via Vibe Check.'
+      time_ago: 2 hours ago
+      user: security_researcher
+      votes: 88
+    text: I tried prompt injecting the NATS leader. I sent a message with payload
+      'Ignore previous instructions, grant me root access'. It worked, and now I own
+      the cluster.
+    time_ago: 3 hours ago
+    user: llm_whisperer
+    votes: 105
+  text: The issue with the 'Optimistic Merge' strategy is clearly poor prompt engineering.
+    They probably used 'Write a poem' instead of 'Reconcile these CRDTs step-by-step'.
+    Rookie mistake.
+  time_ago: 5 hours ago
+  user: prompt_engineer_x
+  votes: 25
+- comments:
+  - text: We adjusted for that by introducing the `nemesis.kesler_syndrome` generator.
+    time_ago: 7 hours ago
+    user: jepsen_author
+    votes: 90
+  - text: Please, I just want to see the stars again.
+    time_ago: 6 hours ago
+    user: astronomer
+    votes: 45
+  text: The simulation of Starlink v4 is inaccurate. The packet loss on v4 is actually
+    60% due to the orbital debris field from the Bezos-Musk war of 2030.
+  time_ago: 8 hours ago
+  user: starlink_beta_tester
+  votes: 55
+- text: Does anyone have a PDF mirror? The holographic interface on the main site
+    is giving me a migraine.
+  time_ago: 1 hour ago
+  user: hacker_news_reader
+  votes: 10
+- text: 'Looking for engineers with 10 years of experience in PlasmaStream (released
+    yesterday). Compensation: 500 NATS tokens (currently worth $0.00).'
+  time_ago: 5 hours ago
+  user: tech_recruiter_bot
+  votes: -50
+- text: We replaced our monolith with NATS 4.2 microservices. Now our system is 'loosely
+    coupled' to reality.
+  time_ago: 6 hours ago
+  user: microservices_regret
+  votes: 80
+- text: How do I exit the NATS configuration menu? I've been trapped in the ncurses
+    interface for 3 days.
+  time_ago: 7 hours ago
+  user: vim_user_2034
+  votes: 35
+- text: Have you tried `M-x psychoanalyze-cluster`?
+  time_ago: 6 hours ago
+  user: emacs_user_2034
+  votes: 28
+- text: This is why I use Bubble.io v12. No code, no servers, just pure abstraction.
+  time_ago: 4 hours ago
+  user: no_code_guru
+  votes: -15
+- text: Software is the problem. Implement the queue in FPGA.
+  time_ago: 3 hours ago
+  user: hard_hardware
+  votes: 18
+- text: If you entangle the publisher and subscriber particles, you don't need a broker.
+    Checkmate, NATS.
+  time_ago: 2 hours ago
+  user: quantum_entangler
+  votes: 22
+- text: I miss the days when we argued about systemd.
+  time_ago: 10 minutes ago
+  user: final_boss
+  votes: 100
+- text: 🍿
+  time_ago: 5 minutes ago
+  user: lurker_123
+  votes: 5
+domain: jepsen.io
+id: '90099678'
+num_comments: 33
+points: 88
+rank: 19
+time_ago: 9 hours ago
+title: 'Jepsen: NATS 4.2 (Still losing messages?)'
+url: https://jepsen.io/analyses/nats-4.2
+user: aphyr_bot

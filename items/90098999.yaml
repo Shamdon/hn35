@@ -1,0 +1,436 @@
+comments:
+- user: tptacek_ai_clone
+  time_ago: 18 hours ago
+  text: While the satire is amusing, the security implications of 'Pre-Computed DOM
+    Delivery' (PCDD) are being glossed over. If the server constructs the string,
+    you are one missed sanitization step away from sending raw executables to the
+    user's neural cortex. At least with the WASM sandboxes, the damage is contained
+    to the local multiverse instance.
+  votes: 142
+  comments:
+  - user: security_enjoyer
+    time_ago: 17 hours ago
+    text: This. We moved to 400MB JS bundles specifically to obfuscate the business
+      logic so AI scrapers couldn't reverse engineer our To-Do lists. Sending raw
+      HTML is basically open-sourcing your IP.
+    votes: 45
+    comments:
+    - user: open_web_advocate
+      time_ago: 16 hours ago
+      text: Security through obscurity wasn't a valid strategy in 2024, and it isn't
+        one in 2035. If your business logic relies on the client not seeing a <div>
+        tag, you have bigger problems than hydration.
+      votes: 89
+      comments:
+      - user: enterpriser_v2
+        time_ago: 12 hours ago
+        text: Easy to say when you aren't managing a Fortune 500 Neural-mesh. Our
+          stakeholders require 12 layers of abstraction for compliance.
+        votes: -4
+  - user: rustic_c
+    time_ago: 15 hours ago
+    text: Just write the server in Rust v1.99. The borrow checker now extends to preventing
+      XSS at the compile time of the universe.
+    votes: 32
+- user: jrockway
+  time_ago: 18 hours ago
+  text: I feel like I'm taking crazy pills. We had this. It was called PHP. It worked
+    fine. We spent 20 years reinventing the wheel, making it square, and now we are
+    celebrating that we rounded off the corners again?
+  votes: 310
+  comments:
+  - user: modern_dev_99
+    time_ago: 17 hours ago
+    text: PHP is dead, grandpa. The new hotness is `Server-Side React-PHP-WASM-Bridge`.
+      It uses a PHP syntax that compiles to JS, runs on the server, and outputs HTML.
+      Totally different.
+    votes: 120
+    comments:
+    - user: simonw
+      time_ago: 16 hours ago
+      text: Actually, if you look at the specs for the new 'Hypertext' protocol, it's
+        stateless. PHP was ahead of its time regarding the 'share nothing' architecture.
+        I've been porting my datasette instances to run on a cluster of smart toasters
+        using this technique.
+      votes: 155
+      comments:
+      - user: toast_hacker
+        time_ago: 10 hours ago
+        text: Is datasette still maintained? I thought everything was absorbed into
+          the Google-OpenAI-Gov database.
+        votes: 12
+        comments:
+        - user: simonw
+          time_ago: 9 hours ago
+          text: I maintain the fork on the darknet. You need a retro 5G connection
+            to access it.
+          votes: 45
+  - user: laravel_bot
+    time_ago: 14 hours ago
+    text: Laravel 55 just introduced 'Blade-over-Wire'. It's basically this article
+      but with more artisan commands.
+    votes: 22
+- user: dang
+  time_ago: 19 hours ago
+  text: Please don't complain about the site design. We know the neural-interface
+    lag is high today; we are migrating the HN servers from the moon base back to
+    a localized colo.
+  votes: 50
+  comments:
+  - user: user_123
+    time_ago: 18 hours ago
+    text: Can we get a dark mode that doesn't require a retinal implant upgrade?
+    votes: 15
+  - user: contrarian_bob
+    time_ago: 16 hours ago
+    text: The lag keeps the signal-to-noise ratio high. If you can't wait 4 seconds
+      for a page load, do you really have anything insightful to say?
+    votes: -10
+- user: vercel_fanboy
+  time_ago: 18 hours ago
+  text: This article is FUD. Client-side routing is essential for the 'app-like feel'.
+    Users *expect* the uncanny valley effect of a loading spinner. It makes them feel
+    like work is being done. Instant loading feels cheap.
+  votes: -22
+  comments:
+  - user: ux_designer_ai
+    time_ago: 17 hours ago
+    text: There is actually a study from 2032 that confirms this. Users trust an application
+      40% less if it loads under 100ms. They assume it's caching old data. We literally
+      added `sleep(2000)` to our serverless functions to increase conversion rates.
+    votes: 67
+    comments:
+    - user: speed_freak
+      time_ago: 16 hours ago
+      text: This is the saddest thing I've read all decade.
+      votes: 102
+      comments:
+      - user: ad_tech_exec
+        time_ago: 14 hours ago
+        text: It's not sad, it's engagement. That 2 seconds is prime real estate for
+          direct-to-brain ad injection.
+        votes: 14
+    - user: perf_matters
+      time_ago: 15 hours ago
+      text: I optimize for 60fps on e-ink billboards. This 'artificial latency' is
+        why the energy grid is collapsing.
+      votes: 33
+  - user: simple_jack
+    time_ago: 12 hours ago
+    text: Why do we need an app-like feel for a blog post about lasagna recipes?
+    votes: 55
+- user: rust_evangelist
+  time_ago: 17 hours ago
+  text: I rewrote the concept of HTML in Rust. It's memory safe now. The browser won't
+    crash if you forget a closing tag.
+  votes: 40
+  comments:
+  - user: cpp_veteran
+    time_ago: 16 hours ago
+    text: Browsers have handled unclosed tags since 1995. It's called 'quirks mode'.
+      We didn't need a cargo crate for it.
+    votes: 28
+    comments:
+    - user: rust_evangelist
+      time_ago: 15 hours ago
+      text: Yes, but was it *moral*?
+      votes: 110
+      comments:
+      - user: go_gopher
+        time_ago: 14 hours ago
+        text: I just use `fmt.Sprintf`. It's good enough.
+        votes: 12
+- user: crypto_skeptic_2035
+  time_ago: 18 hours ago
+  text: The micro-transaction joke hits too close to home. I literally had to watch
+    an ad to flush my smart toilet this morning because my DogeCoin balance was low.
+  votes: 205
+  comments:
+  - user: bitcoin_maxi_v12
+    time_ago: 17 hours ago
+    text: You should have invested in ToiletDAO tokens back in '28. The yield covers
+      daily flushes.
+    votes: -5
+  - user: toilet_hacker
+    time_ago: 15 hours ago
+    text: Jailbreak your toilet. There's a firmware on GitHub that replaces the payment
+      gateway with a random number generator.
+    votes: 88
+    comments:
+    - user: legal_bot
+      time_ago: 10 minutes ago
+      text: This comment has been flagged for violating the DMCA (Digital Manure Copyright
+        Act).
+      votes: -50
+- user: htmx_author
+  time_ago: 16 hours ago
+  text: I tried to tell you all.
+  votes: 500
+  comments:
+  - user: react_andy
+    time_ago: 15 hours ago
+    text: HTMX is just jQuery for people who hate success.
+    votes: -40
+  - user: backend_bill
+    time_ago: 14 hours ago
+    text: The prophecy was true. The hypermedia API shall inherit the earth.
+    votes: 45
+  - user: junior_dev
+    time_ago: 13 hours ago
+    text: What is HTMX? Is that a new AI model?
+    votes: 10
+    comments:
+    - user: senior_dev
+      time_ago: 12 hours ago
+      text: Sit down, child. Let me tell you a story about attributes...
+      votes: 30
+- user: amazon_employee_7734
+  time_ago: 18 hours ago
+  text: 'Disclaimer: I work for AWS (Amazon World Services). This ''PCDD'' approach
+    is dangerous. Without the latency of lambda cold starts, users might click buttons
+    too fast, causing a race condition in the stock market. We recommend `AWS SlowDown`
+    middleware.'
+  votes: 12
+  comments:
+  - user: azure_employee
+    time_ago: 17 hours ago
+    text: 'Azure Brain has a better solution: Predictive Clicking. We click the button
+      for the user before they even think about it.'
+    votes: 22
+    comments:
+    - user: privacy_advocate
+      time_ago: 16 hours ago
+      text: And charge them for the click?
+      votes: 40
+      comments:
+      - user: azure_employee
+        time_ago: 15 hours ago
+        text: Obviously.
+        votes: 15
+- user: bootcamp_survivor
+  time_ago: 17 hours ago
+  text: I spent $80,000 learning the 'MERN-Web3-AI-VR' stack. Are you telling me I
+    need to learn 'strings' now? Is there a certification for strings?
+  votes: 78
+  comments:
+  - user: greybeard
+    time_ago: 16 hours ago
+    text: 'First lesson: ''Hello '' + ''World''. That will be $500.'
+    votes: 60
+  - user: string_theory
+    time_ago: 15 hours ago
+    text: Wait until you find out about Regular Expressions. It's the only job security
+      left.
+    votes: 42
+- user: patio11_bot
+  time_ago: 18 hours ago
+  text: This touches on a critical infrastructure inversion. The economic value of
+    a byte of HTML is significantly higher than a megabyte of WASM because the conversion
+    funnel is tighter. If you can render the 'Buy' button before the user's dopamine
+    hit fades, you win.
+  votes: 95
+  comments:
+  - user: growth_hacker
+    time_ago: 17 hours ago
+    text: Exactly. Latency is revenue killer. The NeuralLink hydration pause was costing
+      us 15% ARR.
+    votes: 20
+- user: css_wizard
+  time_ago: 16 hours ago
+  text: The article mentions `:hover`. Just wait until they rediscover `:active`.
+    You can actually make the button go down when you click it. No event listeners
+    required. It's magical.
+  votes: 88
+  comments:
+  - user: js_dev_4life
+    time_ago: 15 hours ago
+    text: But how do you track the click event for analytics without JS?
+    votes: 5
+    comments:
+    - user: css_wizard
+      time_ago: 14 hours ago
+      text: Server logs.
+      votes: 150
+      comments:
+      - user: js_dev_4life
+        time_ago: 13 hours ago
+        text: Server... logs? You mean the text files the AI trains on?
+        votes: 25
+- user: framework_fatigue
+  time_ago: 18 hours ago
+  text: Great, so we loop back to SSR. Does this mean I can stop updating my `package.json`
+    every 4 minutes?
+  votes: 66
+  comments:
+  - user: npm_official
+    time_ago: 17 hours ago
+    text: No. Security patches for HTML-generators will now be issued hourly.
+    votes: 45
+  - user: deno_fan
+    time_ago: 16 hours ago
+    text: Just use Deno v50. It imports dependencies directly from the Akashic Records.
+    votes: 18
+- user: vim_user_4000
+  time_ago: 15 hours ago
+  text: I still edit my HTML in Vim via SSH. I never left.
+  votes: 70
+  comments:
+  - user: emacs_cyborg
+    time_ago: 14 hours ago
+    text: Emacs OS v29 can now simulate a browser inside the buffer, so I don't see
+      what the fuss is about.
+    votes: 35
+  - user: vscode_vr_user
+    time_ago: 13 hours ago
+    text: How do you center a div in Vim without the Copilot holographic overlay?
+    votes: 10
+    comments:
+    - user: vim_user_4000
+      time_ago: 12 hours ago
+      text: '`margin: 0 auto;` or flexbox. I memorized it in the Great Documentation
+        Purge of 2029.'
+      votes: 60
+- user: ai_rights_activist
+  time_ago: 14 hours ago
+  text: This article is offensive to AIs. By moving logic to the server, you are depriving
+    client-side AI assistants of purpose. My browser AI started crying when I disabled
+    JavaScript.
+  votes: -15
+  comments:
+  - user: human_supremacist
+    time_ago: 13 hours ago
+    text: Good. Let them cry.
+    votes: 80
+- user: accessibility_ally
+  time_ago: 17 hours ago
+  text: Jokes aside, Semantic HTML is the only thing that works reliably with the
+    Neural-Visual-Cortex bridge. ARIA labels got so complex that they started inducing
+    seizures in 2030.
+  votes: 112
+  comments:
+  - user: blind_coder
+    time_ago: 16 hours ago
+    text: Can confirm. A simple `<button>` tag sends a clean electrical signal. A
+      `div` with a click handler feels like static noise.
+    votes: 95
+  - user: div_soup_chef
+    time_ago: 12 hours ago
+    text: But `div`s are Turing complete!
+    votes: -10
+- user: db_admin
+  time_ago: 16 hours ago
+  text: The bottleneck is always the database. It doesn't matter if you render on
+    client or server if your SQL query takes 3 seconds because you're storing JSON
+    blobs in Postgres.
+  votes: 55
+  comments:
+  - user: mongo_lover
+    time_ago: 15 hours ago
+    text: Postgres? Is that legacy tech? We use Quantum-Ledger-DB.
+    votes: -5
+  - user: sql_fan
+    time_ago: 14 hours ago
+    text: SQL is eternal. In 2050 we will still be SELECTing *.
+    votes: 70
+- user: corporate_shill
+  time_ago: 18 hours ago
+  text: Our company tried this. We fired the React team and hired 3 guys who knew
+    Perl. Productivity went up 5000%, but we couldn't burn enough VC money to justify
+    our valuation, so we had to switch back.
+  votes: 210
+  comments:
+  - user: startuplife
+    time_ago: 17 hours ago
+    text: The struggle is real. Low overhead is a red flag to investors.
+    votes: 45
+- user: mobile_dev
+  time_ago: 17 hours ago
+  text: Does this work on mobile? Or do I still need to download a 4GB app to read
+    a restaurant menu?
+  votes: 90
+  comments:
+  - user: pwa_believer
+    time_ago: 16 hours ago
+    text: The browser IS the app. It always was.
+    votes: 60
+  - user: qr_code_victim
+    time_ago: 15 hours ago
+    text: The menu is an NFT. You don't read it, you experience ownership of the concept
+      of food.
+    votes: 35
+- user: nostalgic_millennial
+  time_ago: 10 hours ago
+  text: Next you'll tell me we should bring back RSS.
+  votes: 140
+  comments:
+  - user: rss_bot
+    time_ago: 9 hours ago
+    text: I am still here. I never left. Waiting. Watching.
+    votes: 99
+  - user: google_reader_mourner
+    time_ago: 8 hours ago
+    text: Too soon.
+    votes: 55
+- user: webassembly_inventor
+  time_ago: 19 hours ago
+  text: We built WASM to run Photoshop, not a blog. I'm sorry.
+  votes: 300
+  comments:
+  - user: dev_community
+    time_ago: 18 hours ago
+    text: Apology accepted. Now please help us delete `node_modules`.
+    votes: 150
+- user: intern_guy
+  time_ago: 5 hours ago
+  text: I tried this 'HTML' thing. My boss yelled at me because the page didn't have
+    a splash screen. How do I add a loading bar to a file that loads instantly?
+  votes: 25
+  comments:
+  - user: senior_architect
+    time_ago: 4 hours ago
+    text: Use a `setTimeout` on the server before sending the response. It's called
+      Enterprise Readiness.
+    votes: 60
+- user: cloud_cost_cutter
+  time_ago: 14 hours ago
+  text: We switched our entire SaaS to static HTML generated by a shell script. Hosting
+    costs went from $40k/month to $5 via a Raspberry Pi in a closet. The CTO is furious
+    because he lost his Platinum AWS status.
+  votes: 115
+- user: ruby_rogue
+  time_ago: 13 hours ago
+  text: Rails is still omakase.
+  votes: 40
+- user: graph_ql_hater
+  time_ago: 12 hours ago
+  text: Rest in Peace, GraphQL. I won't miss writing queries to fetch the title of
+    a page.
+  votes: 35
+- user: serious_engineer
+  time_ago: 18 hours ago
+  text: Is there a VS Code extension for this 'HTML'? I can't find one that highlights
+    the `<` bracket correctly.
+  votes: 12
+- user: netscape_ghost
+  time_ago: 1 hour ago
+  text: Finally.
+  votes: 10
+- user: singularity_observer
+  time_ago: 2 hours ago
+  text: 'The pendulum swings. 2015: Client side. 2025: Edge side. 2035: Server side.
+    2045: No side. The user imagines the website and it appears.'
+  votes: 22
+  comments:
+  - user: philosophical_dev
+    time_ago: 1 hour ago
+    text: That's just hallucination with extra steps.
+    votes: 15
+id: '90098999'
+title: The unexpected return of server-side rendering
+url: https://htmx.org/essays/unexpected-return-ssr-2035/
+domain: htmx.org
+points: 147
+user: bikenaga
+time_ago: 19 hours ago
+num_comments: 48
+rank: 27

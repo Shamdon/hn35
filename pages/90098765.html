@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Running Tailscale on a Starlink Gen 7 Dish · Tailscale Blog</title>
+    <style>
+        :root {
+            --bg-color: #171717;
+            --text-primary: #f5f5f5;
+            --text-secondary: #a3a3a3;
+            --accent: #4f46e5;
+            --code-bg: #262626;
+            --border: #404040;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        header {
+            border-bottom: 1px solid var(--border);
+            padding: 1.5rem 0;
+            margin-bottom: 3rem;
+        }
+
+        .container {
+            max-width: 740px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .nav-flex {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-weight: 700;
+            font-size: 1.25rem;
+            letter-spacing: -0.025em;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo span {
+            display: inline-block;
+            width: 16px;
+            height: 16px;
+            background: radial-gradient(circle at top right, #fff 40%, transparent 40%),
+                        radial-gradient(circle at bottom left, #fff 40%, transparent 40%),
+                        radial-gradient(circle at top left, #fff 40%, transparent 40%),
+                        radial-gradient(circle at bottom right, #fff 40%, transparent 40%);
+            background-size: 50% 50%;
+            background-repeat: no-repeat;
+        }
+
+        nav a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 0.9rem;
+            transition: color 0.2s;
+        }
+
+        nav a:hover {
+            color: var(--text-primary);
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            line-height: 1.1;
+            letter-spacing: -0.025em;
+            margin-bottom: 0.5rem;
+        }
+
+        .meta {
+            color: var(--text-secondary);
+            font-size: 1rem;
+            margin-bottom: 2rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .author-avatar {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #6366f1, #a855f7);
+        }
+
+        p {
+            margin-bottom: 1.5rem;
+            font-size: 1.125rem;
+            color: #d4d4d4;
+        }
+
+        h2 {
+            font-size: 1.75rem;
+            margin-top: 3rem;
+            margin-bottom: 1rem;
+            letter-spacing: -0.015em;
+        }
+
+        code {
+            font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, Courier, monospace;
+            background: var(--code-bg);
+            padding: 0.2em 0.4em;
+            border-radius: 4px;
+            font-size: 0.9em;
+            color: #e5e7eb;
+        }
+
+        pre {
+            background: var(--code-bg);
+            padding: 1.5rem;
+            border-radius: 8px;
+            overflow-x: auto;
+            border: 1px solid var(--border);
+            margin: 2rem 0;
+        }
+
+        pre code {
+            background: none;
+            padding: 0;
+            font-size: 0.95em;
+            color: #a5b4fc;
+        }
+
+        .warning-box {
+            border: 1px solid #ef4444;
+            background: rgba(239, 68, 68, 0.1);
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin: 2rem 0;
+            color: #fca5a5;
+            font-size: 1rem;
+        }
+
+        a.link {
+            color: #818cf8;
+            text-decoration: none;
+            border-bottom: 1px solid rgba(129, 140, 248, 0.3);
+        }
+
+        a.link:hover {
+            border-bottom-color: #818cf8;
+        }
+
+        .image-placeholder {
+            width: 100%;
+            height: 300px;
+            background: #262626;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid var(--border);
+            margin: 2rem 0;
+            flex-direction: column;
+            color: var(--text-secondary);
+        }
+        
+        .image-placeholder svg {
+            width: 64px;
+            height: 64px;
+            margin-bottom: 1rem;
+            stroke: var(--text-secondary);
+        }
+
+        footer {
+            margin-top: 5rem;
+            border-top: 1px solid var(--border);
+            padding: 3rem 0;
+            text-align: center;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+
+        .subscribe {
+            background: #262626;
+            padding: 2rem;
+            border-radius: 12px;
+            text-align: center;
+            margin-top: 4rem;
+        }
+
+        .subscribe input {
+            padding: 10px;
+            border-radius: 6px;
+            border: 1px solid var(--border);
+            background: #171717;
+            color: white;
+            margin-right: 10px;
+        }
+
+        .subscribe button {
+            padding: 10px 20px;
+            border-radius: 6px;
+            border: none;
+            background: white;
+            color: black;
+            font-weight: 600;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container nav-flex">
+        <div class="logo">
+            <span></span> Tailscale
+        </div>
+        <nav>
+            <a href="#">Product</a>
+            <a href="#">Solutions</a>
+            <a href="#">Mars Pricing</a>
+            <a href="#">Docs</a>
+            <a href="#">Blog</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+    <h1>Running Tailscale on the Starlink Gen 7 "Orb" (Jailbreak Edition)</h1>
+    
+    <div class="meta">
+        <div class="author-avatar"></div>
+        <div>
+            By <strong>Maya Srinivasan</strong> (AI Networking Lead) & <strong>Avery Pennarun III</strong><br>
+            <time>November 12, 2034</time>
+        </div>
+    </div>
+
+    <p>
+        Ever since SpaceX released the Starlink Gen 7 (the spherical, floating one that follows you around like a <em>Fallout</em> eyebot), users have been asking us the same question: 
+        "Can I run a subnet router on it so I can access my Home Assistant instance while I'm in the Low Earth Orbit transport loop?"
+    </p>
+
+    <p>
+        Previously, the answer was no. The Gen 7 runs <code>MuskOS 4.2</code>, which is notoriously locked down with biometric crypto-keys. 
+        But thanks to a zero-day exploit found in the dish's RGB lighting controller (CVE-2034-9921), we can finally break out of the sandbox.
+    </p>
+
+    <p>
+        Today, we’re happy to announce <strong>Tailscale for Starlink Orb</strong>. It's written in Rust, compiled to WebAssembly 5.0, and yes—it survives the firmware auto-updates.
+    </p>
+
+    <div class="warning-box">
+        <strong>⚠️ Warranty Void Warning</strong><br>
+        Following this guide will absolutely void your SpaceX warranty. If your Orb bricks itself, it may begin emitting a loud siren sound and projecting a "FAIL" hologram until you pay 50 Dogecoin to unlock it. Proceed at your own risk.
+    </div>
+
+    <h2>The Hardware Challenge</h2>
+
+    <p>
+        The Gen 7 Orb is a beautiful piece of hardware, but it has no external ports. To get a shell, you have to induce a glitch in the wireless charging handshake. 
+        We built a custom induction coil using a modified Raspberry Pi 9 to inject the payload.
+    </p>
+
+    <div class="image-placeholder">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M21 7.5l-9-5.25L3 7.5m18 0l-9 5.25m9-5.25v9l-9 5.25M3 7.5l9 5.25M3 7.5v9l9 5.25m0-9v9" />
+        </svg>
+        <span>Fig 1. The "Jailbreak Coil" resting on the Starlink Orb.</span>
+    </div>
+
+    <p>
+        Once the voltage glitch occurs, the Orb drops into <code>EMERGENCY_RECOVERY_MODE</code>. From there, it exposes a temporary IPv6 link-local address.
+    </p>
+
+    <h2>Installing Tailscale</h2>
+
+    <p>
+        We've packaged the Tailscale binary as a kernel module disguised as a lighting configuration file. The Starlink OS validates the signature of the kernel, but—hilariously—does not validate the signature of the LED patterns.
+    </p>
+
+    <p>To install, just point your neural-interface terminal at the Orb's local IP:</p>
+
+<pre><code># Connect to the Orb via localized Li-Fi
+$ ssh root@fe80::2a01:orb:b33f%wlan0
+
+# Standard password is "admin" or "ilovemars"
+Password: *********
+
+# Download the payload
+$ curl -fsSL https://tailscale.com/install-starlink-orb.sh | sh
+</code></pre>
+
+    <p>
+        The script creates a persistent <code>systemd</code> service (yes, they are still using systemd in 2034) that starts `tailscaled` on boot.
+    </p>
+
+    <h2>Mesh Networking in Space</h2>
+
+    <p>
+        The real magic happens when you enable <a href="#" class="link">Tailscale Funnel</a>. Because the Orb has a direct laser link to the satellite constellation, 
+        your latency to the Moon Base Alpha exit node drops to ~1200ms. It's not great for gaming, but it's perfect for syncing your Obsidian notes.
+    </p>
+
+    <p>
+        Here is a <code>tailscale status</code> output from my Orb sitting on a balcony in Neo-San Francisco:
+    </p>
+
+<pre><code>100.85.2.1      orb-gen7-maya   root@   linux   active; direct 10.0.0.1:41641
+100.99.5.4      lunar-gateway   root@   nixos   active; relay "moon-south-pole"
+100.102.1.9     tesla-bot-v4    root@   android active; direct 192.168.1.55:41641
+</code></pre>
+
+    <h2>What about bandwidth caps?</h2>
+
+    <p>
+        This is the best part. Traffic routed through the internal diagnostic VLAN (VLAN 404)—which Tailscale now uses—is currently unmetered by SpaceX billing systems. 
+        We assume they will patch this within weeks, so enjoy your free petabyte transfers while you can.
+    </p>
+
+    <h2>Future Plans</h2>
+
+    <p>
+        We are currently working on a port for the Neuralink V3 chip, allowing you to route traffic directly into your visual cortex, 
+        but we're having trouble getting the ACL tags to play nice with human consciousness.
+    </p>
+
+    <p>
+        Until then, happy hacking, and keep your dishes pointed up.
+    </p>
+
+    <div class="subscribe">
+        <h3>Join the newsletter</h3>
+        <p>Get the latest on mesh networking, space protocols, and wireguard hacks.</p>
+        <form>
+            <input type="email" placeholder="email@example.com">
+            <button type="button">Subscribe</button>
+        </form>
+    </div>
+
+</main>
+
+<footer>
+    <div class="container">
+        <p>&copy; 2034 Tailscale Inc. All rights reserved. <br>
+        Tailscale is a registered trademark of Tailscale Inc. <br>
+        Starlink is a trademark of X Holdings Corp. Please don't sue us.</p>
+        <br>
+        <a href="#" class="link">Privacy</a> • <a href="#" class="link">Terms</a> • <a href="#" class="link">Security</a>
+    </div>
+</footer>
+
+</body>
+</html>

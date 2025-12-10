@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSLinux: Windows 10 Emulation</title>
+    <style>
+        body {
+            font-family: "Times New Roman", Times, serif;
+            margin: 20px auto;
+            max-width: 960px;
+            line-height: 1.6;
+            background-color: #ffffff;
+            color: #000000;
+        }
+        h1 {
+            font-size: 24px;
+            font-weight: bold;
+            border-bottom: 1px solid #cccccc;
+            padding-bottom: 5px;
+        }
+        h2 {
+            font-size: 18px;
+            margin-top: 20px;
+        }
+        a {
+            color: #0000cc;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        #term_container {
+            width: 100%;
+            height: 600px;
+            background-color: #000;
+            border: 2px solid #444;
+            position: relative;
+            margin-top: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        #terminal {
+            width: 100%;
+            height: 100%;
+            color: #cccccc;
+            font-family: "Courier New", Courier, monospace;
+            font-size: 14px;
+            padding: 10px;
+            box-sizing: border-box;
+            overflow: hidden;
+            white-space: pre;
+        }
+        .cursor {
+            display: inline-block;
+            width: 8px;
+            height: 15px;
+            background-color: #ccc;
+            animation: blink 1s step-end infinite;
+        }
+        @keyframes blink {
+            50% { opacity: 0; }
+        }
+        .controls {
+            margin-top: 10px;
+            padding: 10px;
+            background: #f0f0f0;
+            border: 1px solid #ccc;
+        }
+        button {
+            font-size: 14px;
+            padding: 5px 15px;
+            cursor: pointer;
+        }
+        .note {
+            font-size: 0.9em;
+            color: #555;
+            margin-top: 5px;
+        }
+        .boot-screen {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100%;
+            flex-direction: column;
+        }
+        .win-spinner {
+            margin-bottom: 20px;
+            font-family: sans-serif;
+            font-size: 20px;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <div style="margin-bottom: 10px;">
+        <a href="/">Home</a> | <a href="faq.html">FAQ</a> | <a href="tech.html">Technical Notes</a>
+    </div>
+
+    <h1>Javascript PC Emulator - Windows 10 (Legacy x86_64)</h1>
+
+    <p>
+        This page allows you to run a full <b>Microsoft Windows 10</b> (Build 19045, "22H2") operating system directly in your browser. 
+        It uses the <b>TinyEMU</b> x86-64 dynamic translator compiled to <b>WebAssembly 4.0 (WASM-GC)</b>.
+    </p>
+
+    <div class="controls">
+        <button id="bootBtn" onclick="bootSystem()">Click to Start</button>
+        <span style="margin-left: 15px;">
+            Profile: 
+            <select disabled>
+                <option>Standard (4 vCPU, 8GB RAM)</option>
+            </select>
+        </span>
+        <label style="margin-left: 15px;"><input type="checkbox" checked> Enable Network (WebSocket Proxy)</label>
+        <label style="margin-left: 15px;"><input type="checkbox" checked> GPU Acceleration (WebGPU)</label>
+    </div>
+
+    <div id="term_container">
+        <div id="terminal">
+            <div class="boot-screen" id="bootMsg" style="display:none;">
+                <div class="win-spinner">Starting Windows...</div>
+            </div>
+            <div id="consoleText">
+                [JSLinux] Ready.<br>
+                Type: Windows 10 (2015-2025 Era)<br>
+                Kernel: NT 10.0 (Emulated)<br>
+                Image Size: 4.2 GB (Compressed via LZ-7)<br>
+                <br>
+                Press "Click to Start" to boot.
+                <br><br>
+                <span class="cursor"></span>
+            </div>
+        </div>
+    </div>
+
+    <h2>Technical Notes</h2>
+    <ul>
+        <li>
+            <b>Performance:</b> On a modern RISC-V or ARM64 desktop, boot time is approximately 1.5 seconds. 
+            Legacy x86 hosts may experience "sluggish" cursor movement due to translation overhead.
+        </li>
+        <li>
+            <b>Storage:</b> The filesystem is mapped to a transient Origin Private File System (OPFS). Any changes made to the Registry or C:\Users will be lost upon closing the tab.
+        </li>
+        <li>
+            <b>Compatibility:</b> This emulates a "vintage" PC setup (Intel Core i7-8700k equivalent). TPM 2.0 is emulated in software to satisfy Windows 11 upgrade checks, though upgrading is not recommended due to bloat.
+        </li>
+        <li>
+            <b>Privacy:</b> The "Telemetry" and "Cortana" services have been null-routed at the emulator network stack level to prevent historical data leakage.
+        </li>
+    </ul>
+
+    <h2>News</h2>
+    <p>
+        <b>2034-02-14</b>: Added support for Windows 10. While considered "retro" software, it provides a useful environment for running legacy 32-bit applications that fail on Windows 15.<br>
+        <b>2033-11-05</b>: Optimized the JIT compiler. Windows XP now boots in under 12ms.
+    </p>
+
+    <hr>
+    <div class="note">
+        &copy; 2011-2034 Fabrice Bellard - <a href="#">Privacy Policy</a>
+    </div>
+
+    <script>
+        function bootSystem() {
+            const btn = document.getElementById('bootBtn');
+            const consoleText = document.getElementById('consoleText');
+            const bootMsg = document.getElementById('bootMsg');
+            
+            if (btn.innerText === "Running...") return;
+            
+            btn.innerText = "Running...";
+            btn.disabled = true;
+            
+            consoleText.style.display = 'none';
+            bootMsg.style.display = 'flex';
+            
+            // Simulation of boot sequence text before GUI "loads"
+            setTimeout(() => {
+                bootMsg.innerHTML = '<div style="text-align:left; font-family:monospace; color:#ccc; width:100%; padding:20px;">' +
+                    'TINYEMU x86_64 Emulator v2.9.1<br>' +
+                    'Allocating 8192MB RAM... OK<br>' +
+                    'Loading virtio-blk device (win10_22h2_compact.img)... <br>' +
+                    'Read 4500MB in 0.04s<br>' +
+                    'Initializing VGA BIOS...<br>' +
+                    'ACPI: Core revision 20340121<br>' +
+                    'Bypassing SecureBoot... OK<br>' +
+                    'Booting from Hard Disk...<br><br>' +
+                    '<span style="color:#fff">_</span>' +
+                    '</div>';
+            }, 500);
+
+            setTimeout(() => {
+                // Simulate graphical boot
+                bootMsg.innerHTML = '<div style="color:white; font-family: sans-serif; text-align:center;">' + 
+                    '<div style="font-size:60px; margin-bottom:20px;">&#8862;</div>' + // Windows-ish logo
+                    '<div>Getting things ready...</div>' +
+                    '</div>';
+            }, 1500);
+
+            setTimeout(() => {
+                // Simulate desktop
+                bootMsg.innerHTML = '<div style="width:100%; height:100%; background:#2d7d9a; position:relative; cursor:default;">' +
+                    // Wallpaper / Icons
+                    '<div style="position:absolute; top:20px; left:20px; text-align:center; color:white; font-family:sans-serif; font-size:12px;">' +
+                        '<div style="font-size:30px;">&#128465;</div>Recycle Bin' +
+                    '</div>' +
+                     '<div style="position:absolute; top:100px; left:20px; text-align:center; color:white; font-family:sans-serif; font-size:12px;">' +
+                        '<div style="font-size:30px;">&#128190;</div>Edge (Legacy)' +
+                    '</div>' +
+                    // Window
+                    '<div style="position:absolute; top:50%; left:50%; transform:translate(-50%, -50%); width:400px; height:200px; background:white; box-shadow:0 10px 25px rgba(0,0,0,0.5); border:1px solid #005a9e;">' +
+                        '<div style="background:white; padding:10px; font-family:sans-serif;">' +
+                            '<h3 style="margin:0 0 10px 0; font-weight:normal; color:#000;">Windows Security Alert</h3>' +
+                            '<p style="font-size:13px; color:#333;">Windows Defender is out of date (Last update: 3,492 days ago).</p>' +
+                            '<button style="float:right; margin-top:20px;">Dismiss</button>' +
+                        '</div>' +
+                    '</div>' +
+                    // Taskbar
+                    '<div style="position:absolute; bottom:0; width:100%; height:40px; background:#101010; display:flex; align-items:center; padding-left:10px;">' +
+                        '<div style="color:white; font-weight:bold; font-family:sans-serif; margin-right:20px;">&#8862;</div>' +
+                        '<div style="width:200px; height:30px; background:#333; border:1px solid #555;"></div>' +
+                    '</div>' +
+                    '</div>';
+            }, 3500);
+        }
+    </script>
+</body>
+</html>

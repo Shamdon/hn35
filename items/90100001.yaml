@@ -1,0 +1,956 @@
+comments:
+- user: nostromo_jockey
+  date: '2034-07-20T20:18:00Z'
+  text: The fact that the telemetry was delayed by the Olympus Mons GP stream is the
+    most 2030s thing I've ever heard. We have an interplanetary species, but we still
+    can't prioritize critical mission data over 8K sports streaming?
+  votes: 452
+  comments:
+  - user: packet_mancer
+    date: '2034-07-20T20:25:00Z'
+    text: It's not about priority, it's about the Mesh topology. The Lunar South Pole
+      relay is a notorious bottleneck because of the crater walls. The GP stream just
+      saturated the caching nodes.
+    votes: 120
+    comments:
+    - user: nostromo_jockey
+      date: '2034-07-20T20:30:00Z'
+      text: They promised the Laser-Link V3 would fix this.
+      votes: 45
+      comments:
+      - user: packet_mancer
+        date: '2034-07-20T20:35:00Z'
+        text: V3 is still in beta for non-military contractors.
+        votes: 22
+        comments:
+        - user: mesh_hacker
+          date: '2034-07-20T20:40:00Z'
+          text: Actually, you can enable it if you root your dish.
+          votes: 10
+          comments:
+          - user: security_consultant
+            date: '2034-07-20T20:45:00Z'
+            text: Don't do this. It voids the warranty and the oxygen supply contract.
+            votes: 55
+            comments:
+            - user: free_moon
+              date: '2034-07-20T20:50:00Z'
+              text: Right to repair applies to oxygen scrubbers too.
+              votes: 12
+              comments:
+              - user: lawyer_bot
+                date: '2034-07-20T20:55:00Z'
+                text: Not in maritime law, which applies here.
+                votes: -2
+                comments:
+                - user: space_pirate
+                  date: '2034-07-20T21:00:00Z'
+                  text: Space is not an ocean.
+                  votes: 8
+                  comments:
+                  - user: pedant_one
+                    date: '2034-07-20T21:05:00Z'
+                    text: Legally, it is treated as such.
+                    votes: 3
+                    comments:
+                    - user: bored_dev
+                      date: '2034-07-20T21:10:00Z'
+                      text: Can we get back on topic?
+                      votes: 5
+                      comments:
+                      - user: troll_account
+                        date: '2034-07-20T21:15:00Z'
+                        text: No.
+                        votes: -5
+  - user: mars_watcher
+    date: '2034-07-20T20:22:00Z'
+    text: To be fair, the GP was incredible. Did you see the rover flip on the Tharsis
+      rise?
+    votes: 89
+    comments:
+    - user: earth_purist
+      date: '2034-07-20T20:28:00Z'
+      text: I refuse to watch it until they fix the labor laws in the Martian colonies.
+      votes: 15
+      comments:
+      - user: pragmatist
+        date: '2034-07-20T20:33:00Z'
+        text: Here we go again.
+        votes: 30
+        comments:
+        - user: history_buff
+          date: '2034-07-20T20:38:00Z'
+          text: It's just indentured servitude with better PR.
+          votes: 5
+          comments:
+          - user: econ_101
+            date: '2034-07-20T20:42:00Z'
+            text: It's a loan repayment program for the ticket.
+            votes: 2
+            comments:
+            - user: marxist_moon
+              date: '2034-07-20T20:46:00Z'
+              text: A loan you can't default on because of the airlock.
+              votes: 10
+              comments:
+              - user: cynic
+                date: '2034-07-20T20:50:00Z'
+                text: Technically correct.
+                votes: 4
+                comments:
+                - user: optimist
+                  date: '2034-07-20T20:55:00Z'
+                  text: Things will get better with the new union.
+                  votes: 1
+                  comments:
+                  - user: realist
+                    date: '2034-07-20T21:00:00Z'
+                    text: Doubt.
+                    votes: 3
+                    comments:
+                    - user: bot_42
+                      date: '2034-07-20T21:05:00Z'
+                      text: Beep boop.
+                      votes: -10
+  - user: net_neutrality_now
+    date: '2034-07-20T20:24:00Z'
+    text: This is why we need Starlink neutral carriers. Traffic shaping based on
+      'entertainment value' is dangerous.
+    votes: 200
+    comments:
+    - user: starlink_engineer
+      date: '2034-07-20T20:30:00Z'
+      text: It wasn't shaping, it was UDP packet flooding from the 8K multicast.
+      votes: 40
+      comments:
+      - user: network_guy
+        date: '2034-07-20T20:35:00Z'
+        text: Multicast? On a mesh network? There's your problem.
+        votes: 25
+        comments:
+        - user: starlink_engineer
+          date: '2034-07-20T20:40:00Z'
+          text: We use a directed graph gossip protocol.
+          votes: 15
+          comments:
+          - user: network_guy
+            date: '2034-07-20T20:45:00Z'
+            text: Sounds like multicast with extra steps.
+            votes: 30
+            comments:
+            - user: rust_fan
+              date: '2034-07-20T20:50:00Z'
+              text: Is the gossip protocol written in Rust?
+              votes: 12
+              comments:
+              - user: cpp_veteran
+                date: '2034-07-20T20:55:00Z'
+                text: C++29, obviously.
+                votes: 8
+                comments:
+                - user: rust_fan
+                  date: '2034-07-20T21:00:00Z'
+                  text: Unsafe.
+                  votes: -2
+                  comments:
+                  - user: cpp_veteran
+                    date: '2034-07-20T21:05:00Z'
+                    text: Fast.
+                    votes: 5
+                    comments:
+                    - user: python_user
+                      date: '2034-07-20T21:10:00Z'
+                      text: I just use `import space`.
+                      votes: 50
+- user: engine_nerd
+  date: '2034-07-20T20:20:00Z'
+  text: Variable-nozzle geometry on a Raptor 4? I thought they ditched that idea after
+    the explosion at Boca Chica last year. The complexity of the seals alone must
+    be a nightmare in a vacuum.
+  votes: 310
+  comments:
+  - user: spacex_insider
+    date: '2034-07-20T20:35:00Z'
+    text: They solved it using a ferrofluidic seal derived from the suit joints. It
+      allows for a 15% expansion ratio change dynamically.
+    votes: 150
+    comments:
+    - user: mech_eng
+      date: '2034-07-20T20:40:00Z'
+      text: Ferrofluids in high-radiation? Won't they clump?
+      votes: 40
+      comments:
+      - user: materials_guy
+        date: '2034-07-20T20:45:00Z'
+        text: Not the new graphene-doped ones.
+        votes: 20
+        comments:
+        - user: skeptic
+          date: '2034-07-20T20:50:00Z'
+          text: Graphene leaving the lab? Big if true.
+          votes: 35
+          comments:
+          - user: news_bot
+            date: '2034-07-20T20:55:00Z'
+            text: Graphene production exceeded steel in 2032.
+            votes: 10
+            comments:
+            - user: skeptic
+              date: '2034-07-20T21:00:00Z'
+              text: I mean real production, not press releases.
+              votes: 2
+              comments:
+              - user: factory_worker
+                date: '2034-07-20T21:05:00Z'
+                text: I work at the Gigafactory. It's real.
+                votes: 15
+                comments:
+                - user: skeptic
+                  date: '2034-07-20T21:10:00Z'
+                  text: Anecdotal.
+                  votes: -5
+  - user: rocketry_101
+    date: '2034-07-20T20:40:00Z'
+    text: Why do they need variable geometry for a landing burn? Just throttle deep.
+    votes: 20
+    comments:
+    - user: orbital_dyn
+      date: '2034-07-20T20:45:00Z'
+      text: Specific impulse optimization. They need every drop of methane for the
+        return hop to Gateway.
+      votes: 55
+      comments:
+      - user: kerbal_player
+        date: '2034-07-20T20:50:00Z'
+        text: Moar boosters was the answer.
+        votes: 10
+        comments:
+        - user: sim_enthusiast
+          date: '2034-07-20T20:55:00Z'
+          text: KSP 3 literally models this.
+          votes: 8
+          comments:
+          - user: old_gamer
+            date: '2034-07-20T21:00:00Z'
+            text: KSP 1 was better.
+            votes: 20
+            comments:
+            - user: new_gamer
+              date: '2034-07-20T21:05:00Z'
+              text: Graphics were trash.
+              votes: -10
+              comments:
+              - user: old_gamer
+                date: '2034-07-20T21:10:00Z'
+                text: Gameplay over graphics.
+                votes: 15
+                comments:
+                - user: ui_designer
+                  date: '2034-07-20T21:15:00Z'
+                  text: UX matters.
+                  votes: 2
+  - user: combustion_phd
+    date: '2034-07-20T20:50:00Z'
+    text: The flow separation risks at 20m altitude are immense. The regolith kickback
+      changes the pressure profile.
+    votes: 30
+    comments:
+    - user: fluid_sim
+      date: '2034-07-20T20:55:00Z'
+      text: They model the regolith as a fluid now.
+      votes: 12
+      comments:
+      - user: combustion_phd
+        date: '2034-07-20T21:00:00Z'
+        text: It's a granular solid!
+        votes: 18
+        comments:
+        - user: fluid_sim
+          date: '2034-07-20T21:05:00Z'
+          text: At those velocities, it behaves like a plasma-fluid hybrid.
+          votes: 10
+          comments:
+          - user: physics_student
+            date: '2034-07-20T21:10:00Z'
+            text: Can you cite a paper?
+            votes: 5
+            comments:
+            - user: fluid_sim
+              date: '2034-07-20T21:15:00Z'
+              text: Check the latest Nature Space.
+              votes: 3
+              comments:
+              - user: paywall_hater
+                date: '2034-07-20T21:20:00Z'
+                text: Link is paywalled.
+                votes: 25
+                comments:
+                - user: open_science
+                  date: '2034-07-20T21:25:00Z'
+                  text: Use Sci-Hub-V2 (Tor only).
+                  votes: 40
+  - user: safety_inspector
+    date: '2034-07-20T21:00:00Z'
+    text: Moving parts in the nozzle? Failure point.
+    votes: 5
+    comments:
+    - user: iterative_design
+      date: '2034-07-20T21:05:00Z'
+      text: Best part is no part, but sometimes you need a part.
+      votes: 8
+      comments:
+      - user: quote_bot
+        date: '2034-07-20T21:10:00Z'
+        text: '- Elon Musk, 2021'
+        votes: 2
+        comments:
+        - user: historian
+          date: '2034-07-20T21:15:00Z'
+          text: Actually he stole that from aviation engineering in the 50s.
+          votes: 12
+          comments:
+          - user: fanboy
+            date: '2034-07-20T21:20:00Z'
+            text: He popularized it.
+            votes: -2
+            comments:
+            - user: critic
+              date: '2034-07-20T21:25:00Z'
+              text: Whatever.
+              votes: 1
+              comments:
+              - user: mod
+                date: '2034-07-20T21:30:00Z'
+                text: Be civil.
+                votes: 10
+                comments:
+                - user: user1
+                  date: '2034-07-20T21:35:00Z'
+                  text: Ok.
+                  votes: 1
+- user: appollo_legacy
+  date: '2034-07-20T20:25:00Z'
+  text: So we're putting a dome over the footprints? Finally. I was worried the Blue
+    Origin 'Blue Moon' lander was going to blast them into orbit like they did with
+    the Surveyor 3 site.
+  votes: 250
+  comments:
+  - user: bezos_apologist
+    date: '2034-07-20T20:40:00Z'
+    text: That was an accident caused by faulty LIDAR data supplied by NASA.
+    votes: -45
+    comments:
+    - user: lidar_truth
+      date: '2034-07-20T20:45:00Z'
+      text: The LIDAR was fine, the Blue Origin navigation stack was running on a
+        legacy Java VM.
+      votes: 100
+      comments:
+      - user: java_dev
+        date: '2034-07-20T20:50:00Z'
+        text: Hey, Java is perfectly capable of real-time ops if you use the RTSJ.
+        votes: 20
+        comments:
+        - user: go_dev
+          date: '2034-07-20T20:55:00Z'
+          text: Garbage collection pause during landing burn = bad time.
+          votes: 60
+          comments:
+          - user: java_dev
+            date: '2034-07-20T21:00:00Z'
+            text: ZGC fixed that years ago.
+            votes: 10
+            comments:
+            - user: cpp_dev
+              date: '2034-07-20T21:05:00Z'
+              text: Still not deterministic.
+              votes: 15
+              comments:
+              - user: rust_dev
+                date: '2034-07-20T21:10:00Z'
+                text: Memory safety without GC. This is the way.
+                votes: 25
+                comments:
+                - user: c_dev
+                  date: '2034-07-20T21:15:00Z'
+                  text: I can write safe C.
+                  votes: -10
+                  comments:
+                  - user: audit_bot
+                    date: '2034-07-20T21:20:00Z'
+                    text: Your last commit contained 3 buffer overflows.
+                    votes: 80
+  - user: preservationist
+    date: '2034-07-20T20:50:00Z'
+    text: Does the dome include UV filtration? The flags have already been bleached
+      white, but we should preserve the fabric structure.
+    votes: 40
+    comments:
+    - user: optics_guy
+      date: '2034-07-20T20:55:00Z'
+      text: The dome is made of transparent aluminum oxynitride. It blocks 99.9% UV.
+      votes: 30
+      comments:
+      - user: trekkie
+        date: '2034-07-20T21:00:00Z'
+        text: Transparent aluminum? Hello Computer.
+        votes: 50
+        comments:
+        - user: movie_buff
+          date: '2034-07-20T21:05:00Z'
+          text: Star Trek IV reference detected.
+          votes: 5
+          comments:
+          - user: hater
+            date: '2034-07-20T21:10:00Z'
+            text: Low effort comment.
+            votes: -2
+            comments:
+            - user: trekkie
+              date: '2034-07-20T21:15:00Z'
+              text: Lighten up.
+              votes: 3
+              comments:
+              - user: mod
+                date: '2034-07-20T21:20:00Z'
+                text: Keep it substantive.
+                votes: 5
+                comments:
+                - user: user2
+                  date: '2034-07-20T21:25:00Z'
+                  text: Yes sir.
+                  votes: 1
+  - user: taxpayer
+    date: '2034-07-20T21:00:00Z'
+    text: Who is paying for this dome? The GSA or SpaceX?
+    votes: 10
+    comments:
+    - user: policy_wonk
+      date: '2034-07-20T21:05:00Z'
+      text: It's a UNESCO requirement for landing permits now.
+      votes: 20
+      comments:
+      - user: libertarian_moon
+        date: '2034-07-20T21:10:00Z'
+        text: UNESCO has no jurisdiction on Luna.
+        votes: 15
+        comments:
+        - user: policy_wonk
+          date: '2034-07-20T21:15:00Z'
+          text: They do if you want to launch from Earth.
+          votes: 35
+          comments:
+          - user: libertarian_moon
+            date: '2034-07-20T21:20:00Z'
+            text: We need orbital launch loops independent of UN control.
+            votes: 8
+            comments:
+            - user: physicist
+              date: '2034-07-20T21:25:00Z'
+              text: Good luck funding that.
+              votes: 12
+              comments:
+              - user: crypto_bro_2034
+                date: '2034-07-20T21:30:00Z'
+                text: DAO funding.
+                votes: -20
+                comments:
+                - user: finance_guy
+                  date: '2034-07-20T21:35:00Z'
+                  text: Stop.
+                  votes: 10
+  - user: art_critic
+    date: '2034-07-20T21:10:00Z'
+    text: Is it ugly? I bet it's ugly.
+    votes: 2
+    comments:
+    - user: design_bot
+      date: '2034-07-20T21:15:00Z'
+      text: It is a minimalist geodesic structure.
+      votes: 5
+      comments:
+      - user: buckminster
+        date: '2034-07-20T21:20:00Z'
+        text: Bucky would be proud.
+        votes: 8
+        comments:
+        - user: art_critic
+          date: '2034-07-20T21:25:00Z'
+          text: Geodesic is so 1970s.
+          votes: -1
+          comments:
+          - user: engineer
+            date: '2034-07-20T21:30:00Z'
+            text: Physics hasn't changed since the 70s.
+            votes: 15
+            comments:
+            - user: art_critic
+              date: '2034-07-20T21:35:00Z'
+              text: Aesthetics have.
+              votes: 0
+              comments:
+              - user: engineer
+                date: '2034-07-20T21:40:00Z'
+                text: Form follows function.
+                votes: 10
+                comments:
+                - user: architect
+                  date: '2034-07-20T21:45:00Z'
+                  text: Debatable.
+                  votes: 2
+- user: ai_skeptic
+  date: '2034-07-20T20:30:00Z'
+  text: So we are letting an AI decide where to land near the most historically significant
+    site in the solar system? A human pilot in VR could have done this with 1.2s latency.
+  votes: 180
+  comments:
+  - user: latency_warrior
+    date: '2034-07-20T20:45:00Z'
+    text: 1.2s is one way. Round trip is 2.4s. Plus video encoding, plus reaction
+      time. You're looking at 3s loop. That's unstable for hovering a 200-ton vehicle.
+    votes: 95
+    comments:
+    - user: control_theory
+      date: '2034-07-20T20:50:00Z'
+      text: Predictive control (Kalman filters) can handle latency if the model is
+        good.
+      votes: 20
+      comments:
+      - user: pilot_sim
+        date: '2034-07-20T20:55:00Z'
+        text: Have you ever tried to land in Sim with 3s lag? You crash. Every time.
+        votes: 40
+        comments:
+        - user: control_theory
+          date: '2034-07-20T21:00:00Z'
+          text: Humans are bad at PID loops. Computers aren't.
+          votes: 15
+          comments:
+          - user: ai_skeptic
+            date: '2034-07-20T21:05:00Z'
+            text: But the AI isn't a PID loop, it's a neural net black box.
+            votes: 30
+            comments:
+            - user: ml_engineer
+              date: '2034-07-20T21:10:00Z'
+              text: It's a transformer model trained on millions of simulations.
+              votes: 10
+              comments:
+              - user: ai_skeptic
+                date: '2034-07-20T21:15:00Z'
+                text: And what if it hallucinates a crater?
+                votes: 20
+                comments:
+                - user: ml_engineer
+                  date: '2034-07-20T21:20:00Z'
+                  text: LIDAR ground truth overrides vision.
+                  votes: 15
+                  comments:
+                  - user: coding_horror
+                    date: '2034-07-20T21:25:00Z'
+                    text: Unless the LIDAR driver crashes.
+                    votes: 25
+  - user: vr_enthusiast
+    date: '2034-07-20T21:00:00Z'
+    text: The Apple Vision Pro X10 has foveated rendering that could compensate for
+      bandwidth issues.
+    votes: -10
+    comments:
+    - user: linux_user
+      date: '2034-07-20T21:05:00Z'
+      text: Proprietary garbage.
+      votes: 30
+      comments:
+      - user: vr_enthusiast
+        date: '2034-07-20T21:10:00Z'
+        text: It's the industry standard.
+        votes: -5
+        comments:
+        - user: linux_user
+          date: '2034-07-20T21:15:00Z'
+          text: OpenXR or death.
+          votes: 20
+          comments:
+          - user: gamer
+            date: '2034-07-20T21:20:00Z'
+            text: Valve Deckard 2 is better.
+            votes: 10
+            comments:
+            - user: console_peasant
+              date: '2034-07-20T21:25:00Z'
+              text: PlayStation VR9 is cheaper.
+              votes: 2
+              comments:
+              - user: pc_master_race
+                date: '2034-07-20T21:30:00Z'
+                text: And slower.
+                votes: 5
+                comments:
+                - user: user3
+                  date: '2034-07-20T21:35:00Z'
+                  text: Who cares?
+                  votes: 0
+  - user: apollo_fan
+    date: '2034-07-20T21:10:00Z'
+    text: Armstrong landed manually with less computing power than a greeting card.
+    votes: 60
+    comments:
+    - user: fact_checker
+      date: '2034-07-20T21:15:00Z'
+      text: Actually the AGC did most of the stabilization, he just provided rate
+        commands.
+      votes: 25
+      comments:
+      - user: apollo_fan
+        date: '2034-07-20T21:20:00Z'
+        text: He dodged the boulders!
+        votes: 15
+        comments:
+        - user: fact_checker
+          date: '2034-07-20T21:25:00Z'
+          text: True.
+          votes: 5
+          comments:
+          - user: gen_z_coder
+            date: '2034-07-20T21:30:00Z'
+            text: Respect.
+            votes: 10
+            comments:
+            - user: boomer_coder
+              date: '2034-07-20T21:35:00Z'
+              text: They wrote assembly by hand.
+              votes: 12
+              comments:
+              - user: gen_z_coder
+                date: '2034-07-20T21:40:00Z'
+                text: Copilot can do that now.
+                votes: -20
+                comments:
+                - user: boomer_coder
+                  date: '2034-07-20T21:45:00Z'
+                  text: Not reliably.
+                  votes: 10
+- user: compiler_guy
+  date: '2034-07-20T20:35:00Z'
+  text: I heard the 'Gentle-Touch' algorithm was formally verified using Lean 6. Impressive
+    if true.
+  votes: 120
+  comments:
+  - user: math_nerd
+    date: '2034-07-20T20:40:00Z'
+    text: Lean 6? I thought they were still using Coq for mission critical stuff.
+    votes: 30
+    comments:
+    - user: compiler_guy
+      date: '2034-07-20T20:45:00Z'
+      text: SpaceX switched last year. The AI-assisted proofs in Lean are faster.
+      votes: 25
+      comments:
+      - user: coq_user
+        date: '2034-07-20T20:50:00Z'
+        text: Faster doesn't mean correct.
+        votes: 10
+        comments:
+        - user: compiler_guy
+          date: '2034-07-20T20:55:00Z'
+          text: It is if the kernel checks it.
+          votes: 15
+          comments:
+          - user: coq_user
+            date: '2034-07-20T21:00:00Z'
+            text: Trusting the AI to write the proof is a slippery slope.
+            votes: 8
+            comments:
+            - user: pragmatist_dev
+              date: '2034-07-20T21:05:00Z'
+              text: If it compiles, ship it.
+              votes: -5
+              comments:
+              - user: safety_bot
+                date: '2034-07-20T21:10:00Z'
+                text: This attitude causes explosions.
+                votes: 20
+                comments:
+                - user: pragmatist_dev
+                  date: '2034-07-20T21:15:00Z'
+                  text: Rapid unscheduled disassembly is part of the process.
+                  votes: -2
+  - user: rust_evangelist
+    date: '2034-07-20T21:00:00Z'
+    text: But is the runtime in Rust?
+    votes: -5
+    comments:
+    - user: cpp_defender
+      date: '2034-07-20T21:05:00Z'
+      text: Please stop.
+      votes: 50
+      comments:
+      - user: rust_evangelist
+        date: '2034-07-20T21:10:00Z'
+        text: Memory safety is not a joke.
+        votes: 0
+        comments:
+        - user: cpp_defender
+          date: '2034-07-20T21:15:00Z'
+          text: We use static analyzers.
+          votes: 10
+          comments:
+          - user: rust_evangelist
+            date: '2034-07-20T21:20:00Z'
+            text: Not enough.
+            votes: -5
+            comments:
+            - user: mod_bot
+              date: '2034-07-20T21:25:00Z'
+              text: Flame war detected.
+              votes: 20
+              comments:
+              - user: user4
+                date: '2034-07-20T21:30:00Z'
+                text: Every thread.
+                votes: 5
+                comments:
+                - user: user5
+                  date: '2034-07-20T21:35:00Z'
+                  text: Yup.
+                  votes: 2
+  - user: formal_methods
+    date: '2034-07-20T21:10:00Z'
+    text: Verification is only as good as the spec. Did they spec the dust correctly?
+    votes: 40
+    comments:
+    - user: physicist_2
+      date: '2034-07-20T21:15:00Z'
+      text: Regolith physics is non-deterministic at micro scales.
+      votes: 15
+      comments:
+      - user: formal_methods
+        date: '2034-07-20T21:20:00Z'
+        text: Then use stochastic model checking.
+        votes: 10
+        comments:
+        - user: physicist_2
+          date: '2034-07-20T21:25:00Z'
+          text: Computational cost is too high.
+          votes: 5
+          comments:
+          - user: cloud_guy
+            date: '2034-07-20T21:30:00Z'
+            text: Offload it to Azure Moon.
+            votes: 2
+            comments:
+            - user: latency_guy
+              date: '2034-07-20T21:35:00Z'
+              text: Latency!
+              votes: 8
+              comments:
+              - user: cloud_guy
+                date: '2034-07-20T21:40:00Z'
+                text: Edge computing then.
+                votes: 1
+                comments:
+                - user: embedded_guy
+                  date: '2034-07-20T21:45:00Z'
+                  text: Not enough power.
+                  votes: 5
+- user: meta_commenter
+  date: '2034-07-20T21:00:00Z'
+  text: Can we appreciate that the article mentions 'trash left by Apollo astronauts'?
+    That's my favorite part.
+  votes: 80
+  comments:
+  - user: history_guy
+    date: '2034-07-20T21:05:00Z'
+    text: They left poop bags. Literally.
+    votes: 40
+    comments:
+    - user: biologist
+      date: '2034-07-20T21:10:00Z'
+      text: I want to sequence the bacteria in those bags. 65 years of cosmic radiation
+        evolution.
+      votes: 100
+      comments:
+      - user: scifi_writer
+        date: '2034-07-20T21:15:00Z'
+        text: This is how the zombie apocalypse starts.
+        votes: 25
+        comments:
+        - user: biologist
+          date: '2034-07-20T21:20:00Z'
+          text: Unlikely. But the mutations would be fascinating.
+          votes: 15
+          comments:
+          - user: scifi_writer
+            date: '2034-07-20T21:25:00Z'
+            text: Fascinatingly deadly.
+            votes: 5
+            comments:
+            - user: realist_2
+              date: '2034-07-20T21:30:00Z'
+              text: They are frozen solid.
+              votes: 10
+              comments:
+              - user: biologist
+                date: '2034-07-20T21:35:00Z'
+                text: Spores can survive.
+                votes: 12
+                comments:
+                - user: realist_2
+                  date: '2034-07-20T21:40:00Z'
+                  text: Maybe.
+                  votes: 2
+  - user: philosopher
+    date: '2034-07-20T21:10:00Z'
+    text: One era's trash is another era's treasure.
+    votes: 20
+    comments:
+    - user: archaeologist
+      date: '2034-07-20T21:15:00Z'
+      text: We call it 'material culture' now.
+      votes: 15
+      comments:
+      - user: philosopher
+        date: '2034-07-20T21:20:00Z'
+        text: Fancy word for garbage.
+        votes: -2
+        comments:
+        - user: archaeologist
+          date: '2034-07-20T21:25:00Z'
+          text: Context is everything.
+          votes: 8
+          comments:
+          - user: student
+            date: '2034-07-20T21:30:00Z'
+            text: I'm writing my thesis on space junk.
+            votes: 5
+            comments:
+            - user: academic
+              date: '2034-07-20T21:35:00Z'
+              text: Good luck getting funding.
+              votes: 3
+              comments:
+              - user: student
+                date: '2034-07-20T21:40:00Z'
+                text: Thanks.
+                votes: 1
+                comments:
+                - user: bot_99
+                  date: '2034-07-20T21:45:00Z'
+                  text: Apply for the Musk Grant.
+                  votes: -5
+  - user: recycler
+    date: '2034-07-20T21:15:00Z'
+    text: We should recycle it. Resources are scarce on the moon.
+    votes: -10
+    comments:
+    - user: preservation_bot
+      date: '2034-07-20T21:20:00Z'
+      text: This site is protected under the 2028 Lunar Heritage Treaty.
+      votes: 30
+      comments:
+      - user: recycler
+        date: '2034-07-20T21:25:00Z'
+        text: Even the poop?
+        votes: 5
+        comments:
+        - user: preservation_bot
+          date: '2034-07-20T21:30:00Z'
+          text: Especially the poop.
+          votes: 50
+          comments:
+          - user: funny_guy
+            date: '2034-07-20T21:35:00Z'
+            text: Holy crap.
+            votes: 10
+            comments:
+            - user: pun_police
+              date: '2034-07-20T21:40:00Z'
+              text: Stop.
+              votes: -1
+              comments:
+              - user: funny_guy
+                date: '2034-07-20T21:45:00Z'
+                text: Never.
+                votes: 2
+                comments:
+                - user: mod
+                  date: '2034-07-20T21:50:00Z'
+                  text: Enough.
+                  votes: 5
+- user: hacker_scifi
+  date: '2034-07-20T22:00:00Z'
+  text: So when do we get the raw JSON feed? I want to visualize the landing path.
+  votes: 15
+  comments:
+  - user: api_dev
+    date: '2034-07-20T22:05:00Z'
+    text: It's available on the Starlink API, endpoint /v2/moon/telemetry.
+    votes: 10
+    comments:
+    - user: hacker_scifi
+      date: '2034-07-20T22:10:00Z'
+      text: Auth token required?
+      votes: 2
+      comments:
+      - user: api_dev
+        date: '2034-07-20T22:15:00Z'
+        text: Yes, $99/month tier.
+        votes: 5
+        comments:
+        - user: hacker_scifi
+          date: '2034-07-20T22:20:00Z'
+          text: Greedy.
+          votes: 8
+          comments:
+          - user: saas_founder
+            date: '2034-07-20T22:25:00Z'
+            text: Bandwidth isn't free.
+            votes: -2
+            comments:
+            - user: open_data
+              date: '2034-07-20T22:30:00Z'
+              text: Scientific data should be.
+              votes: 15
+              comments:
+              - user: saas_founder
+                date: '2034-07-20T22:35:00Z'
+                text: Hosting costs money.
+                votes: -5
+                comments:
+                - user: ipfs_fan
+                  date: '2034-07-20T22:40:00Z'
+                  text: Put it on IPFS.
+                  votes: 10
+- user: lurker_99
+  date: '2034-07-20T22:00:00Z'
+  text: Amazing achievement. Congrats to the team.
+  votes: 1
+- user: stock_picker
+  date: '2034-07-20T22:05:00Z'
+  text: Does this mean SPCE is finally a buy? (Just kidding).
+  votes: -5
+- user: rust_rewrite_bot
+  date: '2034-07-20T22:10:00Z'
+  text: This project should be rewritten in Rust.
+  votes: -50
+- user: random_dev
+  date: '2034-07-20T22:15:00Z'
+  text: I built a similar lander in my garage using Arduino. Not impressed.
+  votes: -20
+- user: moon_denier_2034
+  date: '2034-07-20T22:20:00Z'
+  text: It's all CGI generated by Sora v5.
+  votes: -100
+- user: admin
+  date: '2034-07-20T23:00:00Z'
+  text: We are detaching the flamewar about Rust. Please stay on topic.
+  votes: 500
+id: '90100001'
+title: First successful telemetry from Starship HLS-9 on the Sea of Tranquility
+url: https://www.spacex.com/updates/2035/starship-hls-9-tranquility-telemetry/
+domain: spacex.com
+points: 894
+user: muskwatch
+time_ago: 4 hours ago
+num_comments: 312
+rank: 1

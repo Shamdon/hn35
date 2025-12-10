@@ -1,0 +1,443 @@
+comments:
+- comments:
+  - comments:
+    - comments:
+      - text: Use `sccache` or the new `mold-rs` linker. Nobody does clean builds
+          anymore, grandpa.
+        time_ago: 2 hours ago
+        user: modern_dev
+        votes: 22
+      - text: Carbon emissions? The power saved by not having to patch a CVE across
+          4 billion IoT devices every Tuesday outweighs your compile times.
+        time_ago: 2 hours ago
+        user: embedded_guy
+        votes: 45
+      text: You didn't 'win' anything. You just made the build time 50x longer. I
+        just tried to compile 7.4-rc1 on my Ryzen 9000 series and it took 45 minutes.
+        It used to take 90 seconds. We traded runtime efficiency for compile-time
+        carbon emissions.
+      time_ago: 3 hours ago
+      user: graybeard_v2
+      votes: 56
+    - comments:
+      - text: Tell that to the 70% of Microsoft's CVEs from 2004-2024.
+        time_ago: 2 hours ago
+        user: segfault_sam
+        votes: 30
+      text: Safety is a skill issue. If you know what you're doing, C is perfectly
+        safe.
+      time_ago: 3 hours ago
+      user: c_forever
+      votes: -12
+    text: 4% throughput loss for mathematically proven memory safety? That is the
+      bargain of the century. We spent 40 years chasing buffer overflows. It's over.
+      We won.
+    time_ago: 4 hours ago
+    user: rust_evangelist_99
+    votes: 89
+  - text: Linus's commit message regarding the `cargo build` wrapper is peak pragmatism.
+      He doesn't love it, but he accepts it.
+    time_ago: 4 hours ago
+    user: linus_observer
+    votes: 34
+  text: I honestly never thought I'd see the day main.c was deleted. I remember the
+    flame wars of 2024 like they were yesterday. People said the kernel was too complex
+    to rewrite, that the C ABI was eternal. Yet here we are. The 'negligible' regression
+    on the slab allocator is doing a lot of heavy lifting though; I checked the mailing
+    list and it's a 4% hit on throughput for legacy x86_64 hardware.
+  time_ago: 5 hours ago
+  user: joshua_bloch_fan
+  votes: 142
+- comments:
+  - comments:
+    - text: It's not just a transpile. Look at `drivers/gpu/nvidia/memory.rs`. They're
+        using the kernel's new async allocator. This is a native rewrite.
+      time_ago: 3 hours ago
+      user: graphics_nerd
+      votes: 40
+    text: Wayland has been stable since 2028, stop living in the past. But yes, I
+      skimmed the 400 files. It looks like they essentially transpiled their proprietary
+      C++ to Rust and then manually refactored the unsafe blocks. It's ugly, but it
+      compiles.
+    time_ago: 4 hours ago
+    user: wayland_fanboy
+    votes: 67
+  - text: They only did it because their AI wrote the code. No human would write that
+      much boilerplate in 6 months.
+    time_ago: 2 hours ago
+    user: ai_hater
+    votes: 15
+  - text: Too little, too late. Everyone is on RISC-V integrated graphics now.
+    time_ago: 1 hour ago
+    user: tux_racer
+    votes: 8
+  text: The NVIDIA open source rewrite is the real headline here. 'NVIDIA finally
+    caved.' I guess after the EU mandated open drivers for all AI accelerators in
+    2031, they didn't have a choice. Does this mean Wayland finally works flawlessly
+    on Green Team cards?
+  time_ago: 5 hours ago
+  user: nvidia_watcher
+  votes: 210
+- comments:
+  - comments:
+    - comments:
+      - text: He's been saying that since 2025.
+        time_ago: 3 hours ago
+        user: skeptic_tank
+        votes: 55
+      text: Andrew said v1.0 is coming next month!
+      time_ago: 4 hours ago
+      user: zig_crusader
+      votes: -2
+    text: Zig v1.0 still hasn't released yet. We can't run the world's OS on a language
+      that changes its stdlib every 3 weeks.
+    time_ago: 5 hours ago
+    user: rustacean_prime
+    votes: 88
+  - comments:
+    - text: Given the history of software security, programmers ARE toddlers with
+        forks.
+      time_ago: 4 hours ago
+      user: safety_first
+      votes: 110
+    text: I'd respect a Zig kernel. At least it respects the hardware. Rust treats
+      the programmer like a toddler with a fork near an outlet.
+    time_ago: 5 hours ago
+    user: c_apologist
+    votes: 20
+  text: This is a mistake. Rust is already legacy tech. They should have rewritten
+    it in Zig. The syntax is simpler, no hidden control flow, and comptime is superior
+    to Rust macros.
+  time_ago: 6 hours ago
+  user: zig_crusader
+  votes: -4
+- comments:
+  - comments:
+    - comments:
+      - text: Oh. Good. Proceed.
+        time_ago: 2 hours ago
+        user: minimalist_cat
+        votes: 10
+      text: It's behind a `cfg(feature = "fun_mode")` flag. It defaults to off for
+        `no_std` targets.
+      time_ago: 3 hours ago
+      user: rust_embedded_lead
+      votes: 45
+    text: How many KB does this add to the image? Embedded systems are crying.
+    time_ago: 4 hours ago
+    user: minimalist_cat
+    votes: 12
+  - text: Can we skin it? I want the old BSOD style back.
+    time_ago: 3 hours ago
+    user: art_critic
+    votes: 5
+  text: '> panic: reimplement kernel panic with friendly Ferris ASCII art
+
+
+    I just grep''d the code. It actually selects a random Ferris mood based on the
+    panic type. If it''s an OOM, Ferris looks hungry. This is bloat. I love it.'
+  time_ago: 5 hours ago
+  user: kernel_hacker_42
+  votes: 150
+- comments:
+  - comments:
+    - comments:
+      - text: Feelings don't compile.
+        time_ago: 3 hours ago
+        user: pragmatic_dev
+        votes: 30
+      text: I read the paper. I still don't like seeing `.await` in kernel space.
+        It feels wrong.
+      time_ago: 4 hours ago
+      user: async_hater
+      votes: 12
+    text: The kernel executor is specialized. It doesn't work like Tokio. Read Alice
+      Ryhl's paper from SOSP 2030. It's actually single-threaded cooperative multitasking
+      per core, which maps perfectly to how hardware interrupts work anyway.
+    time_ago: 5 hours ago
+    user: tokio_fan
+    votes: 45
+  - comments:
+    - text: A garbage collector in the kernel? Get out.
+      time_ago: 4 hours ago
+      user: gc_hater
+      votes: 70
+    text: Should have just used Go. Goroutines are superior.
+    time_ago: 5 hours ago
+    user: golang_user
+    votes: -50
+  text: Async Rust in the kernel is the beginning of the end. Now we're going to have
+    colored functions everywhere. Imagine debugging a deadlock in an async slab allocator
+    inside an interrupt handler. Nightmare fuel.
+  time_ago: 6 hours ago
+  user: async_hater
+  votes: 60
+- comments:
+  - comments:
+    - comments:
+      - text: Acceptable.
+        time_ago: 2 hours ago
+        user: legacy_maintainer
+        votes: 15
+      text: The diff shows they generate C headers *from* the Rust definitions during
+        build for backward compatibility. But the kernel itself is pure.
+      time_ago: 3 hours ago
+      user: doc_writer
+      votes: 40
+    text: What about the user-space API? `uapi` headers are still needed for C programs
+      running on Linux.
+    time_ago: 4 hours ago
+    user: legacy_maintainer
+    votes: 25
+  text: The removal of C headers (Greg KH's commit) is the most satisfying part of
+    this. `bindgen` is finally retired. No more weird mismatch between C structs and
+    Rust structs. We have a Single Source of Truth.
+  time_ago: 5 hours ago
+  user: doc_writer
+  votes: 78
+- comments:
+  - text: See you in 2044.
+    time_ago: 5 hours ago
+    user: linux_user_001
+    votes: 60
+  - text: Redox is a microkernel written in Rust and we've been stable for 5 years.
+      Why wait for Hurd?
+    time_ago: 4 hours ago
+    user: redox_os_dev
+    votes: 35
+  text: Meanwhile, GNU Hurd is almost ready for beta. Microkernels are the future,
+    monolithic kernels like Linux are dinosaurs, regardless of the language.
+  time_ago: 6 hours ago
+  user: hurd_dev
+  votes: 8
+- comments:
+  - text: '`mrustc` can bootstrap the current rustc entirely from C, and there is
+      a C compiler written in assembly. The chain is preserved. It''s just annoying.'
+    time_ago: 3 hours ago
+    user: compiler_guy
+    votes: 28
+  - comments:
+    - text: I blocked that memory out.
+      time_ago: 2 hours ago
+      user: gentoo_masochist
+      votes: 15
+    text: LLVM was rewritten in Rust 3 years ago (Project Oxidize), remember?
+    time_ago: 3 hours ago
+    user: llvm_hater
+    votes: 40
+  text: Wait, `remove gcc support`? How am I supposed to bootstrap this on my homegrown
+    CPU architecture? Rustc relies on LLVM which relies on C++.
+  time_ago: 4 hours ago
+  user: gentoo_masochist
+  votes: 33
+- comments:
+  - comments:
+    - text: It's still better than verifying C by staring at it until your eyes bleed.
+      time_ago: 3 hours ago
+      user: academic_pauper
+      votes: 55
+    text: Not so fast. The tooling (Verus/Kani) is verified, but the specs themselves
+      are written by humans. Who verifies the specs?
+    time_ago: 4 hours ago
+    user: cert_consultant
+    votes: 30
+  text: '> sched: verified unsafe blocks with formal proofs
+
+
+    This is the sleeper hit. Formal verification in the mainline kernel? Changes the
+    game for safety-critical certs. Aviation and MedTech can finally use vanilla Linux.'
+  time_ago: 5 hours ago
+  user: academic_pauper
+  votes: 90
+- comments:
+  - text: To be fair, 2 million of those C lines were auto-generated headers for obscure
+      architectures that got dropped in 7.0.
+    time_ago: 5 hours ago
+    user: sloc_counter
+    votes: 60
+  - comments:
+    - comments:
+      - text: I prefer APL.
+        time_ago: 2 hours ago
+        user: code_golfer
+        votes: 4
+      text: That's what the `?` operator is for. Have you written Rust since 2018?
+      time_ago: 4 hours ago
+      user: rust_pro
+      votes: 80
+    text: Rust is verbose though. `Ok(v) => v, Err(e) => return Err(e.into())` is
+      everywhere.
+    time_ago: 5 hours ago
+    user: code_golfer
+    votes: 12
+  text: "Can we talk about the diff stats? \n`+8,402,100` lines of Rust.\n`-14,200,511`\
+    \ lines of C.\n\nThat's a ~40% reduction in code size. Expressiveness matters."
+  time_ago: 6 hours ago
+  user: torvalds_fan
+  votes: 200
+- comments:
+  - text: Too soon.
+    time_ago: 1 hour ago
+    user: google_dev
+    votes: 25
+  text: So what's next? Linux 8.0 written in Carbon? Haha just kidding.
+  time_ago: 2 hours ago
+  user: future_seer
+  votes: 10
+- comments:
+  - text: C++ is a bad language. It solves the wrong problems poorly. Good riddance.
+    time_ago: 5 hours ago
+    user: linus_torvalds_sim
+    votes: 100
+  - comments:
+    - comments:
+      - text: Const generics fixed this in 2023. Catch up.
+        time_ago: 2 hours ago
+        user: rust_master
+        votes: 30
+      text: Template metaprogramming allows for zero-cost abstractions that traits
+        can't fully emulate yet.
+      time_ago: 3 hours ago
+      user: cpp_veteran
+      votes: -5
+    text: Why use C++ when you can use Rust? Genuine question.
+    time_ago: 4 hours ago
+    user: rust_student
+    votes: 5
+  text: Reverting C++26 modules support is a slap in the face. We had a working HAL
+    in C++.
+  time_ago: 6 hours ago
+  user: cpp_veteran
+  votes: -15
+- comments:
+  - comments:
+    - comments:
+      - text: Rust gives you both. That's the point.
+        time_ago: 1 hour ago
+        user: rust_champion
+        votes: 35
+      text: Security > Performance.
+      time_ago: 2 hours ago
+      user: openbsd_guy
+      votes: 10
+    text: And single-threaded network stack performance from 2010.
+    time_ago: 3 hours ago
+    user: security_researcher
+    votes: 45
+  text: Meanwhile, OpenBSD is still C. Simple, clean, audit-able C.
+  time_ago: 4 hours ago
+  user: openbsd_guy
+  votes: 20
+- comments:
+  - text: You still need to learn C to understand why we don't use it anymore.
+    time_ago: 50 minutes ago
+    user: senior_dev
+    votes: 120
+  - text: Yes. You also don't need to learn Latin, but it helps if you want to be
+      a doctor.
+    time_ago: 40 minutes ago
+    user: curmudgeon
+    votes: 40
+  text: I'm learning OS development in college right now. Does this mean I don't need
+    to learn C?
+  time_ago: 1 hour ago
+  user: new_grad_2034
+  votes: 50
+- comments:
+  - text: Works fine on my neural-link. You need at least 128GB RAM for the index
+      though. Standard dev machine specs.
+    time_ago: 4 hours ago
+    user: vscode_user
+    votes: 30
+  - text: RustRover II handles it flawlessly.
+    time_ago: 4 hours ago
+    user: jetbrains_fan
+    votes: 10
+  text: Does rust-analyzer actually work on the kernel repo now? Last time I checked
+    (2030), it ate 64GB of RAM and died.
+  time_ago: 5 hours ago
+  user: vim_user
+  votes: 42
+- comments:
+  - text: The kernel is GPLv2. The language is Apache/MIT. They can't take it away.
+    time_ago: 2 hours ago
+    user: legal_eagle
+    votes: 25
+  text: Rust is controlled by the Foundation, which is controlled by Big Tech. C belonged
+    to everyone (ISO). We just handed the kernel to the corporations.
+  time_ago: 3 hours ago
+  user: conspiracy_bob
+  votes: -8
+- comments:
+  - text: eBPF is still there, but the verifier is now formally proven. Also, you
+      can write eBPF programs in a subset of Rust.
+    time_ago: 3 hours ago
+    user: kernel_dev_x
+    votes: 22
+  text: With the kernel in Rust, is eBPF still a thing? Or do we just load sandboxed
+    WASM modules now?
+  time_ago: 4 hours ago
+  user: bpf_wizard
+  votes: 18
+- comments:
+  - text: Fuchsia isn't dead, it's just... resting. In the Google Graveyard.
+    time_ago: 1 hour ago
+    user: google_pm
+    votes: 30
+  text: Fuchsia died for this.
+  time_ago: 2 hours ago
+  user: fuchsia_survivor
+  votes: 55
+- comments:
+  - text: It's a fine-tuned version of Codex-Pro specialized on the kernel mailing
+      list archives. It mimics the coding style of kernel maintainers. It even adds
+      grumpy comments automatically.
+    time_ago: 5 hours ago
+    user: ml_researcher
+    votes: 60
+  text: What happened to the Rust-for-Linux Bot? It wrote the slab allocator?
+  time_ago: 6 hours ago
+  user: random_student
+  votes: 5
+- comments:
+  - text: No, `Kconfig` is still there, but it generates feature flags for Cargo.
+      `make menuconfig` wraps `cargo config-gui`.
+    time_ago: 4 hours ago
+    user: kbuild_maintainer
+    votes: 35
+  text: '`Kbuild: remove gcc support` -> Does this mean `make menuconfig` is gone?
+    Do I have to edit `Cargo.toml` to configure my kernel?'
+  time_ago: 5 hours ago
+  user: make_user
+  votes: 20
+- text: '1991: Linux 0.01 (C)
+
+    2021: Rust support added
+
+    2034: Pure Rust
+
+
+    It took 13 years to take over. Faster than I expected.'
+  time_ago: 1 hour ago
+  user: history_buff
+  votes: 40
+- comments:
+  - text: Better a soundness hole in one driver than a buffer overflow in the network
+      stack.
+    time_ago: 10 minutes ago
+    user: realist
+    votes: 12
+  text: I give it a week before someone finds a soundness hole in the `unsafe` block
+    of the NVMe driver.
+  time_ago: 30 minutes ago
+  user: pessimist
+  votes: 5
+domain: kernel.org
+id: '90100045'
+num_comments: 156
+points: 402
+rank: 2
+time_ago: 6 hours ago
+title: A 100% Rust kernel is now upstream in Linux 7.4
+url: https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/log/?h=v7.4-rust
+user: rust_evangelist

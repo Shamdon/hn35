@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jepsen: NATS 4.2</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&family=Lato:ital,wght@0,400;0,700;0,900;1,400&display=swap');
+
+        body {
+            font-family: 'Lato', sans-serif;
+            line-height: 1.7;
+            color: #222;
+            margin: 0;
+            padding: 0;
+            background-color: #fcfcfc;
+        }
+
+        header {
+            padding: 2rem 5%;
+            border-bottom: 1px solid #eee;
+            margin-bottom: 3rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 900;
+            letter-spacing: -0.5px;
+            color: #333;
+            text-decoration: none;
+            text-transform: lowercase;
+        }
+
+        nav a {
+            margin-left: 20px;
+            text-decoration: none;
+            color: #666;
+            font-size: 0.95rem;
+        }
+
+        nav a:hover {
+            color: #d00;
+        }
+
+        main {
+            max-width: 48rem;
+            margin: 0 auto;
+            padding: 0 1rem 4rem 1rem;
+        }
+
+        h1 {
+            font-size: 2.8rem;
+            margin-bottom: 0.5rem;
+            color: #111;
+            letter-spacing: -1px;
+        }
+
+        h2 {
+            margin-top: 3rem;
+            font-size: 1.6rem;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 0.5rem;
+        }
+
+        h3 {
+            margin-top: 2rem;
+            font-size: 1.3rem;
+        }
+
+        .meta {
+            color: #888;
+            font-style: italic;
+            margin-bottom: 2rem;
+            display: block;
+        }
+
+        p {
+            margin-bottom: 1.5rem;
+            text-align: justify;
+        }
+
+        code {
+            font-family: 'Fira Code', monospace;
+            background: #f0f0f0;
+            padding: 2px 4px;
+            border-radius: 3px;
+            font-size: 0.9em;
+        }
+
+        pre {
+            background: #f4f4f4;
+            padding: 1.5rem;
+            overflow-x: auto;
+            border-radius: 4px;
+            font-family: 'Fira Code', monospace;
+            font-size: 0.85rem;
+            border: 1px solid #e0e0e0;
+        }
+
+        .img-placeholder {
+            width: 100%;
+            height: 300px;
+            background-color: #f9f9f9;
+            border: 1px solid #ddd;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 2rem 0;
+            color: #555;
+            font-family: 'Fira Code', monospace;
+            position: relative;
+        }
+
+        /* Simulating a graph */
+        .graph-line {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: repeating-linear-gradient(
+                45deg,
+                transparent,
+                transparent 10px,
+                #f0f0f0 10px,
+                #f0f0f0 20px
+            );
+        }
+
+        .graph-annotation {
+            z-index: 2;
+            background: white;
+            padding: 10px;
+            border: 1px solid #ccc;
+            box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+        }
+
+        blockquote {
+            border-left: 4px solid #d00;
+            margin: 0;
+            padding-left: 1.5rem;
+            color: #555;
+            font-style: italic;
+        }
+
+        .sidebar {
+            float: right;
+            width: 200px;
+            margin-left: 2rem;
+            background: #fff;
+            padding: 1rem;
+            border: 1px solid #eee;
+            font-size: 0.85rem;
+        }
+
+        .sidebar ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .sidebar li {
+            margin-bottom: 0.5rem;
+        }
+
+        .sidebar a {
+            text-decoration: none;
+            color: #d00;
+        }
+
+        footer {
+            text-align: center;
+            padding: 3rem;
+            color: #999;
+            font-size: 0.9rem;
+            border-top: 1px solid #eee;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <a href="/" class="logo">jepsen</a>
+    <nav>
+        <a href="#">Analyses</a>
+        <a href="#">Services</a>
+        <a href="#">Talks</a>
+        <a href="#">Training</a>
+        <a href="#">About</a>
+    </nav>
+</header>
+
+<main>
+    <h1>NATS 4.2</h1>
+    <span class="meta">by Kyle Kingsbury on October 12, 2034</span>
+
+    <div class="sidebar">
+        <strong>Contents</strong>
+        <ul>
+            <li><a href="#intro">Introduction</a></li>
+            <li><a href="#claims">Claims</a></li>
+            <li><a href="#test">Test Design</a></li>
+            <li><a href="#results">Results</a></li>
+            <li><a href="#discussion">Discussion</a></li>
+        </ul>
+    </div>
+
+    <p id="intro">
+        It has been five years since our last analysis of NATS, version 3.0 (codenamed "Matterhorn"), where we discovered that the system's definition of "exactly-once" delivery relied on a proprietary interpretation of the integer "one." Today, we look at NATS 4.2.
+    </p>
+
+    <p>
+        NATS 4.2 introduces the new <strong>PlasmaStream</strong> persistence engine, which replaces the deprecated JetStream. PlasmaStream utilizes "Probabilistic Acknowledgment Entanglement" (PAE) to achieve what the marketing materials describe as "Hyper-Linearizability."
+    </p>
+
+    <p>
+        This analysis was performed using Jepsen 0.45.2, running on a cluster of 5 Debian 18 nodes, connected via a simulated Starlink v4 mesh network with variable latency injection.
+    </p>
+
+    <h2 id="claims">Claims</h2>
+    <p>
+        The NATS 4.2 documentation states:
+    </p>
+
+    <blockquote>
+        "By leveraging LLM-based intent prediction, NATS 4.2 can acknowledge a message before the publisher has fully formed the thought of sending it. This allows for negative latency and 100% durability, assuming the AI's prediction of your business logic holds true."
+    </blockquote>
+
+    <p>
+        We were curious how this system would behave under network partitions, specifically when the AI predictor hallucinates a transaction commit that never occurred on the leader.
+    </p>
+
+    <h2 id="test">The Test</h2>
+
+    <p>
+        We modeled a simple banking system where clients transfer integers between accounts. We utilized the standard Jepsen <code>bank</code> test, modified for NATS PlasmaStream streams.
+    </p>
+
+    <pre><code>(def nemesis
+  (nemesis/compose
+    {#{:start :stop} (nemesis/partition-random-halves)
+     #{:start :stop} (nemesis/clock-scrambler :max-skew-ms 60000)}))</code></pre>
+
+    <p>
+        We also introduced a new nemesis, <code>nemesis.gaslight</code>, which intercepts NATS <code>PUBACK</code> frames and replaces them with encouraging emojis, intended to soothe the client application into believing the data is safe.
+    </p>
+
+    <h2 id="results">Results</h2>
+    
+    <p>
+        In normal operation, NATS 4.2 performs admirably, achieving throughputs of 40 million messages per second, largely because it discards the payload and transmits only a hash of the user's intent.
+    </p>
+
+    <p>
+        However, upon isolating the primary node and introducing a 5-second clock skew, we observed significant anomalies.
+    </p>
+
+    <div class="img-placeholder">
+        <div class="graph-line"></div>
+        <div class="graph-annotation">
+            <strong>Figure 1:</strong>
+            Red dots indicate acknowledged writes.<br>
+            The void indicates where the data went.<br>
+            (Lost: 45,912 / Acked: 45,912)
+        </div>
+    </div>
+
+    <p>
+        As shown in Figure 1, during the partition, NATS 4.2 continued to acknowledge writes on both sides of the network split. The new "Optimistic Merge" strategy attempts to reconcile these divergent histories by asking ChatGPT-9 to write a poem about the two datasets merging. While the poem was structurally sound, the account balances were not.
+    </p>
+
+    <h3>The "Schrödinger's Packet" Problem</h3>
+    <p>
+        We found that if a consumer crashes while processing a message, NATS 4.2 enters a state of "Ephemeral Durability." The message exists in the logs, but cannot be read until an observer collapses the wavefunction. In our tests, 14% of messages entered this state and were eventually garbage collected by the background entropy thread.
+    </p>
+
+    <pre><code>:type :info,
+:f :read,
+:value nil,
+:error "Message exists only in a parallel timeline. Please upgrade to NATS Enterprise for multiverse routing."</code></pre>
+
+    <h2 id="discussion">Discussion</h2>
+
+    <p>
+        NATS 4.2 is a blazing fast messaging system, provided your definition of "message" is flexible. The new PlasmaStream architecture offers impressive theoretical guarantees, but in practice, the reliance on AI-based intent prediction leads to a consistency model we are calling <strong>"Vibes-Based Consistency."</strong>
+    </p>
+
+    <p>
+        We reached out to the NATS maintainers (now a sentient DAO). They responded:
+    </p>
+
+    <blockquote>
+        "Jepsen's reliance on 'linear time' and 'objective reality' is an outdated construct. NATS 4.2 is designed for the post-truth era of distributed computing. If the cluster *feels* consistent, it is."
+    </blockquote>
+
+    <p>
+        <em>Jepsen advises users to employ NATS 4.2 only for data they are emotionally prepared to lose, or for communicating with alternate dimensions.</em>
+    </p>
+
+    <div class="warning" style="background: #fff3cd; border: 1px solid #ffeeba; padding: 1rem; border-radius: 4px; margin-top: 2rem;">
+        <strong>Update 2034-10-14:</strong> The NATS team has released patch 4.2.1, which patches the message loss issue by disabling the <code>ACK</code> protocol entirely.
+    </div>
+
+</main>
+
+<footer>
+    &copy; 2013-2034 Jepsen, LLC. <br>
+    "Everything is broken, and it's okay."
+</footer>
+
+</body>
+</html>

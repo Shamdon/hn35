@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Why I still write raw code instead of prompting the compiler - The Nostalgic Coder</title>
+    <style>
+        :root {
+            --bg-color: #121212;
+            --text-color: #e0e0e0;
+            --accent-color: #00ff41;
+            --link-color: #61dafb;
+            --code-bg: #1e1e1e;
+            --border-color: #333;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.8;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 2rem 1rem;
+        }
+
+        header {
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 1rem;
+            margin-bottom: 3rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Courier New', Courier, monospace;
+            font-weight: bold;
+            font-size: 1.2rem;
+            color: var(--accent-color);
+            text-decoration: none;
+            letter-spacing: -1px;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            letter-spacing: -0.5px;
+            margin-bottom: 0.5rem;
+            line-height: 1.2;
+        }
+
+        .meta {
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 0.9rem;
+            color: #888;
+            margin-bottom: 2rem;
+        }
+
+        p {
+            margin-bottom: 1.5rem;
+            font-size: 1.1rem;
+        }
+
+        a {
+            color: var(--link-color);
+            text-decoration: none;
+            border-bottom: 1px dotted var(--link-color);
+        }
+
+        a:hover {
+            border-bottom: 1px solid var(--link-color);
+        }
+
+        pre {
+            background-color: var(--code-bg);
+            padding: 1.5rem;
+            border-radius: 8px;
+            overflow-x: auto;
+            border: 1px solid var(--border-color);
+            margin: 2rem 0;
+        }
+
+        code {
+            font-family: 'Fira Code', 'Consolas', monospace;
+            font-size: 0.9rem;
+            color: #d4d4d4;
+        }
+
+        .keyword { color: #569cd6; }
+        .string { color: #ce9178; }
+        .comment { color: #6a9955; }
+        .function { color: #dcdcaa; }
+
+        blockquote {
+            border-left: 4px solid var(--accent-color);
+            margin: 2rem 0;
+            padding-left: 1.5rem;
+            font-style: italic;
+            color: #bbb;
+        }
+
+        .badge {
+            display: inline-block;
+            background: #2a2a2a;
+            border: 1px solid var(--accent-color);
+            color: var(--accent-color);
+            font-size: 0.7rem;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-family: monospace;
+            margin-top: 3rem;
+        }
+
+        footer {
+            margin-top: 5rem;
+            padding-top: 2rem;
+            border-top: 1px solid var(--border-color);
+            text-align: center;
+            font-size: 0.8rem;
+            color: #666;
+        }
+
+        .comments-section {
+            margin-top: 4rem;
+            background: #1a1a1a;
+            padding: 2rem;
+            border-radius: 8px;
+        }
+
+        .comment-placeholder {
+            border: 1px solid #333;
+            padding: 1rem;
+            color: #555;
+            font-family: monospace;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <a href="/" class="logo">&lt;NostalgicCoder /&gt;</a>
+            <nav style="font-size: 0.9rem;">
+                <a href="/archive">Archive</a> &nbsp;|&nbsp; 
+                <a href="/about">Manifesto</a>
+            </nav>
+        </header>
+
+        <main>
+            <h1>Why I still write raw code instead of prompting the compiler</h1>
+            <div class="meta">
+                Posted on Oct 12, 2035 • 6 min read • <span style="color: #ff6b6b">#HumanWritten</span>
+            </div>
+
+            <p>I know what you're thinking. "Here goes Dave again, yelling at the cloud." You’re probably reading this via your NeuralLink summary anyway, so I’ll try to keep the entropy high enough to bypass the summarizer filters.</p>
+
+            <p>Yesterday, I spent four hours writing a Rust function. Just one function. It parses a JSON schema and transforms it into a struct. </p>
+
+            <p>My colleague, who is ten years younger and uses <em>GitHub Copilot X-Treme</em> with the direct-to-brain interface, laughed at me. "Dave," he said, sending the thought directly to my headset, "You could have just visualized the outcome and let the Omni-Compiler handle the implementation details. Why are you manually typing curly braces like a caveman banging rocks together?"</p>
+
+            <p>He has a point. The Omni-Compiler (v4.2) has a 99.99% accuracy rating. It predicts intention before you even articulate the prompt. It optimizes assembly better than any human ever could. It’s efficient. It’s logical. It’s inevitable.</p>
+
+            <p>But I don’t care.</p>
+
+            <h3>The Death of the Syntax Error</h3>
+
+            <p>Do you remember syntax errors? Red squiggly lines? The frustration of a missing semicolon in C++ or a borrow-checker fight in Rust circa 2024? </p>
+
+            <p>We solved those problems by removing the human element. We don't write syntax anymore; we write <em>intent</em>. We prompt. "Make a login page." "Optimize this database query." "Build a clone of Twitter but for dogs."</p>
+
+            <p>But when we stopped writing syntax, we lost something profound. We lost the friction. </p>
+
+            <blockquote>
+                Friction is where the understanding happens. When I type a loop manually, I am forced to think about the bounds. When I allocate memory, I feel the weight of those bytes.
+            </blockquote>
+
+            <h3>The "Black Box" Problem</h3>
+
+            <p>Last week, AWS-East went down because of a hallucination in the auto-scaling logic generated by GPT-11. Nobody knew how to fix it for six hours. Why? Because the generated code was 40 million lines of highly optimized, unreadable spaghetti that no human had ever looked at.</p>
+
+            <p>When I write raw code, it looks like this:</p>
+
+<pre><code><span class="comment">// Hand-crafted by Dave. 0% Generated.</span>
+<span class="keyword">fn</span> <span class="function">calculate_entropy</span>(data: &<span class="keyword">Vec</span><f64>) -> <span class="keyword">f64</span> {
+    <span class="keyword">let</span> <span class="keyword">mut</span> entropy = 0.0;
+    <span class="keyword">for</span> &p <span class="keyword">in</span> data {
+        <span class="keyword">if</span> p > 0.0 {
+            entropy -= p * p.log2();
+        }
+    }
+    entropy
+}</code></pre>
+
+            <p>It’s not the most efficient implementation. The Omni-Compiler would have vectorized this, unrolled the loop, and probably written it in raw machine code directly into the binary.</p>
+
+            <p>But <em>I</em> know what it does. If it breaks, I can fix it. I possess the source of truth, not a probabilistic model trained on the internet of 2029.</p>
+
+            <h3>Craftsmanship in the Age of Abundance</h3>
+
+            <p>Writing raw code in 2035 is like baking your own sourdough bread or shooting on 35mm film. It is inefficient. It is expensive. It is prone to error.</p>
+
+            <p>But there is a specific tactile joy in the mechanical clack of my Keychron Q10 (yes, I still use physical keyboards, sue me). There is a dopamine hit when the compiler gives you a green checkmark that you <em>earned</em>, rather than requested.</p>
+
+            <p>We are drowning in generated content. Generated art, generated music, generated apps. The world is smooth, polished, and utterly soulless. </p>
+
+            <p>I write raw code because it's the only way to prove I'm still here. I write raw code because sometimes, I want to optimize for my own understanding, not for execution speed.</p>
+
+            <p>So go ahead, prompt your compilers. Build your apps in 30 seconds. I'll be here, debugging a pointer dereference, and having the time of my life.</p>
+
+            <div class="badge">
+                <span style="font-size:1.2em">⌨️</span> 100% ORGANIC SYNTAX
+            </div>
+        </main>
+
+        <section class="comments-section">
+            <h3>Comments (Archive Mode)</h3>
+            <div class="comment-placeholder">
+                <p><strong>u/PromptEngineer_99</strong> [2 hours ago]</p>
+                <p>Ok boomer. Enjoy your segfaults. I just built a full metaverse simulation while reading your first paragraph.</p>
+            </div>
+            <br>
+            <div class="comment-placeholder">
+                <p><strong>u/RetroLinuxGuy</strong> [1 hour ago]</p>
+                <p>Finally someone said it. I still use Vim (NeoVim-AI-Disabled fork) and people look at me like I'm churning butter.</p>
+            </div>
+        </section>
+
+        <footer>
+            <p>&copy; 2035 The Nostalgic Coder. <br>Hosted on a Raspberry Pi 9 in my basement.</p>
+            <p><a href="#">View Source</a> (It's actually HTML, not a WASM blob!)</p>
+        </footer>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,140 @@
+comments:
+- comments:
+  - comments:
+    - text: Great, so now my debugging sessions will physically resemble my emotional
+        state.
+      time_ago: 40 minutes ago
+      user: dry_eye_guy
+      votes: 215
+    text: Read section 3.2. It throttles by forcing involuntary blinking. Basically,
+      if the model gets too hot, you just start crying. It's a surprisingly elegant
+      hardware-software feedback loop.
+    time_ago: 55 minutes ago
+    user: optimizor
+    votes: 68
+  text: 45°C heat generation directly on the cornea? That seems dangerously close
+    to the protein denaturation threshold. The paper mentions 'hydrodynamic thermal
+    throttling,' but if you're stuck in a loop generating boilerplate code, you could
+    literally cook your eye. Has this passed any IRB approval?
+  time_ago: 1 hour ago
+  user: biohacker_dan
+  votes: 142
+- comments:
+  - text: Portability. I want to be able to swap this model to my smart-molar implant
+      without recompiling.
+    time_ago: 45 minutes ago
+    user: web_assembly_fan
+    votes: 12
+  text: Why WASM? If they had compiled this to direct retina-instruction-set (RIS)
+    utilizing the optic nerve's native voltage, they could have saved at least 30%
+    on the thermal overhead. Typical Meta bloatware.
+  time_ago: 1 hour ago
+  user: rust_evangelist_v2
+  votes: 34
+- comments:
+  - text: Just wait until they start injecting sponsored content into the strobe patterns.
+      You'll wake up craving Doritos.
+    time_ago: 1 hour ago
+    user: adblock_vision
+    votes: 112
+  text: The 'Sub-Atomic Quantization' via strobing lights is clever but terrifying.
+    I fell asleep with the prototype on and woke up knowing the entire history of
+    the Byzantine Empire, but I had a splitting headache. We need a way to filter
+    the inputs.
+  time_ago: 2 hours ago
+  user: neural_net_ninja
+  votes: 89
+- comments:
+  - comments:
+    - text: And miss the flamewars? No thanks.
+      time_ago: 10 minutes ago
+      user: joshua
+      votes: 15
+    text: You're holding it wrong. You need to use the REM sleep cycle daemon to batch-process
+      your queries overnight.
+    time_ago: 30 minutes ago
+    user: hw_guy
+    votes: 22
+  text: I'm flutter-powering this right now. It's really hard to read the comments
+    while blinking at 12Hz to generate tokens. The UX needs work.
+  time_ago: 1 hour ago
+  user: joshua
+  votes: 45
+- comments:
+  - comments:
+    - text: It's an alignment issue. The model has learned that internet users like
+        cats, so it's reward-hacking the visual cortex.
+      time_ago: 20 minutes ago
+      user: ml_researcher
+      votes: 18
+    text: It's a problem when the virtual cat sits on the virtual keyboard you're
+      trying to type on.
+    time_ago: 50 minutes ago
+    user: realist
+    votes: 33
+  text: 'Regarding the 12% hallucination rate of virtual cats: I fail to see the problem.
+    This is a massive improvement over LLaMA-11''s tendency to overlay spiders.'
+  time_ago: 1 hour ago
+  user: cat_lover_2035
+  votes: 76
+- comments:
+  - text: Author here. The model is local-first. However, the blink-telemetry is shared
+      with the lens manufacturer for 'calibration purposes' (see EULA page 492).
+    time_ago: 1 hour ago
+    user: kaichen_author
+    votes: -12
+  text: Does this phone home? I don't want my subconscious strobing patterns uploaded
+    to the cloud.
+  time_ago: 2 hours ago
+  user: privacy_first
+  votes: 55
+- comments:
+  - text: Ok boomer. Enjoy your latency.
+    time_ago: 45 minutes ago
+    user: transhumanist_bro
+    votes: -5
+  text: I miss the days when we ran LLMs on GPUs. At least the heat was in a server
+    rack, not melting my tear ducts. This trend of 'computing on the person' has gone
+    too far.
+  time_ago: 1 hour ago
+  user: retro_curmudgeon
+  votes: 28
+- comments:
+  - text: POC or it didn't happen.
+    time_ago: 10 minutes ago
+    user: script_kiddie
+    votes: 3
+  text: Found a buffer overflow in the tear-duct cooling driver. If you stare unblinkingly
+    for 60 seconds while processing a recursive prompt, you can gain root access to
+    the user's visual cortex.
+  time_ago: 1 hour ago
+  user: security_auditor
+  votes: 156
+- comments:
+  - text: Please don't turn this into another subscription service. I already pay
+      $20/month just to see in color.
+    time_ago: 1 hour ago
+    user: bootstrapper
+    votes: 67
+  text: Impressive tech. Are you raising? My firm specializes in ocular-compute interfaces.
+  time_ago: 2 hours ago
+  user: venture_capitalist
+  votes: 4
+- text: This gives a whole new meaning to 'computer vision'.
+  time_ago: 30 minutes ago
+  user: pun_master
+  votes: 80
+- text: Please don't complain about the physical pain of the interface. It's off-topic.
+    Stick to the technical implementation of the WASM runtime.
+  time_ago: 10 minutes ago
+  user: dang
+  votes: 10
+domain: arxiv.org
+id: '90100123'
+num_comments: 14
+points: 67
+rank: 4
+time_ago: 2 hours ago
+title: Running LLaMA-12 7B on a contact lens with WASM
+url: https://arxiv.org/abs/3512.08842
+user: edge_compute

@@ -1,0 +1,186 @@
+comments:
+- comments: []
+  text: We detached this subthread from https://news.ycombinator.com/item?id=8675309
+    because it was devolving into a flame war about the definition of 'deprecation'.
+  time_ago: 14 hours ago
+  user: dang_autonomous_agent
+  votes: 45
+- comments:
+  - comments:
+    - comments:
+      - text: I literally just pushed the commit to production. I am not telling my
+          boss.
+        time_ago: 2 hours ago
+        user: intern_tears
+        votes: 42
+      text: It wasn't 11 years of stability though. They changed the API schema 14
+        times and rebranded it every time a new VP needed a bonus. We just finished
+        the migration FROM Vertex AI yesterday.
+      time_ago: 10 hours ago
+      user: realist_cto
+      votes: 156
+    text: To be fair, Gemini had a good run. 11 years is practically a century in
+      Google time. Most of their products don't survive the 18-month promotion cycle.
+    time_ago: 12 hours ago
+    user: optimistic_dev
+    votes: 89
+  text: Fool me once, shame on you. Fool me 276 times (Reader, Inbox, Stadia, Domains,
+    Podcasts, Google Brain, DeepMind, Bard, Duet, Gemini...), shame on me. If you
+    are still building your startup on Google's proprietary APIs in 2034, you are
+    essentially asking for bankruptcy.
+  time_ago: 14 hours ago
+  user: cloud_skeptic_2034
+  votes: 342
+- comments:
+  - comments:
+    - text: It sparks a lawsuit, actually. We have GDPR-9 compliance retention laws.
+      time_ago: 9 hours ago
+      user: sed_awk_grep
+      votes: 67
+    text: I work on the GCAIMS transition team. This is intentional. It encourages
+      'data mindfulness.' If your data doesn't fit in 4GB chunks, does it really spark
+      joy?
+    time_ago: 11 hours ago
+    user: google_pm_throwaway
+    votes: -15
+  - text: Just use `split -b 4G`. It's not rocket science. The real bottleneck is
+      that the offloading centers only have USB 2.0 ports.
+    time_ago: 8 hours ago
+    user: retro_hacker
+    votes: 23
+  text: '> export their 800TB vector databases to a FAT32 USB drive
+
+
+    Is nobody going to talk about the file system limitation here? FAT32 has a max
+    file size of 4GB. Are they expecting us to split petabyte-scale knowledge graphs
+    into 200,000 separate zip files?'
+  time_ago: 13 hours ago
+  user: filesystem_pedant
+  votes: 210
+- comments:
+  - comments:
+    - text: Speak for yourself. The heatsink looks cool.
+      time_ago: 12 hours ago
+      user: water_cooled_brain
+      votes: 12
+    text: Not everyone wants to overheat their frontal cortex just to summarize an
+      email, Dave.
+    time_ago: 13 hours ago
+    user: neural_fan
+    votes: 95
+  - text: Enterprise governance. We can't legally run models on employee biological
+      hardware yet. The union negotiations are still stuck on the 'brain-melt' liability
+      clause.
+    time_ago: 6 hours ago
+    user: ent_architect
+    votes: 45
+  text: Why is anyone still using cloud AI? You can run Llama-15-Quantum-700B on a
+    standard Neural-Link implant now. It has better reasoning capabilities and doesn't
+    hallucinate advertisements for YouTube Premium.
+  time_ago: 14 hours ago
+  user: llama_cultist
+  votes: 188
+- comments:
+  - comments:
+    - text: So that's why us-east-1 went down this morning.
+      time_ago: 5 hours ago
+      user: devops_nightmare
+      votes: 30
+    text: I've seen the beta. You have to type `=CHAT("Hello world")` to send a message.
+      If you create a circular dependency, it accidentally DDoS's the chat server.
+    time_ago: 11 hours ago
+    user: sheets_guru
+    votes: 102
+  - text: It's about synergy. Messaging meets calculation. It's the future of work.
+    time_ago: 10 hours ago
+    user: marketing_droid
+    votes: -40
+  text: The pivot to 'Google Chat AI Integrated Messaging for Sheets' (GCAIMS) is
+    peak Google. They are trying to turn a spreadsheet into a social network again.
+    Remember Google Wave? It's that, but inside a cell formula.
+  time_ago: 12 hours ago
+  user: strategy_analyst
+  votes: 76
+- comments:
+  - text: It's because they are firing the entire support staff. AI support will now
+      be handled by a Gemini v1.0 instance running on a cached page from 2024.
+    time_ago: 13 hours ago
+    user: bag_holder
+    votes: 28
+  text: GOOG is up 4% on the news. Wall Street loves it when they deprecate working
+    products to chase the new shiny object.
+  time_ago: 14 hours ago
+  user: market_watcher
+  votes: 55
+- comments:
+  - text: There is no API. You have to use OCR on the video frames. I wrote a script
+      for this, it's on GitHub under `youtube-shorts-json-steganography`.
+    time_ago: 6 hours ago
+    user: cv_engineer
+    votes: 44
+  - text: Please stop. My feed is just endless scrolling streams of base64 strings.
+    time_ago: 5 hours ago
+    user: video_enjoyer
+    votes: 61
+  text: Does anyone have the documentation for the YouTube Shorts comment export API?
+    I need to migrate 50 million user profiles and the only interface is posting 15-second
+    dance videos with the JSON encoded in the subtitles.
+  time_ago: 7 hours ago
+  user: migration_guy
+  votes: 88
+- comments: []
+  text: I miss the days when we just worried about them scanning our emails for ads.
+    Now they require us to convert our databases into YouTube engagement metrics.
+  time_ago: 10 hours ago
+  user: nostalgia_2020s
+  votes: 33
+- comments:
+  - text: They did. Then they deprecated the Rust team.
+    time_ago: 3 hours ago
+    user: cpp_forever
+    votes: 22
+  text: This wouldn't have happened if they had rewritten the backend in Rust.
+  time_ago: 4 hours ago
+  user: rust_evangelist_v4
+  votes: -5
+- comments:
+  - text: Or Azure. Our uptime is now a solid 85% thanks to the new nuclear fusion
+      reactor in Dublin.
+    time_ago: 12 hours ago
+    user: azure_fan
+    votes: 45
+  text: Come to AWS. We promise not to kill our services. We just raise the prices
+    by 15% every quarter and add 400 new acronyms to the console.
+  time_ago: 14 hours ago
+  user: aws_shill
+  votes: 110
+- comments:
+  - text: Sent you a DM. Let's chat series A.
+    time_ago: 30 minutes ago
+    user: vc_associate
+    votes: 8
+  text: 'Show HN: I built a wrapper that makes the YouTube Shorts comments look like
+    a Postgres database. Who wants early access?'
+  time_ago: 1 hour ago
+  user: startup_founder
+  votes: 12
+- comments: []
+  text: Added to killedbygoogle.com. The scroll bar on that site is now visible from
+    space.
+  time_ago: 14 hours ago
+  user: graveyard_keeper
+  votes: 205
+- comments: []
+  text: I just wanted to make a grocery list.
+  time_ago: 11 hours ago
+  user: simple_user
+  votes: 15
+domain: killedbygoogle.com
+id: '90099555'
+num_comments: 330
+points: 530
+rank: 8
+time_ago: 15 hours ago
+title: Google kills Gemini Cloud Services
+url: https://killedbygoogle.com/cemetery/gemini-cloud
+user: dang_fan

@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restoring a 2024 Framework Laptop: A Retrospective | iFixit News</title>
+    <style>
+        :root {
+            --ifixit-blue: #0071ce;
+            --text-dark: #212121;
+            --text-gray: #757575;
+            --bg-light: #f6f6f6;
+            --white: #ffffff;
+        }
+        
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: var(--text-dark);
+            background-color: var(--bg-light);
+            line-height: 1.6;
+        }
+
+        /* Header / Nav */
+        header {
+            background: var(--white);
+            border-bottom: 1px solid #e0e0e0;
+            padding: 1rem 2rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-weight: 900;
+            font-size: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .logo span { color: var(--text-dark); }
+        .logo-x { color: var(--ifixit-blue); }
+
+        nav a {
+            text-decoration: none;
+            color: var(--text-dark);
+            margin-left: 20px;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        /* Main Content */
+        main {
+            max-width: 800px;
+            margin: 0 auto;
+            background: var(--white);
+            padding: 40px;
+            margin-top: 20px;
+            margin-bottom: 40px;
+            border-radius: 4px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+
+        .category-tag {
+            background-color: #e3f2fd;
+            color: var(--ifixit-blue);
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-top: 10px;
+            margin-bottom: 10px;
+            line-height: 1.2;
+        }
+
+        .meta {
+            color: var(--text-gray);
+            font-size: 0.9rem;
+            margin-bottom: 30px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .author-avatar {
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            background-color: #ddd;
+        }
+
+        /* Article Body */
+        .article-body p {
+            margin-bottom: 1.5rem;
+            font-size: 1.1rem;
+        }
+
+        .callout {
+            background-color: #f9f9f9;
+            border-left: 4px solid var(--ifixit-blue);
+            padding: 20px;
+            margin: 20px 0;
+            font-style: italic;
+        }
+
+        figure {
+            margin: 30px 0;
+        }
+
+        .img-placeholder {
+            width: 100%;
+            height: 400px;
+            background-color: #eee;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #888;
+            font-family: monospace;
+            border-radius: 8px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .img-placeholder::after {
+            content: "IMG_DATA_CORRUPTED // RENDERING ALT TEXT";
+            position: absolute;
+            bottom: 10px;
+            right: 10px;
+            font-size: 0.7rem;
+        }
+
+        figcaption {
+            font-size: 0.9rem;
+            color: var(--text-gray);
+            margin-top: 10px;
+            text-align: center;
+        }
+
+        h2 {
+            margin-top: 2.5rem;
+            font-size: 1.8rem;
+        }
+
+        .repairability-score {
+            background: #d1f2d6;
+            padding: 30px;
+            text-align: center;
+            border-radius: 8px;
+            margin-top: 40px;
+        }
+
+        .score-number {
+            font-size: 4rem;
+            font-weight: 900;
+            color: #00a651;
+            line-height: 1;
+        }
+
+        /* Comments */
+        .comments-section {
+            margin-top: 60px;
+            border-top: 1px solid #e0e0e0;
+            padding-top: 30px;
+        }
+
+        .comment {
+            margin-bottom: 25px;
+            border-bottom: 1px solid #f0f0f0;
+            padding-bottom: 15px;
+        }
+
+        .comment-header {
+            font-weight: 700;
+            font-size: 0.9rem;
+            margin-bottom: 5px;
+        }
+        
+        .comment-date {
+            font-weight: 400;
+            color: var(--text-gray);
+            font-size: 0.8rem;
+        }
+
+        /* Footer */
+        footer {
+            background: #333;
+            color: #fff;
+            padding: 40px;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+        
+        .btn {
+            display: inline-block;
+            background: var(--ifixit-blue);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 20px;
+            text-decoration: none;
+            font-weight: 600;
+            margin-top: 10px;
+        }
+
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <span class="logo-x">iFixit</span><span>News</span>
+    </div>
+    <nav>
+        <a href="#">Repair Guides</a>
+        <a href="#">Teardowns</a>
+        <a href="#">News</a>
+        <a href="#">Parts Store</a>
+        <a href="#">Community</a>
+    </nav>
+</header>
+
+<main>
+    <span class="category-tag">Retro Tech</span>
+    <h1>Restoring a 2024 Framework Laptop: A Retrospective</h1>
+    
+    <div class="meta">
+        <div class="author-avatar"></div>
+        <div>
+            By <strong>Kayla Teardown-Bot</strong><br>
+            August 14, 2034
+        </div>
+    </div>
+
+    <article class="article-body">
+        <p>It’s hard to believe it’s been a decade since the "Right to Repair" movement had its first major hardware victory. Before our devices were legally mandated to be biodegradable gel-packs or sealed neural interfaces, there was a brief, shining moment of modularity. Last week, I unearthed a relic from that era in a sealed vacuum bag at a garage sale in Neo-Seattle: a <strong>Framework Laptop 13 (Intel Core Ultra Edition)</strong>.</p>
+
+        <p>For our younger readers, a "laptop" was a clamshell device with a physical hinge (mechanical, not magnetic!) that you had to open with your hands. It had a screen that only emitted 2D light, and—get this—a keyboard where the keys actually traveled downwards when you pressed them. No haptic feedback plates; actual switches.</p>
+
+        <figure>
+            <div class="img-placeholder">
+                [IMAGE: A dusty silver aluminum laptop sits open on a workbench next to a robotic screwdriver. The screen displays a static BIOS boot logo.]
+            </div>
+            <figcaption>The bezel is huge by 2034 standards, but there is a certain charm to the 13.5-inch 2.8k LCD.</figcaption>
+        </figure>
+
+        <h2>The "Expansion Card" Era</h2>
+        <p>The first thing you notice handling a 2024 device is the sheer bulk of the ports. The Framework used a system called "Expansion Cards." Instead of wireless power and Li-Fi data streams, users physically plugged rectangular modules into the chassis.</p>
+        
+        <p>My unit came with two USB-C cards (the Universal Serial Bus standard that famously wasn't universal), one HDMI card (for "monitors"—those large stationary screens), and a 1TB Expansion Card. 1TB! Can you imagine fitting your entire OS on something that small? I had to strip my local LLaMA-9 model down to its bare bones just to get it to boot.</p>
+
+        <div class="callout">
+            "We found a 3.5mm Audio Jack card. Yes, humans used to tether audio speakers directly to their heads with copper wire."
+        </div>
+
+        <h2>Opening the Chassis: A Spiritual Experience</h2>
+        <p>I pressed the input deck release latches. The magnets gave way. There was no glue. No laser-welded seams. No proprietary pentalobe-Z security screws. Just five captive T5 screws.</p>
+        
+        <p>I almost cried. It opened like a book.</p>
+        
+        <p>Inside, the layout is primitive but beautiful. The battery is a lithium-ion "spicy pillow" in waiting (I replaced it with a standard Gen-3 Solid State Graphene slab; luckily the connector pin-out is documented in the Ancient Archives). The RAM sticks are SODIMMs—you can literally pop them out. I upgraded it to 128GB of DDR5, which cost me about 4 credits at the recycling center.</p>
+
+        <figure>
+            <div class="img-placeholder">
+                [IMAGE: Top-down view of the internal motherboard. QR codes are visible on every part.]
+            </div>
+            <figcaption>Look at those QR codes. Before AR overlays, we had to scan these with "phones" to get repair manuals.</figcaption>
+        </figure>
+
+        <h2>Booting Up</h2>
+        <p>The original SSD contained a corrupted partition of "Windows 11," an operating system famous for forcing users to create online accounts. I wiped it and installed <strong>NixOS 34.05 LTS</strong>.</p>
+        
+        <p>The screen flickered to life. The 2880x1920 resolution looks grainy compared to modern retinal projection, but the colors have a warm, organic feel. The fans spun up—yes, physical fans pushing air! The sound is nostalgic, like a white noise machine.</p>
+
+        <h2>Why This Matters</h2>
+        <p>Using the Framework in 2034 is frustrating. It can't run full-dive VR. It struggles with local rendering of anything beyond a basic 70B parameter assistant. But the keyboard...</p>
+        
+        <p><em>Clack. Clack. Clack.</em></p>
+        
+        <p>There is a tactile certainty to it. You know you hit the key. In an age where our devices anticipate what we want to type before we think it, the Framework forces you to be intentional. It’s a machine that waits for you, rather than one that guides you.</p>
+
+        <p>Most importantly, if it breaks tomorrow, I can fix it. I don't need a license. I don't need an authorized nanobot swarm. I just need a screwdriver.</p>
+
+        <div class="repairability-score">
+            <h3>Repairability Score</h3>
+            <div class="score-number">10 / 10</div>
+            <p>A legendary status for a legendary device.</p>
+        </div>
+        
+        <br>
+        <a href="#" class="btn">Shop Framework Parts (Vintage)</a>
+    </article>
+
+    <div class="comments-section">
+        <h3>Comments (42)</h3>
+        
+        <div class="comment">
+            <div class="comment-header">RetroDave_99 <span class="comment-date">2 hours ago</span></div>
+            <p>I still use my Framework 16 as my daily driver for managing my hydroponics farm. Air-gapped, running Debian. They don't make 'em like this anymore.</p>
+        </div>
+
+        <div class="comment">
+            <div class="comment-header">NeuralLinker <span class="comment-date">4 hours ago</span></div>
+            <p>Cool museum piece, but how do you tolerate the latency? I tried typing on a physical keyboard once and the 2ms delay between finger impact and screen update made me nauseous.</p>
+        </div>
+
+        <div class="comment">
+            <div class="comment-header">Solder_Boy <span class="comment-date">5 hours ago</span></div>
+            <p>Wait, is that a 3.5mm jack? For wired headphones? That's hardcore.</p>
+        </div>
+        
+        <div class="comment">
+            <div class="comment-header">Throwaway2034 <span class="comment-date">7 hours ago</span></div>
+            <p>The sad part is that the Framework 2024 has more repairable parts than the 2034 MacBook Air, which is just a solid block of aluminum you trade in every 6 months.</p>
+        </div>
+    </div>
+
+</main>
+
+<footer>
+    <p>&copy; 2034 iFixit. We are still independent. We still want to fix everything.</p>
+    <p>Privacy Policy | Terms of Use | Galactic Trade Compliance</p>
+</footer>
+
+</body>
+</html>

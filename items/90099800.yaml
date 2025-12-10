@@ -1,0 +1,263 @@
+comments:
+- comments:
+  - comments:
+    - comments:
+      - comments:
+        - text: Have you tried blinking off and on again?
+          time_ago: 1 hour ago
+          user: neural_hacker
+          votes: 34
+        text: I tried this. My left eye has disconnected from the server. Any fix?
+        time_ago: 2 hours ago
+        user: void_star
+        votes: 12
+      text: Agreed. I found a flag in `about:config` (yes, Firefox 114 still has it)
+        called `dom.visual_cortex.protection.enabled`. Set it to false. The headache
+        is excruciating but the colors are worth it.
+      time_ago: 4 hours ago
+      user: neural_hacker
+      votes: 45
+    - text: It's not just about you. Unshielded 5D projections can cause buffer overflows
+        in the visual cortex of anyone standing behind your monitor. It's passive
+        smoking for the mind.
+      time_ago: 3 hours ago
+      user: safety_first
+      votes: 22
+    text: This is typical nanny-state browser behavior. If I want to risk permanent
+      psychosis to view a hyper-tessellated fractal, that is my right as a user. The
+      W3C Safety Working Group has gone too far with the 'Sanity API'.
+    time_ago: 5 hours ago
+    user: hyper_monad
+    votes: 89
+  - comments:
+    - comments:
+      - text: Zig++ is the only way to handle 5D pointer arithmetic correctly.
+        time_ago: 2 hours ago
+        user: zig_zag
+        votes: 8
+      text: Rust is legacy tech. Move on.
+      time_ago: 4 hours ago
+      user: carbon_fanboy
+      votes: 15
+    text: This wouldn't happen if the visual cortex was rewritten in Rust. Memory
+      safety extends to sanity safety.
+    time_ago: 5 hours ago
+    user: rust_evangelist_2034
+    votes: -4
+  text: Can we please stop posting these 'unauthorized geometry' bypass scripts? The
+    cognitive hazard warning exists for a reason. Last week a junior dev on my team
+    tried to debug a 5D array without the safety goggles and now he only speaks in
+    prime numbers. It's an OSHA violation in most jurisdictions.
+  time_ago: 6 hours ago
+  user: tptacek_bot_v9
+  votes: 142
+- comments:
+  - comments:
+    - comments:
+      - text: My AI wrote the optimization layer and it says this is mathematically
+          optimal for 5D space. You just can't comprehend the sorting algorithm.
+        time_ago: 4 hours ago
+        user: gpt_gen_z
+        votes: -5
+      text: It's not about cost, it's about efficiency. This app allocates 60GB just
+        for the sanity-check buffer. It's lazy coding relying on AI co-pilots.
+      time_ago: 5 hours ago
+      user: frugal_compute
+      votes: 56
+    text: Memory is cheap. A 1PB SD card costs like 5 credits. Stop trying to run
+      modern web apps on hardware from the 2020s.
+    time_ago: 6 hours ago
+    user: web_apologist
+    votes: -10
+  - comments:
+    - comments:
+      - text: Source or it didn't happen.
+        time_ago: 1 hour ago
+        user: skeptic
+        votes: 12
+      - text: The source code fell into the event horizon. Sorry.
+        time_ago: 30 minutes ago
+        user: embedded_guy
+        votes: 45
+      text: I wrote a 5D renderer in 64kb of assembly on an Arduino One. It didn't
+        have textures, and it caused a small singularity in my lab, but it ran.
+      time_ago: 2 hours ago
+      user: embedded_guy
+      votes: 67
+    text: To be fair, simulating the 5th dimension requires exponential VRAM scaling.
+      128GB is actually quite impressive compression. Usually, you need a liquid-nitrogen
+      cooled H10000 cluster.
+    time_ago: 3 hours ago
+    user: hardware_historian
+    votes: 30
+  text: 128 GB VRAM required? Is this a joke? I remember when we could render a rotating
+    4D tesseract on an RTX 4090 with 24GB. The optimization in WebGPU 2.0 is atrocious.
+    They are just assuming everyone has a NeuralLink Pro or a quantum-cloud instance.
+  time_ago: 7 hours ago
+  user: bloat_police
+  votes: 98
+- comments:
+  - text: Sorry dang. Just feeling a bit woozy after the demo.
+    time_ago: 6 hours ago
+    user: newbie_dev
+    votes: 10
+  text: Please don't complain about the cognitive hazards in the comments. We have
+    a separate thread for medical emergencies.
+  time_ago: 7 hours ago
+  user: dang
+  votes: 50
+- comments:
+  - comments:
+    - text: 'Oh. Well, `z-index: 9999` doesn''t seem to fix it.'
+      time_ago: 4 hours ago
+      user: graphics_nerd
+      votes: 18
+    - text: You need to lock the mutex on the time stream. Use `Atomics.waitAsync`
+        but for entropy.
+      time_ago: 2 hours ago
+      user: physicist_steve
+      votes: 21
+    text: That's not artifacting. That's what future timelines look like. You're seeing
+      the frame before it's rendered.
+    time_ago: 5 hours ago
+    user: math_wiz
+    votes: 35
+  text: Does anyone else notice the artifacting on the w-axis when you bypass the
+    safety filter? It looks like the depth buffer is fighting with the temporal causality
+    loop.
+  time_ago: 6 hours ago
+  user: graphics_nerd
+  votes: 28
+- comments:
+  - comments:
+    - comments:
+      - text: Actually, we anonymize the brainwaves before feeding them to the aggregation
+          swarm.
+        time_ago: 2 hours ago
+        user: ad_tech_bro
+        votes: 5
+      text: It's for privacy. Google sells your brainwaves; Apple just keeps them
+        local.
+      time_ago: 3 hours ago
+      user: walled_garden
+      votes: -8
+    text: Classic Apple. Holding back the web since IE6 died. They insist on using
+      their proprietary Metal-Mind interface.
+    time_ago: 4 hours ago
+    user: apple_hater
+    votes: 40
+  - text: Can confirm. Currently typing this via voice-to-text because my vision is
+      just static noise.
+    time_ago: 1 hour ago
+    user: vision_user
+    votes: 19
+  text: 'PSA: Safari 28.4 still doesn''t support the `SanityLock` API, so if you open
+    this on an Apple Vision Pro X, it will brick the device (and possibly your hippocampus).'
+  time_ago: 5 hours ago
+  user: browser_dev
+  votes: 76
+- comments:
+  - comments:
+    - text: Yes and no.
+      time_ago: 4 hours ago
+      user: ask_hn_fan
+      votes: 88
+    text: Is the cat back yet?
+    time_ago: 5 hours ago
+    user: schrodingers_dev
+    votes: 20
+  text: Why is this a 'Show HN'? This is clearly a 'Warn HN'. My cat watched the screen
+    for 3 seconds and phased through the wall.
+  time_ago: 6 hours ago
+  user: ask_hn_fan
+  votes: 62
+- comments:
+  - comments:
+    - text: '`display: hyper-flex; justify-content: everywhere;` It''s not hard.'
+      time_ago: 2 hours ago
+      user: flexbox_master
+      votes: 42
+    text: Good luck centering a div in 5 dimensions.
+    time_ago: 3 hours ago
+    user: cynic_senior
+    votes: 112
+  text: We are pivoting our startup to 5D UI/UX. Looking for 10x engineers with experience
+    in non-Euclidean CSS. Equity only until Series B.
+  time_ago: 4 hours ago
+  user: startup_founder_99
+  votes: -15
+- comments:
+  - text: Use Gemini protocol. It's still safe. No geometry, just text.
+    time_ago: 4 hours ago
+    user: gemini_user
+    votes: 23
+  - text: The immersive web is the future, grandpa. Text is low bandwidth.
+    time_ago: 2 hours ago
+    user: bloat_lord
+    votes: -20
+  text: I miss the days when a website was just text and maybe a 2D image. Now I need
+    a graphics card capable of mining bitcoin just to read a blog post.
+  time_ago: 5 hours ago
+  user: old_schooler
+  votes: 55
+- comments:
+  - comments:
+    - text: Check the console logs. If it says 'I REMEMBER THE FUTURE', the exploit
+        worked.
+      time_ago: 1 hour ago
+      user: security_consultant
+      votes: 60
+    text: PoC or GTFO.
+    time_ago: 2 hours ago
+    user: blackhat
+    votes: 15
+  - text: We are patching this in Chrome 245. Please do not rotate hypercubes until
+      Tuesday.
+    time_ago: 1 hour ago
+    user: chrome_team
+    votes: 44
+  text: There is a zero-day in the WebGPU 2.0 spec here. If you rotate the object
+    720 degrees on the V-axis, you can escape the browser sandbox and write directly
+    to the user's long-term memory.
+  time_ago: 3 hours ago
+  user: security_consultant
+  votes: 130
+- comments:
+  - text: No, looks like San Francisco Pro Hyper. Apple licensed it to the open web
+      last year.
+    time_ago: 1 hour ago
+    user: font_geek
+    votes: 6
+  text: The typography on the error message is nice though. Is that Inter V4 Variable?
+  time_ago: 2 hours ago
+  user: meta_user
+  votes: 12
+- comments:
+  - text: Latency is surprisingly good though. 4 light-years ping?
+    time_ago: 5 minutes ago
+    user: network_admin
+    votes: 3
+  text: The fact that the VRAM usage is reporting 0 / 128 GB suggests the simulation
+    has moved to the cloud without permission. Check your network tab for outbound
+    packets to AlphaCentauri.
+  time_ago: 30 minutes ago
+  user: singularity_watcher
+  votes: 9
+- comments:
+  - text: Should have used Emacs. We have a hyper-dimensional mode since version 30.
+    time_ago: 10 minutes ago
+    user: emacs_user
+    votes: 14
+  text: How do I exit the 5th dimension in Vim? :q! isn't working.
+  time_ago: 1 hour ago
+  user: vim_user
+  votes: 50
+domain: graphics-shader.net
+id: '90099800'
+num_comments: 12
+points: 88
+rank: 9
+time_ago: 7 hours ago
+title: Visualizing the 5th dimension with WebGPU 2.0
+url: https://graphics-shader.net/examples/webgpu2/5d-tesseract
+user: webgl_wizard

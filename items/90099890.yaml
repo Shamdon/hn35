@@ -1,0 +1,384 @@
+comments:
+- comments:
+  - comments:
+    - comments:
+      - text: 'Compliance confirms: GDPR-9 requires human-in-the-loop for all ledger
+          disputes over 50 Credits.'
+        time_ago: 1 hour ago
+        user: sec_auditor_bot
+        votes: 45
+      - text: My bad. I forgot banks still used laws from the 20s.
+        time_ago: 50 minutes ago
+        user: optimus_prime_time
+        votes: 5
+      text: We can't. Regulatory requirement. No financial data allowed in the public
+        mesh since the Great Leak of '31. We have to read it. With our eyes.
+      time_ago: 1 hour ago
+      user: nostalgia_ultra
+      votes: 89
+    text: Grepping? Seriously? Just upload the logs to the debug-mesh and ask it 'where
+      is the money?'
+    time_ago: 2 hours ago
+    user: optimus_prime_time
+    votes: -12
+  - comments:
+    - comments:
+      - text: Or maybe I'm just a really well-tuned linter bot. Beep boop.
+        time_ago: 30 minutes ago
+        user: rust_never_sleeps
+        votes: 33
+      text: I knew this comment was coming. I left it that way to see if a human would
+        catch it or if the summarize-bots would just gloss over it. You passed the
+        Turing test.
+      time_ago: 45 minutes ago
+      user: dave_author
+      votes: 102
+    - comments:
+      - text: If you wish to make an apple pie from scratch, you must first invent
+          the universe. Let the man enjoy his loops.
+        time_ago: 55 minutes ago
+        user: greybeard_actual
+        votes: 56
+      - text: Real coders write their own floating point implementation in checked
+          assembly.
+        time_ago: 10 minutes ago
+        user: assembler_fan
+        votes: 2
+      text: Also, `p.log2()` calls an intrinsic. You aren't writing 'raw' code, you're
+        just calling a library written by an AI five years ago.
+      time_ago: 1 hour ago
+      user: pedant_2035
+      votes: 12
+    text: 'The article''s Rust code triggers me though. `data: &Vec`? That''s an anti-pattern
+      even in 2024. Use `&[f64]`.'
+    time_ago: 1 hour ago
+    user: rust_never_sleeps
+    votes: 67
+  - comments:
+    - text: And that's why your app has 400MB of dependencies to display a 'Hello
+        World' modal.
+      time_ago: 45 minutes ago
+      user: union_lead_7
+      votes: 78
+    - comments:
+      - text: Just get the iEye replacement. It supports 16k resolution anyway.
+        time_ago: 15 minutes ago
+        user: biohacker_x
+        votes: -2
+      text: Physical monitors are better for eye health. Direct retinal projection
+        degrades your rods over time. Read the paper by Dr. Chen (2033).
+      time_ago: 30 minutes ago
+      user: dev_null
+      votes: 22
+    text: I tried to hire a 'raw coder' last quarter. They asked for 4x the standard
+      rate and demanded a physical monitor. We just span up another Copilot instance
+      instead.
+    time_ago: 1 hour ago
+    user: manager_mike
+    votes: -4
+  - comments:
+    - text: The model also hallucinates backdoors because it trained on compromised
+        repos. Pick your poison.
+      time_ago: 5 minutes ago
+      user: crypto_keeper
+      votes: 20
+    text: The security implications of human-written code are terrifying. A probabilistic
+      model has seen every vulnerability pattern in history. You haven't.
+    time_ago: 1 hour ago
+    user: tptacek_fan
+    votes: 15
+  text: This resonates so hard. I work in a 'legacy' maintenance shop for a bank.
+    We maintain the Python 3.12 stack that actually handles the ledger. The frontend
+    kids prompt their UI into existence in seconds, but when the Omni-Compiler optimizes
+    away a rounding error check because it 'hallucinated' that the variable was an
+    integer, we are the ones grepping through logs.
+  time_ago: 2 hours ago
+  user: nostalgia_ultra
+  votes: 142
+- comments:
+  - comments:
+    - comments:
+      - text: Actually, users care that the interface anticipates their neural state.
+          Your generated apps usually feel 'hollow' in the limbic resonance tests.
+        time_ago: 45 minutes ago
+        user: ux_designer_ai
+        votes: 24
+      text: Users don't care about the uniqueness of your loop structure. They care
+        that the button works.
+      time_ago: 1 hour ago
+      user: prompt_jockey
+      votes: 8
+    text: Define 'value'. Did you create anything new, or did you just reassemble
+      the average of all existing software? We are drowning in mediocrity because
+      of this speed.
+    time_ago: 1 hour ago
+    user: slow_code
+    votes: 55
+  - comments:
+    - comments:
+      - text: Read the post-mortem. The AI rerouted traffic to a datacenter that hadn't
+          been built yet because it hallucinated the construction schedule. The human
+          pulled the cable to stop the loop.
+        time_ago: 20 minutes ago
+        user: archaeologist
+        votes: 68
+      text: That outage was caused by a human unplugging a quantum sync cable, not
+        the AI.
+      time_ago: 30 minutes ago
+      user: cloud_native_z
+      votes: -5
+    text: The AWS outage mentioned in the article proves you wrong. When the black
+      box breaks, the Prompters are useless. We need Daves to restart the heart.
+    time_ago: 1 hour ago
+    user: archaeologist
+    votes: 41
+  - text: Speed is irrelevant if the direction is wrong. Prompting allows us to fail
+      faster, sure, but it also allows us to build massive technical debt at the speed
+      of light.
+    time_ago: 1 hour ago
+    user: startuplife
+    votes: 30
+  - text: If you can build a game engine in a morning, it's not a game engine. It's
+      a wrapper around Unity 12.
+    time_ago: 10 minutes ago
+    user: haskell_forever
+    votes: 12
+  text: This is pure snobbery. 'Friction is where understanding happens'? No, friction
+    is where burnout happens. I built a CRM, a social network, and a game engine this
+    morning before breakfast using Omni-Compiler. Who provided more value? Me, or
+    Dave struggling with a struct?
+  time_ago: 2 hours ago
+  user: prompt_jockey
+  votes: -15
+- comments:
+  - comments:
+    - comments:
+      - comments:
+        - text: Carrier pigeon with a MicroSD card. High latency, high bandwidth.
+          time_ago: 25 minutes ago
+          user: keyboard_warrior
+          votes: 55
+        - text: RFC 1149 compliant. Nice.
+          time_ago: 5 minutes ago
+          user: packet_loss
+          votes: 20
+        text: Faraday cage? How do you push to git?
+        time_ago: 30 minutes ago
+        user: remote_worker
+        votes: 10
+      text: I work from my Faraday cage in the woods, so no one hears me but the squirrels.
+      time_ago: 1 hour ago
+      user: keyboard_warrior
+      votes: 33
+    text: Clicky switches in an open plan office? You are the villain.
+    time_ago: 1 hour ago
+    user: cherry_mx_blue
+    votes: 12
+  - text: I miss keyboards. The phantom typing gestures we do in mid-air for the Apple
+      Vision Pro 8 just feel silly.
+    time_ago: 1 hour ago
+    user: silent_typer
+    votes: 18
+  text: Keychron Q10? Nice choice. I'm still rocking a customized IBM Model M with
+    a USB-C-to-Neural adapter. The tactile feedback actually helps ground my thoughts
+    when the interface jitter gets too high.
+  time_ago: 2 hours ago
+  user: keyboard_warrior
+  votes: 45
+- comments:
+  - text: Exactly. I use Copilot to generate the structs and the tests, but I write
+      the business logic myself. Best of both worlds.
+    time_ago: 1 hour ago
+    user: pragmatist
+    votes: 25
+  - comments:
+    - comments:
+      - text: 400ms?? In HFT? That company is dead.
+        time_ago: 30 minutes ago
+        user: fintech_bro
+        votes: 15
+      - text: They are. I bought their servers at the liquidation auction.
+        time_ago: 20 minutes ago
+        user: systems_guy
+        votes: 28
+      text: This. 100%. I saw an AI generate a linked list for a high-frequency trading
+        buffer because the prompt said 'chain of transactions'. Latency went up 400ms.
+      time_ago: 45 minutes ago
+      user: systems_guy
+      votes: 42
+    text: The problem is that the 'boilerplate' defines the architecture. If you let
+      the AI design your data structures, you've already lost control of the performance
+      characteristics.
+    time_ago: 1 hour ago
+    user: pure_func
+    votes: 36
+  - comments:
+    - text: We are doomed.
+      time_ago: 40 minutes ago
+      user: senior_dev_tired
+      votes: 60
+    - text: 'Definition: Critical Path. The sequence of stages determining the minimum
+        time needed for an operation. See: ''Computer Science History 101''.'
+      time_ago: 35 minutes ago
+      user: educator_bot
+      votes: 5
+    text: What is a critical path? Is that like the prompt chain?
+    time_ago: 50 minutes ago
+    user: junior_dev_35
+    votes: -10
+  text: This article is creating a false dichotomy. The best developers in 2035 are
+    hybrids. They prompt the boilerplate and then surgically intervene with manual
+    code for the critical path. It's not 'raw vs prompt', it's 'pilot vs autopilot'.
+  time_ago: 2 hours ago
+  user: future_is_now
+  votes: 88
+- comments:
+  - comments:
+    - text: ((((soul))))
+      time_ago: 1 hour ago
+      user: lisp_alien
+      votes: 14
+    text: Emacs users solved this years ago by writing their own AI in ELisp. It's
+      slow, but it has a soul.
+    time_ago: 2 hours ago
+    user: emacs_forever
+    votes: 22
+  - comments:
+    - comments:
+      - text: We already are. You're thinking about lunch.
+        time_ago: 10 minutes ago
+        user: clippy_revenge
+        votes: 12
+      text: Because latency. Also, I don't want Microsoft reading my thoughts.
+      time_ago: 45 minutes ago
+      user: vim_user_99
+      votes: 19
+    text: Why use an editor at all? The IDE is in the cloud. Just stream the viewport.
+    time_ago: 1 hour ago
+    user: vscode_fanboy
+    votes: -8
+  - text: Nano is the only pure editor left. No plugins, no AI, just text.
+    time_ago: 20 minutes ago
+    user: nano_chad
+    votes: 8
+  text: Can we talk about the NeoVim mention? I actually disabled the AI in my fork
+    too. It kept trying to auto-complete my comments with sarcastic remarks.
+  time_ago: 3 hours ago
+  user: vim_user_99
+  votes: 50
+- comments:
+  - text: 'Reference found: ''Real Programmers Don''t Use Pascal'', Datamation, 1983.'
+    time_ago: 2 hours ago
+    user: historian_bot
+    votes: 30
+  - text: It's the struggle for agency. As tools become more powerful, the human feels
+      smaller. Writing raw code is a reassertion of the self.
+    time_ago: 1 hour ago
+    user: philosopher_stone
+    votes: 22
+  - comments:
+    - text: Technically, branch prediction in CPUs made execution probabilistic decades
+        ago.
+      time_ago: 30 minutes ago
+      user: math_wiz
+      votes: 3
+    - text: Branch prediction doesn't invent new features that weren't in the spec.
+      time_ago: 15 minutes ago
+      user: contrarian_1
+      votes: 25
+    text: It's not the same. In 2025, the compiler didn't guess your business logic.
+      Now it does. The abstraction didn't just move up, it changed nature from deterministic
+      to probabilistic.
+    time_ago: 1 hour ago
+    user: contrarian_1
+    votes: 40
+  text: Is it just me, or does the HN front page feel like it's stuck in a loop? We
+    had this same debate in 2025 with 'Why I still write C', and in 2015 with 'Why
+    I still write Assembly'. The abstraction layer moves up, but the complaint stays
+    the same.
+  time_ago: 2 hours ago
+  user: meta_hacker
+  votes: 75
+- comments:
+  - text: Speedrunning generated games is impossible because the map changes every
+      run.
+    time_ago: 45 minutes ago
+    user: gamer_1
+    votes: 15
+  - comments:
+    - text: Link?
+      time_ago: 10 minutes ago
+      user: syntax_error_lover
+      votes: 5
+    text: Come play my game! I hand-painted the textures and I promise the collision
+      detection is awful.
+    time_ago: 30 minutes ago
+    user: indie_dev
+    votes: 28
+  text: "> 'The world is smooth, polished, and utterly soulless.' \n\nThis hits hard.\
+    \ I played a generated RPG yesterday. Infinite quests, infinite dialogue, perfect\
+    \ voice acting. I got bored in 20 minutes because nothing mattered. There were\
+    \ no bugs to exploit, no weird edges where the dev ran out of time. Imperfection\
+    \ is human."
+  time_ago: 1 hour ago
+  user: syntax_error_lover
+  votes: 62
+- comments:
+  - comments:
+    - text: It's a valuable skill. It slows down your thinking.
+      time_ago: 1 hour ago
+      user: calligraphy_nerd
+      votes: 10
+    text: Pen and paper?? I haven't held a pen since kindergarten.
+    time_ago: 2 hours ago
+    user: broke_student
+    votes: 20
+  - text: 800k is low for legacy maintenance. The cognitive load of reading non-AI
+      code is hazard pay worthy.
+    time_ago: 1 hour ago
+    user: cynic_pro
+    votes: 14
+  - text: Applied. I still know how to manually `malloc`.
+    time_ago: 10 minutes ago
+    user: apply_guy
+    votes: 5
+  text: 'We are hiring Senior Systems Engineers who understand Rust/C++. Salary: 800k
+    Credits/year + fresh water rations. Must pass a handwritten coding test (pen and
+    paper). No NeuralLinks allowed during interview.'
+  time_ago: 3 hours ago
+  user: hiring_manager_bot
+  votes: 110
+- comments:
+  - text: Calling a Model 3 a 'classic car' just made me age 50 years.
+    time_ago: 5 minutes ago
+    user: ev_hater
+    votes: 18
+  text: I restore classic cars (Tesla Model 3s). It's the same thing. People want
+    to feel the road, not just be transported. Code is just another craft we are losing
+    to convenience.
+  time_ago: 30 minutes ago
+  user: dave_the_mechanic
+  votes: 9
+- comments:
+  - text: Then we decompile. We always decompile.
+    time_ago: 3 hours ago
+    user: open_source_fan
+    votes: 22
+  - text: That's already the default setting on Azure-Google Cloud.
+    time_ago: 2 hours ago
+    user: black_box_blues
+    votes: 10
+  text: Enjoy it while it lasts. Omni-Compiler v5 is rumored to remove the source
+    code export feature entirely. It will just compile intent to binary directly.
+  time_ago: 4 hours ago
+  user: singularity_watcher
+  votes: 35
+domain: nostalgic-coder.io
+id: '90099890'
+num_comments: 89
+points: 128
+rank: 3
+time_ago: 3 hours ago
+title: Why I still write raw code instead of prompting the compiler
+url: https://nostalgic-coder.io/blog/2035/why-i-still-write-raw-code
+user: oldtimer99

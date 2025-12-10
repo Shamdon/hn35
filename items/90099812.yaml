@@ -1,0 +1,262 @@
+comments:
+- comments:
+  - comments:
+    - comments:
+      - text: Fair point on Figure 3a. I missed the stochastic resonance application.
+          That actually makes the 'zero-power' standby claim viable. Congrats on the
+          publication, the manufacturing yield numbers in the supplementary material
+          look insane for a university lab.
+        time_ago: 2 hours ago
+        user: photon_wrangler
+        votes: 45
+      - text: Is there a Docker container for the simulation environment mentioned?
+        time_ago: 2 hours ago
+        user: curious_george
+        votes: 12
+      text: Author here. While the press release simplifies things, Figure 3a explicitly
+        shows the sub-threshold operation mode using stochastic resonance. We can
+        maintain state with ambient light, just not high-throughput compute. It's
+        effectively 'sleep mode' without the wake-up latency.
+      time_ago: 3 hours ago
+      user: elena_r_lab
+      votes: 210
+    text: Came here to say this. The abstract is marketing fluff. The 'Stiff Light'
+      metamaterial has a non-linear activation threshold. You dip below a certain
+      photon density and the logic gates stop gating and start acting like expensive
+      glass. It's the memristor hype cycle all over again.
+    time_ago: 4 hours ago
+    user: photon_wrangler
+    votes: 65
+  - text: Even if it only handles idle states, eliminating the vampire draw of global
+      datacenters is huge. That's gigawatts saved.
+    time_ago: 4 hours ago
+    user: solar_enthusiast
+    votes: 33
+  - comments:
+    - text: Just buy an RGB keyboard and overclock it. Problem solved.
+      time_ago: 15 minutes ago
+      user: lux_capacitor
+      votes: 56
+    text: Great, so now my IDE performance depends on me opening the blinds? I haven't
+      seen the sun in 15 years. This tech is user-hostile.
+    time_ago: 1 hour ago
+    user: dark_mode_absolutist
+    votes: -4
+  text: So, if I'm reading this right, the 'ambient light' claim is a bit hyperbolic.
+    The paper mentions typical office lux levels (500 lux) sustain *idle* states and
+    low-frequency polling. For the 'server rack' inference workloads mentioned in
+    the abstract, you absolutely need a dedicated laser pump source coupled via the
+    I/O layer. It's still orders of magnitude more efficient than CMOS, but you aren't
+    training GPT-12 on a desk lamp.
+  time_ago: 5 hours ago
+  user: amortized_complexity
+  votes: 142
+- comments:
+  - comments:
+    - text: Actually, wave interference maps incredibly well to Haskell's monads.
+        Side effects are literally noise in the channel.
+      time_ago: 3 hours ago
+      user: functional_purist
+      votes: 15
+    - text: Real programmers use mirrors and smoke.
+      time_ago: 3 hours ago
+      user: assembly_required
+      votes: 112
+    text: Stop trying to rewrite everything. The article clearly states this uses
+      phase interference logic. Binary is an abstraction here. We probably need ternary
+      or quaternary logic systems to fully utilize the spectral density. C is fine.
+    time_ago: 4 hours ago
+    user: graybeard_unix
+    votes: 40
+  - text: Google deprecated Rust support for photonic clusters last week. It's all
+      about Mojo++ now.
+    time_ago: 2 hours ago
+    user: carbon_dated
+    votes: 8
+  text: Does it support the LLVM backend yet? I'd love to rewrite the kernel driver
+    in Rust.
+  time_ago: 5 hours ago
+  user: rust_evangelist_2034
+  votes: 89
+- comments:
+  - comments:
+    - text: There's already a startup selling 'Vintage Coil Whine' generators.
+      time_ago: 4 hours ago
+      user: audio_phile
+      votes: 22
+    text: The 'fan' mentioned in the article is going to become a skeumorphic sound
+      effect, like the shutter click on phone cameras. Computers are going to be too
+      quiet. It's unnatural.
+    time_ago: 5 hours ago
+    user: thermo_dynamo
+    votes: 45
+  - text: That heat was literally killing the planet, but okay.
+    time_ago: 5 hours ago
+    user: green_new_deal
+    votes: -2
+  - text: I still run a 2025 H100 cluster just for the white noise to help me sleep.
+    time_ago: 3 hours ago
+    user: nostalgia_ultra
+    votes: 18
+  text: I'm going to miss the heat. Seriously. My home lab keeps my basement warm
+    during the winter. If this takes off, I'll actually have to pay for gas heating.
+  time_ago: 6 hours ago
+  user: silicon_fanboy
+  votes: 76
+- comments:
+  - comments:
+    - text: And the FTC is just watching it happen. Again.
+      time_ago: 2 hours ago
+      user: antitrust_now
+      votes: 30
+    text: Priced in. They bought the patent for Stiff Light three years ago via a
+      shell company.
+    time_ago: 3 hours ago
+    user: wallstreet_betsy
+    votes: 98
+  - comments:
+    - text: Did you miss the paper from Stanford last week? Holographic storage is
+        back, baby.
+      time_ago: 1 hour ago
+      user: crystal_memory
+      votes: 10
+    text: Silicon isn't going anywhere for power regulation and memory controllers.
+      You can't store data in light comfortably yet (crystal lattice storage is still
+      too slow). Hybrid chips are the next 20 years.
+    time_ago: 3 hours ago
+    user: semiconductor_pro
+    votes: 42
+  text: Short NVDA? They are heavily invested in silicon interconnects. If this renders
+    Moore's Law a 'footnote', their 3nm fabs are effectively scrap metal.
+  time_ago: 4 hours ago
+  user: market_timer
+  votes: 55
+- comments:
+  - comments:
+    - comments:
+      - text: Yes, observing the bug collapses the wavefunction and fixes it.
+        time_ago: 1 hour ago
+        user: physics_phd
+        votes: 145
+      text: Great, so console.log() is physically impossible now?
+      time_ago: 2 hours ago
+      user: junior_dev
+      votes: 67
+    text: You don't clock it. It's asynchronous logic. The phase interference pattern
+      *is* the clock and the data simultaneously. It's beautiful, but debugging it
+      requires a degree in quantum optics.
+    time_ago: 4 hours ago
+    user: physics_phd
+    votes: 50
+  text: 5% of c? That's roughly 15,000 km/s. In a 1cm chip, the latency is negligible,
+    but if you scale this to wafer-scale integration, timing closure is going to be
+    a nightmare compared to electrical signals where we have reliable clock trees.
+    How do you clock a photon without absorbing it?
+  time_ago: 5 hours ago
+  user: skeptic_guy
+  votes: 34
+- comments:
+  - comments:
+    - text: This hits too close to home.
+      time_ago: 1 hour ago
+      user: wasm_guru
+      votes: 20
+    text: Don't worry, web developers will find a way to make it slow. Probably by
+      simulating a silicon CPU in photons to run Chrome.
+    time_ago: 2 hours ago
+    user: native_dev
+    votes: 130
+  - text: Slack will still consume 14GB of RAM (or whatever the photonic equivalent
+      is).
+    time_ago: 2 hours ago
+    user: ram_eater
+    votes: 45
+  text: Finally, enough compute to run Electron apps smoothly.
+  time_ago: 3 hours ago
+  user: web_bloat_advocate
+  votes: 215
+- comments:
+  - text: Side-channel attacks via light intensity are definitely a vector. There
+      was a CVE about this for the prototype boards last year (CVE-2033-9021). You
+      need optical shielding.
+    time_ago: 3 hours ago
+    user: net_sec_guru
+    votes: 19
+  - text: Imagine getting root access by flickering a lighter.
+    time_ago: 2 hours ago
+    user: led_blinker
+    votes: 41
+  - text: This gives new meaning to 'optical air gap'.
+    time_ago: 2 hours ago
+    user: airgap_fan
+    votes: 8
+  text: The article glosses over the 'standard office room' requirement. What happens
+    if someone hacks the smart lights? Can they strobe-light a buffer overflow attack
+    into the server?
+  time_ago: 4 hours ago
+  user: tinfoil_hat
+  votes: 28
+- comments:
+  - text: If the computer runs on light, and 'God said let there be light'... are
+      we building the backend for Universe 2.0?
+    time_ago: 4 hours ago
+    user: philosopher_stone
+    votes: 5
+  - text: We still can't predict rain in Seattle, don't worry.
+    time_ago: 3 hours ago
+    user: weather_man
+    votes: 25
+  - text: Turtles all the way down.
+    time_ago: 1 hour ago
+    user: recursive_recursion
+    votes: 3
+  text: The National Weather Service running 'particle-perfect' models? If they can
+    simulate the weather perfectly, they can simulate us perfectly. We are approaching
+    the computational threshold where we can spawn our own nested simulation.
+  time_ago: 5 hours ago
+  user: simulation_theory
+  votes: 12
+- comments:
+  - comments:
+    - text: Good bot.
+      time_ago: 1 hour ago
+      user: thank_you
+      votes: 12
+    text: 'Here is a cached version: [link]'
+    time_ago: 2 hours ago
+    user: archive_link_bot
+    votes: 150
+  - text: Reporters need to eat too. Just pay the 0.0001 BTC.
+    time_ago: 1 hour ago
+    user: journalism_matters
+    votes: -15
+  - text: Look at Mr. Moneybags here with 0.0001 BTC.
+    time_ago: 30 minutes ago
+    user: crypto_broke
+    votes: 22
+  - text: Just use the retinal overlay filter. It blocks the injection.
+    time_ago: 45 minutes ago
+    user: u_block_origin_v50
+    votes: 9
+  - text: Careful, that filter violates the ToS of your cortex implant.
+    time_ago: 10 minutes ago
+    user: neural_lace_hacker
+    votes: 6
+  - text: Proprietary biology is a prison.
+    time_ago: 5 minutes ago
+    user: rms_fan
+    votes: 4
+  text: Can we talk about the paywall on this article? I had to watch three neural-injected
+    ads just to read the abstract.
+  time_ago: 2 hours ago
+  user: ad_blocker_blocker
+  votes: 88
+domain: mit.edu
+id: '90099812'
+num_comments: 18
+points: 99
+rank: 15
+time_ago: 6 hours ago
+title: 'Post-Silicon Computing: An Intro to Photonic Circuits'
+url: https://news.mit.edu/2035/intro-to-photonic-circuits
+user: lightspeed

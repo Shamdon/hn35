@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visualizing 5D with WebGPU 2.0 | Graphics-Shader.net</title>
+    <style>
+        :root {
+            --bg-color: #050505;
+            --text-color: #e0e0e0;
+            --accent: #00ff9d;
+            --danger: #ff0055;
+            --panel-bg: rgba(20, 20, 20, 0.8);
+            --font-mono: 'Courier New', Courier, monospace;
+            --font-ui: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: var(--font-ui);
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            height: 100vh;
+            display: grid;
+            grid-template-rows: 60px 1fr 200px;
+        }
+
+        /* Scanline effect */
+        body::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%), linear-gradient(90deg, rgba(255, 0, 0, 0.06), rgba(0, 255, 0, 0.02), rgba(0, 0, 255, 0.06));
+            background-size: 100% 2px, 3px 100%;
+            pointer-events: none;
+            z-index: 999;
+        }
+
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 2rem;
+            border-bottom: 1px solid #333;
+            background: #0a0a0a;
+        }
+
+        .logo {
+            font-family: var(--font-mono);
+            font-weight: bold;
+            color: var(--accent);
+            letter-spacing: -1px;
+        }
+
+        .badge {
+            background: #333;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            font-family: var(--font-mono);
+        }
+
+        main {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        canvas {
+            width: 100%;
+            height: 100%;
+        }
+
+        #ui-overlay {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            width: 300px;
+            background: var(--panel-bg);
+            backdrop-filter: blur(10px);
+            border: 1px solid #333;
+            padding: 1rem;
+            border-radius: 8px;
+            font-family: var(--font-mono);
+            font-size: 0.85rem;
+        }
+
+        .control-group {
+            margin-bottom: 1rem;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: #888;
+        }
+
+        input[type="range"] {
+            width: 100%;
+            background: transparent;
+            -webkit-appearance: none;
+        }
+
+        input[type="range"]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            height: 16px;
+            width: 16px;
+            background: var(--accent);
+            cursor: pointer;
+            margin-top: -6px;
+        }
+
+        input[type="range"]::-webkit-slider-runnable-track {
+            width: 100%;
+            height: 4px;
+            background: #333;
+        }
+
+        #console-log {
+            background: #000;
+            border-top: 1px solid #333;
+            padding: 1rem;
+            font-family: var(--font-mono);
+            font-size: 0.8rem;
+            overflow-y: auto;
+            color: #888;
+        }
+
+        .log-info { color: #888; }
+        .log-warn { color: #ffbb00; }
+        .log-err { color: var(--danger); }
+        .log-sys { color: var(--accent); }
+
+        .glitch-text {
+            animation: glitch 1s linear infinite;
+        }
+
+        @keyframes glitch {
+            2%, 64% { transform: translate(2px,0) skew(0deg); }
+            4%, 60% { transform: translate(-2px,0) skew(0deg); }
+            62% { transform: translate(0,0) skew(5deg); }
+        }
+
+        #warning-modal {
+            display: none;
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: var(--danger);
+            color: white;
+            padding: 2rem;
+            z-index: 1000;
+            font-weight: bold;
+            text-align: center;
+            border: 4px solid white;
+            box-shadow: 0 0 50px var(--danger);
+        }
+
+        button {
+            background: var(--accent);
+            border: none;
+            padding: 8px 16px;
+            color: black;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        
+        button:disabled {
+            background: #555;
+            cursor: not-allowed;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">GRAPHICS_SHADER<span style="color:#fff">.NET</span> // EXAMPLES</div>
+        <div style="display: flex; gap: 10px;">
+            <span class="badge">WebGPU 2.0 (Draft)</span>
+            <span class="badge">WGSL-Next</span>
+            <span class="badge">Chrome 142+ Only</span>
+        </div>
+    </header>
+
+    <main>
+        <canvas id="canvas"></canvas>
+        
+        <div id="ui-overlay">
+            <div class="control-group">
+                <label>Hyper-Rotation (XY)</label>
+                <input type="range" min="0" max="100" value="10" id="rot-xy">
+            </div>
+            <div class="control-group">
+                <label>Hyper-Rotation (ZW)</label>
+                <input type="range" min="0" max="100" value="20" id="rot-zw">
+            </div>
+            <div class="control-group">
+                <label style="color:var(--accent)">5th Dimension (V-Axis)</label>
+                <input type="range" min="0" max="100" value="0" id="dim-v">
+            </div>
+            <div class="control-group">
+                <label>Tessellation Density</label>
+                <input type="range" min="1" max="10" value="1" id="tessellation">
+            </div>
+            <div class="control-group">
+                <label>Neural Link Interface</label>
+                <button id="neural-btn" onclick="requestNeuralPerms()">CONNECT (BETA)</button>
+            </div>
+            <div style="font-size: 0.7rem; color: #555; margin-top: 1rem;">
+                GPU: <span id="gpu-name">Detecting...</span><br>
+                VRAM Usage: <span id="vram-usage">0</span> GB / 128 GB
+            </div>
+        </div>
+        
+        <div id="warning-modal">
+            ⚠ COGNITIVE HAZARD DETECTED ⚠<br><br>
+            Your visual cortex is not authorized to view raw 5D geometry.<br>
+            Please downgrade to 4D to prevent permanent sanity loss.<br>
+            <button onclick="dismissHazard()">I ACCEPT THE RISK</button>
+        </div>
+    </main>
+
+    <div id="console-log">
+        <div class="log-sys">> Initializing WebGPU 2.0 Context... OK</div>
+        <div class="log-sys">> Compiling Non-Euclidean Fragment Shader... OK</div>
+        <div class="log-info">> Loading "tesseract_5d.wgsl"</div>
+        <div class="log-warn">> Warning: Floating point precision insufficient for 5th dimension. Enabling Quantum-Float emulation.</div>
+    </div>
+
+    <script>
+        const canvas = document.getElementById('canvas');
+        const ctx = canvas.getContext('2d');
+        const log = document.getElementById('console-log');
+        const vAxisSlider = document.getElementById('dim-v');
+        const vramDisplay = document.getElementById('vram-usage');
+        
+        // Resize canvas
+        function resize() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight - 260; // minus header/footer
+        }
+        window.addEventListener('resize', resize);
+        resize();
+
+        // GPU Humor
+        setTimeout(() => {
+            const gpus = [
+                "NVIDIA RTX 9090 Ti (Molten Core)",
+                "Apple M12 Ultra (Neural Only)",
+                "Intel Arc Z-Series (Quantum)",
+                "Generic Bio-computation Unit"
+            ];
+            document.getElementById('gpu-name').innerText = gpus[Math.floor(Math.random() * gpus.length)];
+        }, 1000);
+
+        function logger(msg, type = 'log-info') {
+            const div = document.createElement('div');
+            div.className = type;
+            div.innerText = `> ${msg}`;
+            log.appendChild(div);
+            log.scrollTop = log.scrollHeight;
+        }
+
+        // Tesseract Logic (Simplified 4D projection + glitch for 5D)
+        let points = [];
+        // Create 4D hypercube vertices
+        for(let i=0; i<16; i++) {
+            let b = i.toString(2).padStart(4, '0');
+            points.push(b.split('').map(n => n === '0' ? -1 : 1));
+        }
+
+        let angle = 0;
+
+        function multiply(matrix, point) {
+            let result = [];
+            for(let i=0; i<matrix.length; i++) {
+                let sum = 0;
+                for(let j=0; j<point.length; j++) {
+                    sum += matrix[i][j] * point[j];
+                }
+                result.push(sum);
+            }
+            return result;
+        }
+
+        function draw() {
+            // Faux Clear
+            ctx.fillStyle = `rgba(5, 5, 5, ${0.3 + (vAxisSlider.value / 200)})`; // Trails
+            ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+            const vVal = parseInt(vAxisSlider.value);
+            const rotSpeed = document.getElementById('rot-xy').value / 500;
+            
+            angle += rotSpeed;
+
+            // Update VRAM humor
+            if(Math.random() > 0.9) {
+                let base = 12 + (vVal * 0.8);
+                let jitter = Math.random() * 2;
+                vramDisplay.innerText = (base + jitter).toFixed(1);
+            }
+
+            // 5D Glitch Trigger
+            if (vVal > 80 && Math.random() > 0.95) {
+                logger("CRITICAL: Geometry bleeding into imaginary axis.", "log-err");
+                ctx.filter = 'invert(1)';
+                setTimeout(() => ctx.filter = 'none', 50);
+            } else if (vVal > 50 && Math.random() > 0.98) {
+                logger("Garbage Collection running on user consciousness...", "log-warn");
+            }
+
+            const centerX = canvas.width / 2;
+            const centerY = canvas.height / 2;
+            const scale = 150;
+
+            ctx.strokeStyle = vVal > 70 ? '#ff0055' : '#00ff9d';
+            ctx.lineWidth = 2;
+
+            // Rotation Matrices
+            const c = Math.cos(angle);
+            const s = Math.sin(angle);
+            
+            // Simple rotation matrix for 4D
+            // In a real 2034 demo this would use WebGPU compute shaders
+            // Here we use JS because we are simulating the page
+            
+            let projectedPoints = points.map(p => {
+                let pCopy = [...p];
+                
+                // Add fake 5th dimension distortion
+                if(vVal > 0) {
+                    pCopy[0] += (Math.random() - 0.5) * (vVal / 200);
+                    pCopy[1] += (Math.random() - 0.5) * (vVal / 200);
+                    // "Fold" space
+                    if(vVal > 60) {
+                        pCopy[2] = pCopy[2] * Math.sin(Date.now() / 1000);
+                    }
+                }
+
+                // Rotate ZW
+                let z = pCopy[2];
+                let w = pCopy[3];
+                pCopy[2] = z * c - w * s;
+                pCopy[3] = z * s + w * c;
+
+                // Rotate XY
+                let x = pCopy[0];
+                let y = pCopy[1];
+                pCopy[0] = x * c - y * s;
+                pCopy[1] = x * s + y * c;
+
+                // Project 4D to 3D
+                let wVal = 1 / (3 - pCopy[3]);
+                let p3 = [
+                    pCopy[0] * wVal,
+                    pCopy[1] * wVal,
+                    pCopy[2] * wVal
+                ];
+
+                // Project 3D to 2D
+                let zVal = 1 / (3 - p3[2]);
+                return [
+                    p3[0] * zVal * scale + centerX,
+                    p3[1] * zVal * scale + centerY
+                ];
+            });
+
+            // Draw Lines
+            ctx.beginPath();
+            for (let i = 0; i < 16; i++) {
+                for (let j = i + 1; j < 16; j++) {
+                    // Check if points are connected in hypercube logic (hamming distance 1)
+                    let dist = 0;
+                    let b1 = i.toString(2).padStart(4, '0');
+                    let b2 = j.toString(2).padStart(4, '0');
+                    for(let k=0; k<4; k++) if(b1[k] !== b2[k]) dist++;
+
+                    if (dist === 1) {
+                        ctx.moveTo(projectedPoints[i][0], projectedPoints[i][1]);
+                        ctx.lineTo(projectedPoints[j][0], projectedPoints[j][1]);
+                    }
+                }
+            }
+            ctx.stroke();
+
+            // 5D Text artifacts
+            if (vVal > 40) {
+                ctx.fillStyle = "rgba(255, 255, 255, 0.5)";
+                ctx.font = "12px Courier New";
+                for(let i=0; i< (vVal/10); i++) {
+                    ctx.fillText("NULL_PTR", Math.random() * canvas.width, Math.random() * canvas.height);
+                }
+            }
+
+            requestAnimationFrame(draw);
+        }
+
+        draw();
+
+        // Interactions
+        function requestNeuralPerms() {
+            const btn = document.getElementById('neural-btn');
+            btn.innerText = "CONNECTING...";
+            btn.disabled = true;
+            
+            setTimeout(() => {
+                logger("Neural Link Error: No compatible brain implant detected.", "log-err");
+                logger("Fallback: Switching to archaic 'Mouse & Keyboard' input.", "log-warn");
+                btn.innerText = "CONNECTION FAILED";
+                btn.style.background = "#ff0055";
+            }, 2000);
+        }
+
+        vAxisSlider.addEventListener('input', (e) => {
+            if (parseInt(e.target.value) === 100) {
+                document.getElementById('warning-modal').style.display = 'block';
+                logger("SAFETY INTERLOCK BREACHED.", "log-err");
+            }
+        });
+
+        function dismissHazard() {
+            document.getElementById('warning-modal').style.display = 'none';
+            logger("User accepted liability. Warranty voided.", "log-sys");
+        }
+        
+        // Initial welcome logs
+        setTimeout(() => logger("WebGPU 2.0 active. Pipeline layout: Hyper-Torus."), 500);
+        setTimeout(() => logger("Allocating 12GB shared memory for depth buffer."), 800);
+
+    </script>
+</body>
+</html>

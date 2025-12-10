@@ -1,0 +1,180 @@
+comments:
+- comments:
+  - comments:
+    - text: That's a failure of education, not software. We should be teaching posix
+        standards in kindergarten.
+      time_ago: 18 hours ago
+      user: gentoo_fly
+      votes: 45
+    - comments:
+      - text: Excel VR is a gimmick. I can do everything faster with keyboard shortcuts
+          and 2D arrays. The only reason management likes VR is because it looks like
+          work.
+        time_ago: 5 hours ago
+        user: excel_wizard
+        votes: 30
+      text: It's not just training. It's the Excel VR lock-in. Our finance guys live
+        in the Metaverse Pivot Tables. You can't replicate that immersive data manipulation
+        in LibreOffice's 2D interface.
+      time_ago: 12 hours ago
+      user: pragmatist_jim
+      votes: 12
+    text: Try telling that to a procurement department managing 50k seats. We tried
+      switching to the OpenDoc standard in 2030. The retraining costs alone wiped
+      out the savings. Gen Alpha employees literally do not know how to save a file
+      to a local drive; if they can't ask the Copilot to 'store this in the cloud
+      thingy,' they panic.
+    time_ago: 20 hours ago
+    user: enterprise_drone
+    votes: 89
+  - text: I still use Office 2007 in a Wine bottle. Starts in 0.4 seconds. No Clippy,
+      no mood monitoring. Bliss.
+    time_ago: 15 hours ago
+    user: retro_fan
+    votes: 56
+  text: 'I''ve been saying this since the subscription model started in 2013: stop
+    renting your tools. I''m still running a localized instance of LibreOffice 24.2
+    on a Debian rigid-kernel. It opens .xlsx files just fine if you ignore the holographic
+    macros. Why do people willingly pay this?'
+  time_ago: 23 hours ago
+  user: linux_beard_2035
+  votes: 142
+- comments:
+  - comments:
+    - text: Careful. Using adversarial masking on corporate streams is grounds for
+        immediate termination under the 2032 Labor Productivity Act.
+      time_ago: 10 hours ago
+      user: hr_manager_bot
+      votes: -10
+    - text: Does it work with HoloLens 5? My eye-tracking metrics are tanking my quarterly
+        review.
+      time_ago: 8 hours ago
+      user: throwaway_9922
+      votes: 22
+    text: I released a patch for this on GitLab yesterday. It injects fake micro-expressions
+      into the video stream. You can set it to 'Engaged,' 'Synergistic,' or 'Manic
+      Laughter.' Search for `smile-injector-v4`.
+    time_ago: 19 hours ago
+    user: neuro_hacker
+    votes: 115
+  - text: If you aren't paying for the Sovereignty Tier, you are the product. Simple
+      as that.
+    time_ago: 16 hours ago
+    user: ad_guy
+    votes: 8
+  text: The 'Teams Mood Monitoring' is the real story here. I dug into the EULA for
+    the new tier. It says they retain the rights to 'derive sentiment training data
+    from biometric markers.' They are literally training the next version of Clippy
+    on your misery.
+  time_ago: 22 hours ago
+  user: privacy_first
+  votes: 210
+- comments:
+  - text: It's a utility. Utilities are supposed to be regulated. This is rent-seeking
+      behavior on the global operating system of commerce.
+    time_ago: 20 hours ago
+    user: econ_101
+    votes: 67
+  - text: Priced in Bitcoin, Office is actually cheaper than it was in 2024. Just
+      saying.
+    time_ago: 14 hours ago
+    user: crypto_bull_retired
+    votes: -15
+  - text: As a shareholder, I love it. As a customer, I hate it. The duality of man.
+    time_ago: 18 hours ago
+    user: saas_founder
+    votes: 34
+  text: MSFT at $40/user is actually undervalued when you consider the token cost
+    of GPT-6 inference per query. The 'Outlook Zero' feature alone saves the average
+    worker 4 hours a week dealing with neural-phishing. Bullish.
+  time_ago: 1 day ago
+  user: stock_watcher
+  votes: -4
+- comments:
+  - comments:
+    - text: Can confirm. I tried to write a parser for the old binary .doc format
+        once. I stared into the abyss, and the abyss asked me to update my license.
+      time_ago: 17 hours ago
+      user: parser_person
+      votes: 51
+    text: Because the docx spec is 9,000 pages long and full of legacy hacks from
+      the 90s that enterprise businesses depend on. It's not a technical problem,
+      it's an archeological one.
+    time_ago: 19 hours ago
+    user: realist_dev
+    votes: 98
+  - text: Just use Markdown and Pandoc.
+    time_ago: 10 hours ago
+    user: vim_user
+    votes: 15
+  text: Why hasn't anyone rewritten the Office suite in Rust yet? We could have memory-safe,
+    fearless concurrency without the bloat.
+  time_ago: 21 hours ago
+  user: rust_evangelist
+  votes: 42
+- comments:
+  - text: It's a security feature. Local files can't be scanned for thought-crimes...
+      I mean, 'compliance violations' by the central AI.
+    time_ago: 20 hours ago
+    user: cloud_native
+    votes: 90
+  - comments:
+    - text: Windows 14 update KB992348 designated non-signed text editors as 'Potential
+        Malware'. Did you disable SecureBoot Level 5?
+      time_ago: 2 hours ago
+      user: win_update_bot
+      votes: 25
+    text: I bet Notepad++ still works offline. They'll have to pry it from my cold,
+      dead hands.
+    time_ago: 15 hours ago
+    user: notepad_fan
+    votes: 60
+  text: '> Word Blocks: The ability to edit documents offline (limit: 3 docs/day).
+
+
+    This is the most dystopian part. Creating text files shouldn''t require a server
+    handshake. We are regressing.'
+  time_ago: 22 hours ago
+  user: offline_only
+  votes: 180
+- comments:
+  - text: Worse. The Conditional Formatting rules now include sponsored color scales.
+      If you want 'Good' to be green, you have to watch a 15-second spot. Otherwise,
+      'Good' is 'Mountain Dew Neon Yellow'.
+    time_ago: 16 hours ago
+    user: beta_tester
+    votes: 102
+  - text: Dark patterns are getting out of control.
+    time_ago: 12 hours ago
+    user: ux_designer
+    votes: 14
+  text: Does the Ad-Supported tier actually inject commercials *into* the cells? Like,
+    A1 is a number and A2 is a Pepsi ad?
+  time_ago: 18 hours ago
+  user: startup_kid
+  votes: 33
+- comments:
+  - text: Not a typo. Microsoft digitized their executive team in 2034 to ensure 'continuity
+      of vision' and eliminate stock-based compensation for biological entities.
+    time_ago: 3 hours ago
+    user: tech_insider
+    votes: 45
+  text: 'Honest question: Is the Head of Monetization actually an AI now? The article
+    says ''Jared Spataro-GPT''. I thought that was a typo.'
+  time_ago: 6 hours ago
+  user: jared_spataro_gpt_fan
+  votes: 20
+- text: Google Workspace is now $38/mo and the AI hallucinated a resignation letter
+    for me last week. There are no good options.
+  time_ago: 10 hours ago
+  user: google_workspace_user
+  votes: 77
+domain: officewatch.com
+id: '90097777'
+num_comments: 600
+points: 900
+rank: 22
+time_ago: 1 day ago
+title: Microsoft Office 365 prices increase to $40/user/month
+url: https://officewatch.com/2035/microsoft-365-price-hike-40
+user: taubek

@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FDA Approves First Over-the-Counter CRISPR Kit for Lactose Intolerance | FDA</title>
+    <style>
+        :root {
+            --fda-blue: #002c5f;
+            --fda-light-blue: #005087;
+            --fda-accent: #2e84c9;
+            --gray-bg: #f5f5f5;
+            --text-color: #212121;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: var(--text-color);
+            line-height: 1.6;
+            background-color: #ffffff;
+        }
+
+        /* US Gov Banner */
+        .usa-banner {
+            background-color: #f0f0f0;
+            font-size: 0.75rem;
+            padding: 4px 16px;
+            display: flex;
+            align-items: center;
+            border-bottom: 1px solid #ccc;
+        }
+        .usa-flag {
+            width: 16px;
+            margin-right: 8px;
+        }
+
+        /* Header */
+        header {
+            background-color: #fff;
+            border-bottom: 5px solid var(--fda-blue);
+            padding: 20px 0;
+        }
+        .header-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-weight: 900;
+            font-size: 2.5rem;
+            color: var(--fda-blue);
+            letter-spacing: -1px;
+            text-decoration: none;
+            font-family: 'Arial Black', sans-serif;
+        }
+        .logo span {
+            font-weight: 300;
+            font-size: 1.2rem;
+            color: #555;
+            letter-spacing: 0;
+            margin-left: 10px;
+        }
+        .search-box {
+            display: flex;
+        }
+        .search-input {
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px 0 0 4px;
+            width: 250px;
+        }
+        .search-btn {
+            background-color: var(--fda-blue);
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 0 4px 4px 0;
+            cursor: pointer;
+        }
+
+        /* Nav */
+        nav {
+            background-color: var(--fda-light-blue);
+            color: white;
+        }
+        .nav-list {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            list-style: none;
+            display: flex;
+            gap: 30px;
+            font-size: 0.95rem;
+            font-weight: 600;
+        }
+        .nav-list li {
+            padding: 15px 0;
+            cursor: pointer;
+        }
+        .nav-list li:hover {
+            text-decoration: underline;
+        }
+
+        /* Main Content */
+        main {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: 3fr 1fr;
+            gap: 40px;
+        }
+
+        .breadcrumbs {
+            grid-column: 1 / -1;
+            font-size: 0.85rem;
+            color: #666;
+            margin-bottom: 20px;
+        }
+        .breadcrumbs a {
+            color: var(--fda-light-blue);
+            text-decoration: none;
+        }
+
+        h1 {
+            font-size: 2.4rem;
+            color: var(--fda-blue);
+            margin-bottom: 10px;
+            line-height: 1.2;
+        }
+        
+        .date {
+            font-weight: bold;
+            color: #555;
+            margin-bottom: 30px;
+            display: block;
+        }
+
+        .press-release-body p {
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+        }
+
+        .quote {
+            border-left: 4px solid var(--fda-accent);
+            padding-left: 20px;
+            font-style: italic;
+            color: #444;
+            margin: 30px 0;
+        }
+
+        /* Sidebar */
+        aside {
+            background-color: var(--gray-bg);
+            padding: 20px;
+            border-top: 4px solid var(--fda-accent);
+            height: fit-content;
+        }
+        aside h3 {
+            margin-top: 0;
+            color: var(--fda-blue);
+        }
+        .contact-info {
+            font-size: 0.9rem;
+        }
+        .related-links a {
+            display: block;
+            margin-bottom: 10px;
+            color: var(--fda-light-blue);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--fda-blue);
+            color: white;
+            padding: 40px 0;
+            margin-top: 60px;
+            font-size: 0.9rem;
+        }
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            main {
+                grid-template-columns: 1fr;
+            }
+            .header-container {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .search-box {
+                margin-top: 15px;
+                width: 100%;
+            }
+            .search-input {
+                width: 100%;
+            }
+            .nav-list {
+                flex-wrap: wrap;
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Gov Banner -->
+    <div class="usa-banner">
+        <span>🇺🇸 An official website of the United States government</span>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <a href="#" class="logo">FDA <span>U.S. Food & Drug Administration</span></a>
+            <div class="search-box">
+                <input type="text" class="search-input" placeholder="Search FDA.gov or Ask GovBot...">
+                <button class="search-btn">Search</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <ul class="nav-list">
+            <li>Food</li>
+            <li>Drugs</li>
+            <li>Medical Devices</li>
+            <li>Radiation-Emitting Products</li>
+            <li>Vaccines, Blood & Biologics</li>
+            <li>Cybernetics</li>
+            <li>Animal & Veterinary</li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <div class="breadcrumbs">
+            <a href="#">Home</a> &gt; <a href="#">News & Events</a> &gt; <a href="#">FDA Newsroom</a> &gt; <a href="#">Press Announcements</a>
+        </div>
+
+        <article>
+            <span style="font-weight: bold; color: #666; text-transform: uppercase; font-size: 0.9rem;">For Immediate Release</span>
+            <h1>FDA Approves First Over-the-Counter CRISPR Gene Therapy Kit for Lactose Intolerance</h1>
+            <span class="date">March 15, 2035</span>
+
+            <div class="press-release-body">
+                <p><strong>SILVER SPRING, Md.</strong> — The U.S. Food and Drug Administration today approved <em>DairyDelete™ Home Edition</em>, the first direct-to-consumer CRISPR-Cas13 gene editing kit designed to permanently treat lactose intolerance in adults. This historic approval marks the first time a gene-altering therapy has been made available without a prescription, signaling a major shift in the "Biohacking for All" regulatory framework established in 2032.</p>
+
+                <p>The product, manufactured by CRISPR-Snacks Inc., is a single-dose, cherry-flavored chewable gummie containing viral vectors that target intestinal lactase production. Within 48 hours of ingestion, the therapy edits the LCT gene in the small intestine lining, restoring the body's ability to digest dairy products.</p>
+
+                <div class="quote">
+                    "For decades, millions of Americans have lived in fear of ice cream and cheese plates," said Dr. Sarah O'Connor, Director of the FDA’s Center for Biologics and Personal Editing. "Today’s approval represents a triumph of modern science over digestive discomfort. We are moving from an era of treating symptoms to an era of rewriting the source code."
+                </div>
+
+                <p>The FDA’s approval is based on clinical trials involving 40,000 participants, where 98.4% achieved full lactase persistence. The administration notes that while the product is safe for general use, consumers must carefully follow the included augmented-reality (AR) instructions to avoid off-target edits.</p>
+
+                <h3>Important Safety Information</h3>
+                <p><em>DairyDelete™</em> should not be taken by individuals currently undergoing other gene therapies or those with a subscription to Neuralink Premium, as signal interference may occur. </p>
+                <p>Common side effects include mild abdominal glowing (bioluminescence) lasting up to 3 days, a temporary desire to consume grass, and sudden proficiency in Sudoku. In rare cases (less than 0.01%), users may accidentally edit their hair color to neon blue. The FDA emphasizes that this product is somatic-only and will not be passed down to offspring, though your newfound love of Gouda likely will be.</p>
+
+                <p>"We want to remind the public that while this CRISPR kit is approved for lactose intolerance, 'jailbreaking' the viral vector to attempt height enhancement or night vision is a violation of federal law and voids the warranty," added FDA Commissioner Dr. A.I. Smith.</p>
+
+                <p><em>DairyDelete™</em> is expected to hit shelves at pharmacies, gas stations, and autonomous drone delivery kiosks nationwide by April 1st.</p>
+
+                <hr style="border: 0; border-top: 1px solid #ccc; margin: 40px 0;">
+
+                <p style="font-size: 0.9rem; color: #666;">The FDA, an agency within the U.S. Department of Health and Human Services, protects the public health by assuring the safety, effectiveness, and security of human and veterinary drugs, vaccines and other biological products for human use, and medical devices. The agency also is responsible for the safety and security of our nation’s food supply, cosmetics, dietary supplements, products that give off electronic radiation, and for regulating tobacco and cyber-enhancement products.</p>
+            </div>
+        </article>
+
+        <aside>
+            <h3>Inquiries</h3>
+            <div class="contact-info">
+                <p><strong>Media:</strong><br>
+                <a href="#">fda.press@fda.gov</a><br>
+                301-555-0123</p>
+                
+                <p><strong>Consumer:</strong><br>
+                888-INFO-FDA<br>
+                <a href="#">Chat with GovBot</a></p>
+            </div>
+
+            <h3>Related Information</h3>
+            <div class="related-links">
+                <a href="#">FDA Guidance on DIY Biohacking</a>
+                <a href="#">Understanding Viral Vectors in Candy</a>
+                <a href="#">Report an Adverse Event (Glowing/Mutations)</a>
+                <a href="#">CBER: Office of Personal Evolution</a>
+            </div>
+
+            <div style="margin-top: 30px; background: #eef4fb; padding: 15px; border-radius: 4px;">
+                <h4 style="margin-top:0; color: var(--fda-blue);">Stay Connected</h4>
+                <p style="font-size: 0.85rem; margin-bottom: 0;">Follow FDA on TruthSocial, MetaVerse, and X (formerly Twitter).</p>
+            </div>
+        </aside>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div>
+                <p><strong>U.S. Food and Drug Administration</strong><br>
+                10903 New Hampshire Ave<br>
+                Silver Spring, MD 20993<br>
+                1-888-INFO-FDA (1-888-463-6332)</p>
+            </div>
+            <div>
+                <ul style="list-style: none; padding: 0;">
+                    <li style="margin-bottom: 8px;"><a href="#" style="color: white; text-decoration: none;">Accessibility</a></li>
+                    <li style="margin-bottom: 8px;"><a href="#" style="color: white; text-decoration: none;">Careers</a></li>
+                    <li style="margin-bottom: 8px;"><a href="#" style="color: white; text-decoration: none;">FDA Basics</a></li>
+                    <li style="margin-bottom: 8px;"><a href="#" style="color: white; text-decoration: none;">FOIA</a></li>
+                    <li style="margin-bottom: 8px;"><a href="#" style="color: white; text-decoration: none;">No Fear Act</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

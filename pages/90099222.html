@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Debian -- News -- Debian 18 "Trixie" released</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: white;
+      color: #333;
+      line-height: 1.4;
+    }
+    a {
+      color: #0035c7;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+      color: #D70A53;
+    }
+    #header {
+      background-color: #D70A53; /* Debian Red */
+      color: white;
+      padding: 10px 20px;
+      display: flex;
+      align-items: center;
+    }
+    #header img {
+      height: 50px;
+      margin-right: 20px;
+    }
+    #header h1 {
+      margin: 0;
+      font-size: 24px;
+      font-weight: bold;
+      color: white;
+    }
+    #navbar {
+      background-color: #f5f5f5;
+      border-bottom: 1px solid #ccc;
+      padding: 5px 20px;
+      font-size: 0.9em;
+    }
+    #navbar a {
+      margin-right: 15px;
+      color: #333;
+      font-weight: bold;
+    }
+    #content {
+      padding: 20px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    h1.title {
+      border-bottom: 2px solid #D70A53;
+      padding-bottom: 5px;
+      margin-top: 0;
+      font-size: 1.8em;
+    }
+    .date {
+      font-weight: bold;
+      color: #666;
+      margin-bottom: 20px;
+    }
+    code {
+      background: #f0f0f0;
+      padding: 2px 4px;
+      font-family: monospace;
+    }
+    .warning {
+      background-color: #ffffcc;
+      border: 1px solid #e6e600;
+      padding: 10px;
+      margin: 20px 0;
+      font-size: 0.9em;
+    }
+    #footer {
+      border-top: 2px solid #D70A53;
+      margin-top: 40px;
+      padding: 20px;
+      text-align: center;
+      font-size: 0.8em;
+      color: #666;
+    }
+    ul.toc {
+      list-style-type: square;
+      color: #D70A53;
+    }
+    ul.toc li {
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+
+<div id="header">
+  <!-- CSS Swirl approximation -->
+  <div style="font-size: 40px; margin-right: 15px; font-weight: bold; transform: rotate(-15deg);">@</div>
+  <h1>The Universal Operating System</h1>
+</div>
+
+<div id="navbar">
+  <a href="#">Debian</a>
+  <a href="#">About</a>
+  <a href="#">News</a>
+  <a href="#">Getting Debian</a>
+  <a href="#">Support</a>
+  <a href="#">Developers</a>
+  <a href="#">Sitemap</a>
+  <a href="#">Search</a>
+</div>
+
+<div id="content">
+  <h1 class="title">Debian 18 &quot;Trixie&quot; released</h1>
+  
+  <p class="date"><strong>December 8th, 2035</strong></p>
+
+  <p>The Debian Project is pleased to announce the official release of Debian 18 (codenamed <em>&quot;Trixie&quot;</em>). This new version of the stable distribution allows the Universal Operating System to live up to its name more than ever, finally adding support for Neural Link Architectures and Quantum-State Toasters, while maintaining full backward compatibility with the Intel 80386.</p>
+
+  <p>This release is the result of 11 years, 4 months, and 2 days of development. After the community decision in 2028 to merge the codenames "Trixie", "Forky", and "Rex" into a single, eternal stability cycle, Debian 18 represents the pinnacle of software maturity.</p>
+
+  <div class="warning">
+    <strong>Note to users:</strong> Due to the rigorous stability testing required for Debian Stable, the included web browser is Firefox 115 ESR. Users attempting to browse the modern Holo-Web may experience rendering issues with 4D CSS. We recommend installing <code>flatpak-ng</code> for newer applications, though this is technically considered "debugging" software.
+  </div>
+
+  <h2>New Features</h2>
+  <p>Debian 18 &quot;Trixie&quot; includes various updated software packages, such as:</p>
+  <ul class="toc">
+    <li><strong>Linux Kernel 6.1.999-LTS-Final-Final-v2:</strong> We have decided that newer kernels move too fast. This kernel has been patched 40,000 times and is now statistically incapable of crashing.</li>
+    <li><strong>Systemd-AI:</strong> The init system has achieved sentience. It will now optimize your boot time by politely asking services to start faster. (<em>Note: `systemctl disable` now requires a debate with the AI</em>).</li>
+    <li><strong>GNOME 58 (Classic Mode):</strong> By default, Debian 18 forces GNOME to render exactly like GNOME 2.32 to avoid confusing users with changes made in the last 25 years.</li>
+    <li><strong>Xfce 4.22:</strong> Development continues at a breakneck pace. The settings menu icon has been moved two pixels to the right.</li>
+    <li><strong>Apache 2.4.99:</strong> Still the best way to serve static HTML.</li>
+    <li><strong>Perl 6 (Raku):</strong> We are still evaluating if this is stable enough for main. It remains in <code>experimental</code>.</li>
+  </ul>
+
+  <h2>Architectural Support</h2>
+  <p>Debian 18 officially supports the following architectures:</p>
+  <ul>
+    <li>32-bit PC (<code>i386</code>) - <em>We will never give this up.</em></li>
+    <li>64-bit PC (<code>amd64</code>) - <em>Now considered "Legacy 64-bit".</em></li>
+    <li>RISC-V 128-bit (<code>riscv128</code>)</li>
+    <li>ARM 64-bit (<code>arm64</code>)</li>
+    <li>Wetware Neural Interface (<code>brain_v1</code>) - <em>Requires non-free firmware blob `firmware-frontal-lobe`.</em></li>
+    <li>IBM System/360 (<code>s360</code>) - <em>Re-introduced by popular demand.</em></li>
+  </ul>
+
+  <h2>The Debian Installer</h2>
+  <p>The installer has been translated into 142 languages, including Klingon, Elvish, and Binary. The text-based <code>ncurses</code> interface remains the default, as graphics are considered a passing fad.</p>
+
+  <p>Debian 18 introduces "Jigdo-Holo," a new way to download installation images by manually assembling bits from the cosmic background radiation to save bandwidth.</p>
+
+  <h2>About Debian</h2>
+  <p>Debian is a free operating system, developed by thousands of volunteers from around the world who collaborate via a mailing list that has been arguing about the definition of "Free Software" since 1993. The project's key strengths are its volunteer base, its dedication to the Debian Social Contract, and its commitment to ensuring your server uptime outlives you.</p>
+
+  <p>This release is dedicated to the memory of the <code>floppy-disk</code> package, which was finally removed from the standard install media this morning. It will be missed.</p>
+
+  <h3>Contact Information</h3>
+  <p>For further information, please visit the Debian web pages at <a href="#">https://www.debian.org/</a> or send mail to &lt;press@debian.org&gt; (PGP Key ID 0xDEADBEEF required).</p>
+
+</div>
+
+<div id="footer">
+  <p>&copy; 1997-2035 <a href="#">Software in the Public Interest, Inc.</a></p>
+  <p>Debian is a registered trademark of Software in the Public Interest, Inc.</p>
+  <p>Last Modified: Sat, Dec 8 08:00:00 UTC 2035</p>
+  <p>
+    <a href="#">Sitemap</a> | 
+    <a href="#">Security</a> | 
+    <a href="#">Wiki</a> | 
+    <a href="#">Debian on Mars</a>
+  </p>
+</div>
+
+</body>
+</html>

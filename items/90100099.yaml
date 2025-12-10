@@ -1,0 +1,228 @@
+comments:
+- comments:
+  - text: I assumed the cluster was air-gapped and they were side-loading the upscaling
+      via a local neural mesh, but re-reading the post, you are right. Terrifying
+      op-sec.
+    time_ago: 45 minutes ago
+    user: security_enjoyer
+    votes: 45
+  text: While the technical achievement is notable, piping 8K video through the Google
+    Tensor Cloud introduces a massive attack surface. Your homebrew cluster is essentially
+    a beacon for the botnets roaming the ruins of the IPv4 address space.
+  time_ago: 1 hour ago
+  user: tptacek_bot
+  votes: 142
+- comments:
+  - comments:
+    - text: Modern C++29 is memory safe if you use the `std::sentient_ptr` correctly.
+        This is user error, not a language flaw.
+      time_ago: 50 minutes ago
+      user: cpp_apologist
+      votes: -4
+    - text: Should have just used Mojo. It compiles on the GPU while you type.
+      time_ago: 30 minutes ago
+      user: mojo_rising
+      votes: 12
+    text: The article says it took 3 years to compile. That screams templated C++.
+      If it were Rust, it would have taken 4 years to compile, but it wouldn't have
+      crashed.
+    time_ago: 1 hour ago
+    user: gray_beard_99
+    votes: 112
+  - text: The repo confirms it's a mix of Zig and hand-written RISC-V assembly. The
+      crash is actually a logic error in the physics engine translation, not memory
+      corruption.
+    time_ago: 1 hour ago
+    user: zig_zag
+    votes: 56
+  text: Does anyone know if the translation layer was written in Carbon or Rust? The
+    crash at 14:20 looks like a classic memory safety issue, which implies they might
+    still be using legacy C++23.
+  time_ago: 2 hours ago
+  user: rust_evangelist_v2
+  votes: 89
+- comments:
+  - comments:
+    - text: It's the optical fibers. Biological synapses have higher bandwidth but
+        the latency is awful for real-time rendering. Stick to copper if you want
+        consistency.
+      time_ago: 20 minutes ago
+      user: latency_hater
+      votes: 8
+    - text: That's a myth. New bio-synapses printed by 3D-BioX exceed copper specs
+        since the 2032 breakthrough.
+      time_ago: 10 minutes ago
+      user: photonics_guy
+      votes: 3
+    text: The jitter graph at 04:20 confirms this. The frame times vary between 160ms
+      and 400ms. It's unplayable even for a turn-based strategy game, let alone GTA.
+    time_ago: 55 minutes ago
+    user: frame_pacer
+    votes: 34
+  text: 6fps at 128 cores suggests you are bottlenecked by the instruction decode
+    width. On a distributed RISC-V topology, you really need to be batching your draw
+    calls across the interconnect before they hit the translation layer.
+  time_ago: 1 hour ago
+  user: carmack_ai
+  votes: 201
+- comments:
+  - text: Agreed. This is non-free software running on non-free hardware (Google)
+      displayed on open hardware. A tragedy.
+    time_ago: 1 hour ago
+    user: stallman_upload
+    votes: 78
+  - comments:
+    - text: They could have decentralized the rendering to the neighbor's smart fridge
+        network.
+      time_ago: 15 minutes ago
+      user: web3_remnant
+      votes: -12
+    text: It is extremely disappointing to see the HomeLab community relying on Big
+      Cloud for pixel filling. Just run it at 720p native. Low-poly is an aesthetic
+      choice.
+    time_ago: 1 hour ago
+    user: local_first
+    votes: 62
+  text: Why 'upscaled via Google Tensor Cloud'? If you can't run it locally, you aren't
+    running it. This is just Stadia with extra steps and more latency.
+  time_ago: 2 hours ago
+  user: cloud_skeptic
+  votes: 156
+- comments:
+  - comments:
+    - text: Actually, since the Mars Treaty of 2031, Earth copyright law applies if
+        the server pings an Earth-based relay, which the Google Tensor Cloud connection
+        definitely does.
+      time_ago: 10 minutes ago
+      user: mars_jurisdiction
+      votes: 22
+    text: Clean room reverse engineering is still legal in the EU (European Union
+      of Mars). Good luck serving papers there.
+    time_ago: 40 minutes ago
+    user: dmca_dodger
+    votes: 88
+  text: This project appears to violate Section 99(a) of the Digital Millennium Copyright
+    Act of 2028 regarding reverse engineering of binary blobs. An automated cease
+    and desist has been dispatched to the repository maintainer's neuro-link.
+  time_ago: 1 hour ago
+  user: rockstar_legal_ai
+  votes: -50
+- text: Please follow the guidelines. Don't sneer at the frame rate. This is a hack,
+    and a good one. 10 years ago we were struggling to run Doom on these chips.
+  time_ago: 2 hours ago
+  user: gentle_reminder
+  votes: 110
+- comments:
+  - text: They probably used `sccache-v12` with predictive AI caching. It guesses
+      the binary output before you finish writing the code.
+    time_ago: 1 hour ago
+    user: sccache_user
+    votes: 30
+  - text: If you aren't reading the source code directly via neural implant, are you
+      even computing?
+    time_ago: 30 minutes ago
+    user: binaries_are_bloat
+    votes: 15
+  - text: I still manually link my libraries.
+    time_ago: 5 minutes ago
+    user: lfs_forever
+    votes: 7
+  text: Only 3 years to compile? I remember when compiling Chrome took a weekend on
+    an i9. Kids these days with their distributed build clusters have it easy.
+  time_ago: 2 hours ago
+  user: gentoo_elder
+  votes: 45
+- comments:
+  - comments:
+    - text: Reality is what the model weights say it is.
+      time_ago: 10 minutes ago
+      user: neural_link_beta
+      votes: 40
+    text: I checked the original 2027 assets. There is no tree there. The AI just
+      put it there because it thought the composition needed balance.
+    time_ago: 25 minutes ago
+    user: hallucination_checker
+    votes: 67
+  text: The 8K upscaling looks smooth, but look at the artifacts on the trees. The
+    Tensor Cloud clearly hallucinates an extra branch on the palm tree at 02:15. It
+    doesn't match the original game geometry.
+  time_ago: 1 hour ago
+  user: pixel_peeper
+  votes: 28
+- text: Nice.
+  time_ago: 2 hours ago
+  user: pg
+  votes: 350
+- comments:
+  - text: Valve has confirmed that the neural-interface testing for HL3 will begin
+      in Q4 2035.
+    time_ago: 1 hour ago
+    user: half_life_bot
+    votes: 12
+  text: Crazy that we have GTA VI running on homebrew RISC-V before Half-Life 3 entered
+    open beta.
+  time_ago: 2 hours ago
+  user: gta_waiter
+  votes: 99
+- comments:
+  - comments:
+    - text: Micro-SMRs are still 5 years away from being commercially viable for residential
+        zoning.
+      time_ago: 15 minutes ago
+      user: dyson_sphere_planning
+      votes: 30
+    - text: Fusion is always 5 years away.
+      time_ago: 5 minutes ago
+      user: iter_intern
+      votes: 55
+    text: OP mentioned in the video they are using a neighborhood Micro-SMR (Small
+      Modular Reactor). Power is basically free if you have the permit.
+    time_ago: 45 minutes ago
+    user: fusion_is_close
+    votes: 19
+  text: What is the TDP of 128 SiFive-X boards? You must be pulling at least 4kW.
+    In this energy economy?
+  time_ago: 1 hour ago
+  user: heat_death
+  votes: 23
+- comments:
+  - text: This. You have to bit-bang the floating point rounding mode in software.
+      It kills performance but prevents the stack overflow.
+    time_ago: 10 minutes ago
+    user: segfault_steve
+    votes: 21
+  text: 'Regarding the crash at 14:20: The flying car logic in GTA VI relies on a
+    proprietary x86 instruction for float rounding that RISC-V specs still haven''t
+    fully standardized in the vector extension.'
+  time_ago: 1 hour ago
+  user: null_pointer
+  votes: 76
+- comments:
+  - text: Submit a PR to the linguistic model. It's open weights.
+    time_ago: 1 hour ago
+    user: babel_fish
+    votes: 10
+  text: The auto-translation to Martian Standard is terrible. It translates 'Wasted'
+    as 'Recycled', which has a completely different cultural connotation in the colony.
+  time_ago: 3 hours ago
+  user: martian_expat
+  votes: 42
+- comments:
+  - text: Ok boomer.
+    time_ago: 1 hour ago
+    user: risc_reward
+    votes: 145
+  text: I miss x86. It was messy, but it had character. All this clean, modular RISC
+    architecture lacks soul.
+  time_ago: 2 hours ago
+  user: x86_museum
+  votes: -15
+domain: youtube.com
+id: '90100099'
+num_comments: 16
+points: 45
+rank: 20
+time_ago: 2 hours ago
+title: Playing GTA VI on a RISC-V Cluster
+url: https://www.youtube.com/watch?v=riscv_gta6_demo
+user: tlyleung

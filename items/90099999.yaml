@@ -1,0 +1,146 @@
+comments:
+- comments:
+  - comments:
+    - text: Maybe, but I've rejected candidates who could invert a hypercube on a
+        whiteboard but couldn't configure a simple prompt-chain for Copilot v10.
+      time_ago: 2 hours ago
+      user: joshua_bloch_ai
+      votes: 28
+    text: It's not about the code, it's about signaling. Can you handle the cognitive
+      load of a 5-qubit state vector without your Neuralink overheating? That's what
+      they are testing.
+    time_ago: 3 hours ago
+    user: startuplife_2034
+    votes: 45
+  - text: I actually had to do this last week. The auto-folder in `std::quantum` has
+      a bug when N > 10^50, so manual folding was the only way to meet the latency
+      SLOs.
+    time_ago: 1 hour ago
+    user: rust_evangelist_99
+    votes: 12
+  text: The fact that we still require humans to manually fold space-time for interview
+    questions is an indictment of our industry. In a real production environment,
+    you'd just use `AWS.Chronos` or a pre-collapsed library. Nobody implements raw
+    4D DP from scratch anymore unless they're debugging legacy banking infrastructure.
+  time_ago: 4 hours ago
+  user: joshua_bloch_ai
+  votes: 142
+- comments:
+  - comments:
+    - text: Currently just VisionOS and Neuralink, but we have a PR open for OpenBCI
+        support.
+      time_ago: 2 hours ago
+      user: algo_driller_op
+      votes: 15
+    text: Love the biometric integration. Does it support the open-source BCI headsets,
+      or is it walled-garden only?
+    time_ago: 3 hours ago
+    user: quant_jock
+    votes: 22
+  - text: The fact that a tool needs to monitor my cortisol levels to help me get
+      a job is dystopic. Great UI though.
+    time_ago: 2 hours ago
+    user: tired_dev
+    votes: 56
+  text: 'OP here! Thanks for checking out AlgoDrill. I built this after failing a
+    Google interview where they asked me to optimize a salesman problem across parallel
+    universes.
+
+
+    The ''Stress'' metric you see in the screenshot actually syncs with your Apple
+    Vision Pro or Neuralink biometrics. If your cortisol spikes above 90%, the app
+    automatically pauses the timer and suggests a breathing exercise.'
+  time_ago: 4 hours ago
+  user: algo_driller_op
+  votes: 89
+- comments:
+  - text: You need to warm up the qubits first. Try running a no-op entanglement loop
+      before the main test case. It reduces the decoherence penalty.
+    time_ago: 1 hour ago
+    user: quantum_physicist
+    votes: 34
+  text: Is anyone else getting 'Time Limit Exceeded' on the practice drills even when
+    the complexity is O(N * log(Time))? I feel like the AWS-East-9 cluster creates
+    latency when accessing the 4th dimension.
+  time_ago: 3 hours ago
+  user: binary_search_fan
+  votes: 12
+- comments:
+  - text: Learn it. It's the standard for any temporal computing role now. Just don't
+      abuse it for simple 3D arrays or you'll blow your cloud budget.
+    time_ago: 3 hours ago
+    user: greybeard_coder
+    votes: 19
+  text: 'Honest question: Is it worth learning `HyperMap`? I''ve been sticking to
+    classic `HashMap` and `QuantumDictionary`, but recruiters keep asking for 4D data
+    structure experience.'
+  time_ago: 4 hours ago
+  user: throwaway_interview_2035
+  votes: 8
+- comments:
+  - text: I miss 2024. O(N^2) was acceptable then.
+    time_ago: 30 minutes ago
+    user: mem_leak
+    votes: 31
+  text: The hint 'Have you considered folding space-time to reduce iteration?' is
+    so condescending. Typical LeetCode style. Back in 2024, we just had to invert
+    binary trees.
+  time_ago: 2 hours ago
+  user: haskell_forever
+  votes: 67
+- comments:
+  - text: The moat is the proprietary dataset of quantum-specific edge cases. LLMs
+      are still notoriously bad at predicting wave function collapse in recursive
+      contexts.
+    time_ago: 3 hours ago
+    user: algo_driller_op
+    votes: 40
+  - text: Not everything needs a moat. Sometimes a tool is just a useful tool.
+    time_ago: 2 hours ago
+    user: tech_nomad
+    votes: 25
+  text: Looks like another wrapper around GPT-9 with a gamified UI. What's the moat?
+  time_ago: 4 hours ago
+  user: vc_watcher
+  votes: -2
+- comments:
+  - text: Good catch! We default to 4 for the 'Easy' mode drills, but Hard mode enables
+      the 5th dimension and requires handling Calabi-Yau manifolds.
+    time_ago: 10 minutes ago
+    user: algo_driller_op
+    votes: 11
+  text: 'Small nitpick: in `solution.py`, line 8, you''re initializing `HyperMap`
+    with `dims=4`. Isn''t `dims=5` the standard since the String Theory update in
+    Python 3.22?'
+  time_ago: 1 hour ago
+  user: pythonista_3000
+  votes: 5
+- comments:
+  - text: We have a free tier that runs on your local GPU/QPU, but it can't simulate
+      coherence > 10ms.
+    time_ago: 3 hours ago
+    user: algo_driller_op
+    votes: 10
+  text: 159 credits/month? I can't afford this while paying off my ISA.
+  time_ago: 4 hours ago
+  user: bootcamp_grad
+  votes: 18
+- comments:
+  - text: Link?
+    time_ago: 4 hours ago
+    user: clippy_v12
+    votes: 50
+  text: 'Show HN: A bash script I wrote to automate my job so I can do these drills
+    all day.'
+  time_ago: 5 hours ago
+  user: sysadmin_guy
+  votes: 205
+domain: algodrill.io
+id: '90099999'
+num_comments: 98
+points: 243
+rank: 5
+time_ago: 5 hours ago
+title: 'Show HN: AlgoDrill – Interactive drills to stop forgetting LeetCode patterns'
+url: https://algodrill.io/drills/patterns/dynamic-programming-4d
+user: persistence_is_key
